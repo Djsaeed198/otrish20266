@@ -1,34 +1,40 @@
-# سوپراپلیکیشن اتریش‌نشین (Otrish Neshin) 🇦🇹 🇮🇷
+# اتریش‌نشین — otrish-iran.ir
 
-سوپراپلیکیشن جامع، هوشمند و مستقل ایرانیان و فارسی‌زبانان مقیم اتریش.
+فایل‌های سایت و سرور دامنهٔ **otrish-iran.ir** (اتریش‌نشین؛ راهنمای فارسی زندگی و مهاجرت در اتریش).
 
----
+آخرین به‌روزرسانی: ۲۶ دسامبر ۲۰۲۶ — شامل بهینه‌سازی سرعت صفحه‌ها، نسخهٔ آلمانی سایت، صفحه‌های ایالت‌های اتریش، صفحه‌های `/arrival` و `/after-arrival` با تصویرهای واکنش‌گرا، و پوستهٔ یکپارچهٔ صفحه‌ها.
 
-## 🔐 مستندات امنیتی و استانداردهای پروژه
+## ساختار
 
-برای حفظ بالاترین سطح امنیت، پایداری داده‌ها، رعایت استانداردهای OWASP و پوشش تهدیدات کدهای تولیدشده توسط AI، مستندات مرجع زیر در پروژه پیاده‌سازی شده‌اند:
+```
+app.js                 سرور Express دامنه (سرو صفحه‌ها، API خبرها، پنل، ریدایرکت‌ها)
+db.js / env.js         اتصال دیتابیس و متغیرهای محیطی
+site-config.mjs        تنظیمات دامنهٔ رسمی
+page-tags.mjs          برچسب‌های موضوعی پایان صفحه‌ها
+edge-cache.*           کش صفحه و فشرده‌سازی
+seo-site-audit.mjs     ابزار ممیزی سئو
+spa-render-worker.mjs  رندر صفحه‌های جاوااسکریپتی برای خزنده‌ها
+otrish-telegram.mjs    ربات تلگرام
+panel/                 پنل پرونده‌محور
+otrish-iran.ir/
+  main-site/           خود وب‌سایت: صفحه‌های HTML، استایل‌ها، اسکریپت‌ها، تصویرها، ابزارها، بخش آلمانی و داده‌ها
+  public/              اپ ارزیابی و پنل مدیریت (بدون تصویرهای استفاده‌نشدهٔ aistudio)
+  sidebar.mjs          سایدبار مقاله‌ها
+  sheet-archive.mjs    آرشیو شیت‌ها
+  telegram-services.json
+```
 
-### اسناد پایه:
-1. **[security.md](./security.md)** — اصول کلی امنیت سایت، HTTPS/SSL، هدرهای امنیتی، مانیتورینگ و متغیرهای محیطی.
-2. **[auth.md](./auth.md)** — احراز هویت، هشینگ PBKDF2، مدیریت نشست‌ها و سیاست‌های کنترل دسترسی (RBAC).
-3. **[data.md](./data.md)** — امنیت داده‌ها، دیتابیس، اعتبارسنجی ورودی‌ها، کوکی‌ها و رعایت GDPR.
-4. **[hack.md](./hack.md)** — تحلیل حملات رایج (XSS, CSRF, Injection, DDoS, Clickjacking) و راهکارهای دفاعی چندلایه.
-5. **[checklist.md](./checklist.md)** — چک‌لیست جامع امنیتی قبل و بعد از انتشار و سناریوهای واکنش به حوادث امنیتی.
+## اجرا
 
-### اسناد تکمیلی و اختصاصی:
-6. **[incident-response.md](./incident-response.md)** — راهنمای واکنش به رخدادهای امنیتی (SOP)، مهار، پاکسازی و فهرست تماس اضطراری.
-7. **[ai-review.md](./ai-review.md)** — چک‌لیست بازبینی کدهای هوش مصنوعی، مقابله با Slopsquatting و اعتبارسنجی پکیج‌ها.
-8. **[secrets-management.md](./secrets-management.md)** — خط‌مشی مدیریت و چرخش دوره‌ای کلیدها (Key Rotation) و pre-commit hooks.
-9. **[threat-model.md](./threat-model.md)** — مدل‌سازی جامع تهدیدات سامانه بر پایه چارچوب STRIDE.
-10. **[CHANGELOG-security.md](./CHANGELOG-security.md)** — تاریخچه و لاگ اصلاحات و وصله‌های امنیتی سیستم.
-11. **[.well-known/security.txt](./public/.well-known/security.txt)** — فایل استاندارد بین‌المللی ارتباط افشای هماهنگ آسیب‌پذیری (RFC 9116).
-12. **[mtls-zero-trust.md](./mtls-zero-trust.md)** — معماری احراز هویت دوجانبه (mTLS v1.3) و اجرای خط‌مشی Zero Trust بین میکروسرویس‌ها.
-13. **[.pre-commit-config.yaml](./.pre-commit-config.yaml) & [.gitleaks.toml](./.gitleaks.toml)** — اسکن خودکار هوک‌های گیت برای ممانعت از کامیت کلیدها و اسرار محرمانه (Gitleaks).
+```bash
+npm install
+cp .env.example .env   # مقادیر ADMIN_USER، ADMIN_PASSWORD، ADMIN_TOTP_SECRET و ... را پر کنید
+npm start
+```
 
----
+این نسخه فقط فایل‌های دامنهٔ اتریش‌نشین را دارد. `app.js` در نسخهٔ چنددامنه‌ای نوشته شده و برای بخش‌های دامنه‌های دیگر به پوشه‌های `dia-co.ir/`، `alman-server/` و مانند آن نیاز دارد که این‌جا نیستند؛ صفحه‌ها و استایل‌ها و تصویرهای سایت به‌طور کامل در `otrish-iran.ir/main-site/` هستند.
 
-## 🛠 فناوری‌های استفاده‌شده
-- **Frontend:** React, TypeScript, Tailwind CSS, Lucide Icons, Motion
-- **Backend:** Node.js, Express, tsx
-- **Database & Auth:** Firebase Firestore, Firebase Admin SDK
-- **Zero Trust & Security:** Mutual TLS (mTLS v1.3), Gitleaks Pre-commit Hook, Security Headers, PBKDF2 Password Hashing
+## نکته‌ها
+
+- فایل‌های محرمانه (`.env`، کلیدها و رمزها) در این مخزن نیستند.
+- تصویرها و صفحه‌ها با آخرین تغییرات ۲۶ دسامبر ۲۰۲۶ هم‌گام‌اند.

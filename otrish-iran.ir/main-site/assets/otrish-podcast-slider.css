@@ -1,0 +1,84 @@
+/* ==========================================================================
+   بخش «پادکست‌ها و گزارش‌های تحلیلی» صفحهٔ اصلی: از گرید به اسلایدر افقی
+   کارت‌ها در همهٔ اندازه‌های صفحه کنار هم می‌لغزند و با دکمه‌های چپ/راست هم
+   می‌شود جابه‌جا شد. بقیهٔ بخش‌های سایت دست‌نخورده‌اند.
+   ========================================================================== */
+
+.otr-pod-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 14px;
+}
+
+.otr-pod-nav button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid #cfe0e5;
+  background: #ffffff;
+  color: #0b2933;
+  box-shadow: 0 2px 8px rgba(11, 41, 51, 0.07);
+  cursor: pointer;
+  transition: background-color 0.18s, border-color 0.18s, opacity 0.18s, transform 0.18s;
+}
+
+.otr-pod-nav button:hover:not(:disabled) {
+  background: #f2f8fa;
+  border-color: #0e5568;
+}
+
+.otr-pod-nav button:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.otr-pod-nav button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.otr-pod-nav svg {
+  width: 20px;
+  height: 20px;
+}
+
+.otr-pod-track {
+  display: flex !important;
+  grid-template-columns: none !important;
+  gap: 16px !important;
+  overflow-x: auto !important;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  touch-action: pan-x;
+  padding-bottom: 10px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.otr-pod-track::-webkit-scrollbar {
+  display: none;
+}
+
+.otr-pod-track > * {
+  flex: 0 0 min(340px, 82vw) !important;
+  width: auto !important;
+  max-width: none !important;
+  scroll-snap-align: start;
+}
+
+/* در موبایل خود اپ دکمه‌های کشیدن دارد؛ دکمه‌های تکراری را پنهان می‌کنیم. */
+@media (max-width: 767px) {
+  .otr-pod-nav {
+    display: none !important;
+  }
+}
+
+@media (min-width: 900px) {
+  .otr-pod-track > * {
+    flex-basis: min(390px, 34%) !important;
+  }
+}

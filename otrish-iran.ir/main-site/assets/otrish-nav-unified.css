@@ -1,0 +1,173 @@
+/* ============================================================
+   نوار منوی یکسان اتریش‌نشین برای صفحه‌های استاتیک قدیمی
+   همان چیدمان و ظاهر هدر بقیهٔ صفحات دامنه (چسبان، لوگو + منوی قرصی)
+   ============================================================ */
+
+header.otr-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, .96);
+  border-bottom: 1px solid rgba(226, 232, 240, .85);
+  -webkit-backdrop-filter: saturate(180%) blur(10px);
+  backdrop-filter: saturate(180%) blur(10px);
+  padding: 0;
+}
+
+body.otrish-hub header.otr-header {
+  padding: 0;
+  background: rgba(255, 255, 255, .96);
+  color: #0b2933;
+  border-bottom: 1px solid rgba(226, 232, 240, .85);
+  box-shadow: none;
+}
+
+header.otr-header .wrap {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 16px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: flex-start;
+}
+
+body.otrish-hub header.otr-header .wrap {
+  max-width: 80rem;
+  height: 72px;
+  gap: 12px;
+  justify-content: flex-start;
+}
+
+header.otr-header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+  text-decoration: none;
+  color: #0b2933;
+  font-family: Vazirmatn, system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: -.01em;
+  white-space: nowrap;
+}
+
+header.otr-header .brand img {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  border-radius: 999px;
+  object-fit: contain;
+}
+
+header.otr-header .brand span,
+body.otrish-hub header.otr-header .brand span {
+  color: #0b2933;
+  font-weight: 800;
+}
+
+header.otr-header nav.top {
+  display: none;
+  align-items: center;
+  gap: 0;
+  margin: 0 auto;
+  padding: 0;
+  flex-wrap: nowrap;
+  font-size: 13px;
+  font-weight: 700;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+header.otr-header nav.top::-webkit-scrollbar {
+  display: none;
+}
+
+body.otrish-hub header.otr-header nav.top {
+  gap: 0;
+  font-size: 13px;
+  margin: 0 auto;
+}
+
+header.otr-header nav.top a,
+body.otrish-hub header.otr-header nav.top a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 12px;
+  color: rgba(11, 41, 51, .8);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color .18s ease, color .18s ease;
+}
+
+header.otr-header nav.top a:hover,
+body.otrish-hub header.otr-header nav.top a:hover {
+  background: #f1f5f9;
+  color: #0b2933;
+}
+
+header.otr-header nav.top a.active,
+header.otr-header nav.top a[aria-current="page"],
+body.otrish-hub header.otr-header nav.top a[aria-current="page"] {
+  background: #f1f5f9;
+  color: #0b2933;
+}
+
+header.otr-header .otr-cta {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: #0b2933;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color .18s ease;
+}
+
+header.otr-header .otr-cta:hover {
+  background: #144f62;
+  color: #fff;
+}
+
+header.otr-header .otr-mmenu-trigger {
+  margin-inline-start: auto;
+}
+
+@media (min-width: 1280px) {
+  header.otr-header nav.top {
+    display: flex;
+  }
+
+  header.otr-header .otr-cta {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 480px) {
+  header.otr-header .wrap {
+    height: 64px;
+    gap: 10px;
+  }
+
+  header.otr-header .brand {
+    font-size: 16px;
+    gap: 8px;
+  }
+
+  header.otr-header .brand img {
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+  }
+}

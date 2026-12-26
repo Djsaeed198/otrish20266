@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+    <meta name="google-site-verification" content="3ruzDMqth4ElmMzKQfqetqI1FLNLdhlQcHtAdkYrZPM">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>پنل مدیریت | اتریش نشین</title>
+<link rel="stylesheet" href="/assets/otrish-fonts-2026.css?v=b3e12ab1">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/iranyekan/iranyekan-400.woff2">
+<link rel="stylesheet" href="/assessment/assets/admin.css?v=20261129login">
+<link rel="stylesheet" href="/assets/admission-admin-20261211e.css?v=4ec91840">
+<link rel="stylesheet" href="/assets/admission-dashboard-20261211a.css?v=66be47f0">
+<style>
+  html,body{background:transparent !important;margin:0}
+  body.admin-body{padding-bottom:0;background:transparent;font-size:14px}
+  body.admin-body::before{display:none}
+  #workspace-admin-bar{padding-top:14px}
+  #top-actions{justify-content:flex-end}
+  .container{width:min(1160px,calc(100% - 8px))}
+  .admin-head{padding-top:6px}
+  .login-wrap{padding-top:18px}
+  /* بخش اخبار: همان سامانهٔ خبری، جاسازی‌شده داخل پنل /workspace */
+  .news-block{margin-top:26px;border:1px solid #e1eaf0;border-radius:20px;background:#fff;overflow:hidden;box-shadow:0 24px 50px -42px rgba(11,41,51,.5)}
+  .news-block__head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 18px 12px;border-bottom:1px solid #eef3f6}
+  .news-block__kicker{display:inline-flex;align-items:center;gap:7px;padding:5px 12px;border-radius:999px;background:#eef4f7;color:#144f62;font-size:11.5px;font-weight:700}
+  .news-block__kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:#f5a623}
+  .news-block h2{margin:6px 0 0;font-size:clamp(17px,2vw,21px);font-weight:800;color:#0b2933;line-height:1.5}
+  .news-block p{margin:4px 0 0;font-size:12.5px;line-height:1.9;color:#5d737c;max-width:70ch}
+  .news-block__body{background:#fbfcfd}
+  .news-block iframe{display:block;width:100%;height:560px;border:0;background:transparent}
+  @media(max-width:640px){.news-block{border-radius:16px}.news-block iframe{height:640px}}
+</style>
+<!-- Google tag (gtag.js) -->
+
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18607440382');
+</script>
+<script defer src="/assets/otrish-tags-defer-20261206.js?v=465c1f2c" data-otr-tags data-ga4="G-B840VNX7Y4" data-ads="AW-18607440382"></script>
+  <script src="https://analytics.ahrefs.com/analytics.js" data-key="/WJQGG9Dltm74NhHWO9snA" async></script>
+</head>
+<body class="admin-body">
+<div id="workspace-admin-root">
+
+<div class="container" id="workspace-admin-bar">
+  <div class="admin-top__actions" id="top-actions" hidden>
+    <span class="admin-top__live" id="live-dot" title="به‌روزرسانی خودکار هر دقیقه"></span>
+    <a class="btn btn--ghost btn--sm" href="#news-block">مدیریت اخبار</a>
+    <a class="btn btn--ghost btn--sm" href="/seo-analyzer" target="_blank" rel="noopener">SEO-Analyzer</a>
+    <span role="group" aria-label="انتخاب سایت" style="display:inline-flex; gap:4px; padding:2px; border:1px solid #d8e4ea; border-radius:10px; background:#f6f9fb;">
+      <a class="btn btn--ghost btn--sm" href="https://dia-co.ir/workspace-admin.html" target="_blank" rel="noopener" style="text-decoration:none">دیاکو</a>
+      <a class="btn btn--sm" href="/workspace-admin.html" aria-current="page" style="text-decoration:none; background:#0b2933; color:#fff">اتریش‌نشین</a>
+    </span>
+    <span style="font-size:11.5px; color:#718891">دپارتمان دیگری را باز کنید، بدون خروج از این صفحه در تب تازه.</span>
+    <button class="btn btn--ghost btn--sm" type="button" id="refresh">به‌روزرسانی</button>
+    <button class="btn btn--ghost btn--sm" type="button" id="logout">خروج</button>
+    <button class="btn btn--ghost btn--sm" type="button" id="logout-all" title="همهٔ نشست‌ها را در همهٔ دستگاه‌ها می‌بندد">خروج از همهٔ دستگاه‌ها</button>
+  </div>
+</div>
+
+<div class="container admin" id="loading-view">
+  <p class="admin-loading">در حال بارگذاری…</p>
+</div>
+
+<main class="container admin login-wrap" id="login-view" hidden>
+  <form class="login-card" id="login-form" novalidate>
+    <div class="login-card__head">
+      <h1>ورود مدیر</h1>
+      <p>برای دیدن درخواست‌های مشاوره همه کاربران، نام کاربری و رمز مدیر را وارد کنید.</p>
+    </div>
+    <div class="login-card__body">
+      <label class="field"><span>نام کاربری</span><input id="login-user" type="text" autocomplete="username" dir="ltr" required></label>
+      <label class="field"><span>رمز عبور</span><input id="login-pass" type="password" autocomplete="current-password" dir="ltr" required></label>
+      <label class="field" id="login-code-field" hidden><span>کد تأیید دو مرحله‌ای</span><input id="login-code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" dir="ltr" placeholder="۱۲۳۴۵۶"></label>
+      <div class="error" id="login-error" role="alert"></div>
+      <button class="btn" type="submit" id="login-btn">ورود به پنل</button>
+      <span class="login-note">این بخش مخصوص مدیر است. برای ورود به پنل، هر بار نام کاربری و رمز عبور لازم است.</span>
+    </div>
+  </form>
+</main>
+
+<main class="container admin" id="panel-view" hidden>
+  <div class="admin-head">
+    <span class="kicker">مدیریت</span>
+    <h1>درخواست‌ها در یک نگاه</h1>
+    <p>درخواست‌های ارزیابی، درخواست‌های فرم خدمات پس از ورود و پیام‌های فرم «ارتباط با ما» را ببینید، جست‌وجو کنید و وضعیت پیگیری هرکدام را مشخص کنید.</p>
+  </div>
+
+  <section aria-label="اتصال به Google Workspace" style="margin:18px 0 20px;border:1px solid #e1eaf0;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 24px 50px -42px rgba(11,41,51,.5)">
+    <div style="background:linear-gradient(270deg,#0b2933,#103845,#081e26);padding:22px 20px;color:#fff">
+      <span style="display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(245,166,35,.35);background:rgba(245,166,35,.15);color:#ffc45c;border-radius:10px;padding:4px 10px;font-size:11.5px;font-weight:800">اتصال مستقیم به Google Workspace</span>
+      <h2 style="margin:10px 0 0;font-size:clamp(17px,2.2vw,22px);font-weight:800;line-height:1.6;color:#fff">همگام‌سازی پرونده با Sheets، Gmail، Drive و Calendar</h2>
+      <p style="margin:8px 0 0;font-size:13px;line-height:2;color:#dbe6ea;max-width:72ch">با اتصال امن حساب گوگل خود، می‌توانید جدول مراحل را به Google Sheets منتقل کنید، نوبت‌های سفارت و MA35 را در Google Calendar ثبت کنید، مدارک را در Drive مدیریت کنید و مکاتبات رسمی را از Gmail پیگیری نمایید.</p>
+    </div>
+    <div style="padding:18px 20px 20px">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px">
+        <div style="border:1px solid #e1eaf0;border-radius:16px;background:#f7fafc;padding:13px 14px"><div dir="ltr" style="font-size:12.5px;font-weight:800;color:#0b2933">Google Sheets</div><div style="margin-top:3px;font-size:11.5px;color:#5d737c">خروجی جدول مراحل</div></div>
+        <div style="border:1px solid #e1eaf0;border-radius:16px;background:#f7fafc;padding:13px 14px"><div dir="ltr" style="font-size:12.5px;font-weight:800;color:#0b2933">Gmail</div><div style="margin-top:3px;font-size:11.5px;color:#5d737c">پیگیری و ارسال نامه</div></div>
+        <div style="border:1px solid #e1eaf0;border-radius:16px;background:#f7fafc;padding:13px 14px"><div dir="ltr" style="font-size:12.5px;font-weight:800;color:#0b2933">Google Drive</div><div style="margin-top:3px;font-size:11.5px;color:#5d737c">بایگانی اسناد پرونده</div></div>
+        <div style="border:1px solid #e1eaf0;border-radius:16px;background:#f7fafc;padding:13px 14px"><div dir="ltr" style="font-size:12.5px;font-weight:800;color:#0b2933">Google Calendar</div><div style="margin-top:3px;font-size:11.5px;color:#5d737c">یادآور وقت سفارت و MA35</div></div>
+      </div>
+      <p style="margin:12px 0 0;font-size:12px;line-height:1.9;color:#718891">اتصال حساب گوگل با ورود امن گوگل انجام می‌شود و توکن دسترسی فقط در حافظهٔ مرورگر می‌ماند؛ هر تغییر در Sheets، Drive، Calendar و Gmail پیش از اجرا از شما تأیید گرفته می‌شود.</p>
+    </div>
+  </section>
+
+  <div class="admin-stats" id="stats"></div>
+
+  <div class="admin-insights" id="insights" hidden></div>
+
+  <div class="admin-note">
+    <span class="ic" data-icon="info"></span>
+    <div>
+      <b>این فهرست روی سرور ذخیره می‌شود و برای هر دستگاهی که با همین حساب وارد شود یکی است.</b>
+      <span>هر درخواست جدید بلافاصله اینجا دیده می‌شود. برای دیدن تغییرات دیگران، دکمه «به‌روزرسانی» را بزنید؛ صفحه هر دقیقه هم خودکار تازه می‌شود.</span>
+    </div>
+  </div>
+
+  <div class="admin-toolbar">
+    <div class="admin-tabs" role="tablist" aria-label="بخش‌های پنل مدیریت">
+      <button class="is-active" type="button" data-admin-tab="assessment" role="tab" aria-selected="true">درخواست‌های ارزیابی <span id="tab-count-assessment">۰</span></button>
+      <button type="button" data-admin-tab="after" role="tab" aria-selected="false">خدمات پس از ورود <span id="tab-count-after">۰</span></button>
+      <button type="button" data-admin-tab="needs" role="tab" aria-selected="false">ثبت کسب‌وکار <span id="tab-count-needs">۰</span></button>
+      <button type="button" data-admin-tab="messages" role="tab" aria-selected="false">پیام‌های ارتباط با ما <span id="tab-count-messages">۰</span></button>
+    </div>
+    <div class="admin-tools">
+      <input id="search" type="search" placeholder="جست‌وجوی نام، شماره، کد، شهر یا خدمت…">
+      <select id="sort-by" class="admin-select" aria-label="مرتب‌سازی فهرست">
+        <option value="new">جدیدترین</option>
+        <option value="score">بیشترین امتیاز</option>
+        <option value="route">مسیر</option>
+      </select>
+      <select id="route-filter" class="admin-select" aria-label="فیلتر مسیر مهاجرت">
+        <option value="">همه مسیرها</option>
+      </select>
+      <select id="score-filter" class="admin-select" aria-label="فیلتر بازهٔ امتیاز">
+        <option value="">همه امتیازها</option>
+        <option value="high">۷۰ و بالاتر</option>
+        <option value="mid">۵۰ تا ۶۹</option>
+        <option value="low">کمتر از ۵۰</option>
+        <option value="none">بدون امتیاز</option>
+      </select>
+      <select id="follow-filter" class="admin-select" aria-label="فیلتر وضعیت پیگیری">
+        <option value="">همه وضعیت‌ها</option>
+        <option value="open">پاسخ داده نشده</option>
+        <option value="new">جدید</option>
+        <option value="progress">در حال پیگیری</option>
+        <option value="done">پاسخ داده شد</option>
+      </select>
+      <details class="export-menu" id="export-menu" data-assessment-export>
+        <summary class="btn btn--ghost btn--sm">خروجی</summary>
+        <div class="export-menu__list">
+          <button type="button" id="export-csv">CSV خلاصه</button>
+          <button type="button" id="export-csv-full">CSV کامل</button>
+          <button type="button" id="export-csv-pending">CSV بی‌پاسخ‌ها</button>
+          <button type="button" id="export-json">JSON کامل</button>
+        </div>
+      </details>
+      <button class="btn btn--ghost btn--sm" type="button" id="export-backup" title="دریافت همهٔ درخواست‌ها و ثبت کسب‌وکارها در یک فایل">دانلود بکاپ</button>
+    </div>
+  </div>
+
+  <div id="panel" class="admin-panel"></div>
+
+  <section class="news-block" id="news-block" aria-label="مدیریت اخبار سایت">
+    <div class="news-block__head">
+      <div>
+        <span class="news-block__kicker">اخبار و محتوا</span>
+        <h2>مدیریت اخبار سایت</h2>
+        <p>آرشیو خبرهای اتریش، جست‌وجو در سامانهٔ خبری، افزودن خبر تازه، تولید خودکار با هوش مصنوعی، ویرایش، پیش‌نویس و زمان‌بندی — همه در همین صفحه.</p>
+      </div>
+      <a class="btn btn--ghost btn--sm" href="/admin/news" target="_blank" rel="noopener">پنجرهٔ بزرگ‌تر ↗</a>
+    </div>
+    <div class="news-block__body">
+      <iframe id="news-frame" title="مدیریت اخبار سایت" src="/admin/news?embed=1" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <details class="admin-log" id="login-log">
+    <summary>بازبینی لاگ ورود</summary>
+    <p class="admin-log__hint">۲۰۰ تلاش آخر ورود به پنل: موفق، رمز غلط و کد غلط.</p>
+    <button class="btn btn--ghost btn--sm" type="button" id="login-log-load">نمایش لاگ</button>
+    <div id="login-log-body" class="admin-log__body"></div>
+  </details>
+
+  <p class="admin-foot">اطلاعات تماس متقاضیان فقط برای هماهنگی مشاوره استفاده شود. این صفحه در موتورهای جست‌وجو نمایه نمی‌شود.</p>
+</main>
+
+</div>
+<script src="/assessment/assets/admin.js?v=20261212logout-all"></script>
+<script src="/assets/admission-data.js?v=e6045c71"></script>
+<script src="/assets/admission-institutions.js?v=ce3a7db1"></script>
+<script src="/assets/admission-docs.js?v=1345be28"></script>
+<script src="/assets/admission-admin-20261211s.js?v=3d4f66f4"></script>
+<script>
+  /* ارتفاع پنل را به صفحهٔ میزبان (/workspace) خبر می‌دهد تا قاب بدون اسکرول داخلی باز شود. */
+  (function () {
+    var root = document.getElementById('workspace-admin-root');
+    function report() {
+      try {
+        var box = root ? root.getBoundingClientRect().height : document.documentElement.scrollHeight;
+        var height = Math.ceil(box) + 24;
+        parent.postMessage({ type: 'otrish-admin-height', height: height }, location.origin);
+      } catch (error) { /* خارج از قاب */ }
+    }
+    window.addEventListener('load', report);
+    if ('ResizeObserver' in window && root) {
+      new ResizeObserver(report).observe(root);
+    } else {
+      setInterval(report, 800);
+    }
+    document.addEventListener('click', function () { setTimeout(report, 350); });
+    document.addEventListener('input', function () { setTimeout(report, 350); });
+    setInterval(report, 2000);
+    /* ارتفاع صفحهٔ مدیریت خبر داخل قاب را بگیر و قاب را به همان اندازه باز کن */
+    window.addEventListener('message', function (event) {
+      if (event.origin !== location.origin) return;
+      var data = event.data || {};
+      if (data.type !== 'otrish-news-height') return;
+      var frame = document.getElementById('news-frame');
+      if (!frame) return;
+      var height = Math.max(420, Math.min(6000, Number(data.height) || 0));
+      if (Math.abs(frame.getBoundingClientRect().height - height) > 8) frame.style.height = height + 'px';
+      setTimeout(report, 60);
+    });
+  })();
+</script>
+<script defer src="/assets/otrish-conversions-2026.js?v=6a59af88"></script>
+</body>
+</html>

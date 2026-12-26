@@ -1,0 +1,143 @@
+/* Otrish-neshin — Rechner-Sektion /de/tools/
+   An das persische Werkzeug-Template (hz-* + tp, tools.css) angepasst:
+   gleiche Karten, Chips, Formulare, Ergebnisboxen und Farben.
+
+   Change log:
+     2026-12-21  Full rewrite to match the Persian tool widget (.otr-* in
+                 tools.css): hub cards with category colours, form fields,
+                 result boxes, tables, checklists and progress bars.
+     2026-12-21  Now inlined in each tool page by theme.head (no extra request);
+                 tool scripts are bundled into de-tools-bundle.js by
+                 tools_build.py (registry-de-1..4 + tools-de.js). */
+
+/* ---------- Hub: Filter, Suche, Karten ---------- */
+.dt-hub-controls { margin: 0; }
+.dt-cats { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 10px; }
+.dt-cat {
+  border-radius: 9px; padding: 6px 12px; font: inherit; font-size: 12px; font-weight: 800;
+  background: #fff; border: 1px solid #e6e9ef; color: #2c4149; cursor: pointer; transition: .15s;
+}
+.dt-cat:hover { border-color: #14483a; }
+.dt-cat[aria-pressed="true"] { background: #14483a; border-color: #14483a; color: #fff; }
+.dt-search { position: relative; margin: 6px 0 4px; }
+.dt-search input {
+  width: 100%; border: 1px solid #e6e9ef; background: #f7f8fa; border-radius: 12px;
+  padding: 11px 14px; font: inherit; font-size: 13px; color: #0b2933;
+}
+.dt-search input:focus { outline: 2px solid rgba(201, 146, 47, .35); outline-offset: 1px; }
+.dt-count { font-size: 11.5px; color: #6a7c83; margin: 8px 2px 12px; }
+.dt-groups { display: grid; gap: 4px; }
+.dt-group { margin: 0; }
+.dt-group-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 14px 0 8px; padding: 0; border: 0; }
+.dt-group-head h2 { margin: 0; font-size: 13.5px; font-weight: 800; color: #14483a; }
+.dt-group-head span { font-size: 10.5px; font-weight: 700; background: #eef6f2; color: #1e6a50; border-radius: 999px; padding: 2px 9px; }
+.dt-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.dt-card {
+  display: flex; flex-direction: column; gap: 6px; padding: 14px; min-height: 0;
+  border-radius: 14px; background: #fff; border: 1px solid #e6e9ef;
+  box-shadow: inset 0 2px 0 0 var(--catc, #cfd8dd);
+  text-decoration: none; color: inherit; transition: .16s;
+}
+.dt-card:hover {
+  transform: translateY(-1px); border-color: #bcd9cd;
+  box-shadow: inset 0 2px 0 0 var(--catc, #cfd8dd), 0 18px 32px -30px rgba(10, 40, 30, .5);
+  color: inherit;
+}
+.dt-chip {
+  align-self: flex-start; background: var(--catsoft, #f2f4f7); color: var(--catink, #5b6d75);
+  border-radius: 6px; padding: 2px 8px; font-size: 10px; font-weight: 800;
+}
+.dt-card h3 { margin: 0; font-size: 13.5px; font-weight: 800; line-height: 1.75; color: #0b2933; }
+.dt-card p { margin: 0; font-size: 11.5px; line-height: 1.85; color: #5f7078; }
+.dt-card b {
+  margin-top: 2px; align-self: flex-start; display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 12px; border-radius: 9px; font-size: 11.5px; font-weight: 800;
+  background: #eef6f2; color: #1b5c46; border: 1px solid #cfe6db;
+}
+.dt-card:hover b { background: #1b5c46; color: #fff; border-color: #1b5c46; }
+.dt-fallback-note { font-size: 12px; color: #6a7c83; margin: 0 0 12px; }
+
+/* Themenfarben (wie die Kategorien im persischen Werkzeugkasten) */
+.dt-card[data-cat="Aufenthalt & Visum"] { --catc: #1f7a5c; --catsoft: #e9f5ef; --catink: #0d3b30; }
+.dt-card[data-cat="Steuern & Gehalt"] { --catc: #2a4d8f; --catsoft: #ecf1fb; --catink: #111f38; }
+.dt-card[data-cat="Wohnen & Leben"] { --catc: #96502f; --catsoft: #faeee6; --catink: #3f2013; }
+.dt-card[data-cat="Arbeit & Versicherung"] { --catc: #5a3a8c; --catsoft: #f2ecfb; --catink: #291740; }
+.dt-card[data-cat="Deutsch"] { --catc: #8d2a41; --catsoft: #fbebef; --catink: #3a1220; }
+.dt-card[data-cat="Mobilität"] { --catc: #2c688c; --catsoft: #e8f3fa; --catink: #0f2436; }
+.dt-card[data-cat="Vorlagen & Orientierung"] { --catc: #46505a; --catsoft: #eef1f3; --catink: #191e22; }
+
+/* ---------- Rechner-Widget (im hz-card) ---------- */
+#otr-tool { margin: 0; }
+.dt-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.dt-field { display: flex; flex-direction: column; gap: 6px; }
+.dt-field label { font-size: 12px; font-weight: 800; color: var(--c1, #144f62); }
+.dt-field input, .dt-field select {
+  width: 100%; border: 1px solid #e6e9ef; background: #f9fafb; border-radius: 11px;
+  padding: 10px 12px; font: inherit; font-size: 13.5px; color: #0b2933;
+}
+.dt-field input:focus, .dt-field select:focus {
+  outline: 2px solid var(--csoft, rgba(201, 146, 47, .35)); outline-offset: 1px;
+  border-color: var(--c2, #144f62);
+}
+.dt-field input[type=number] { -moz-appearance: textfield; appearance: textfield; }
+.dt-field input[type=number]::-webkit-outer-spin-button,
+.dt-field input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.dt-out { margin-top: 16px; }
+.dt-out__head {
+  background: var(--csoft, #fdf8ee); border: 1px solid var(--csoft, rgba(201, 146, 47, .3));
+  border-radius: 16px; padding: 14px 16px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;
+}
+.dt-out__head b { font-size: 23px; line-height: 1.45; font-weight: 800; color: var(--c1, #0b2933); }
+.dt-out__head span { font-size: 12.5px; color: #33474f; }
+.dt-rows { margin: 12px 0 0; display: grid; gap: 2px; }
+.dt-row {
+  display: flex; justify-content: space-between; gap: 10px; font-size: 13px;
+  padding: 8px 2px; border-bottom: 1px dashed rgba(11, 41, 51, .12);
+}
+.dt-row b { font-weight: 800; color: var(--c1, #144f62); font-variant-numeric: tabular-nums; }
+.dt-verdict {
+  margin-top: 12px; font-size: 12.5px; font-weight: 700; padding: 10px 14px; border-radius: 12px;
+  background: var(--csoft, #eef5f3); color: var(--c1, #14543f);
+}
+.dt-verdict--no { background: #fdeef1; color: #a01229; }
+table.dt-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 12.5px; }
+table.dt-table th, table.dt-table td {
+  padding: 9px 8px; border-bottom: 1px solid rgba(11, 41, 51, .12); text-align: left;
+}
+table.dt-table th { background: var(--csoft, #f8f3e9); font-size: 11.5px; font-weight: 800; color: var(--c1, #144f62); }
+.dt-list { margin: 10px 0 0; padding: 0; list-style: none; display: grid; gap: 7px; }
+.dt-list li { font-size: 12.5px; display: flex; gap: 8px; align-items: flex-start; color: #33474f; }
+.dt-list li::before {
+  content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--c2, #c9922f);
+  margin-top: 9px; flex: none;
+}
+.dt-note {
+  margin-top: 12px; font-size: 11.5px; color: #6b7c83; background: #fbfcfd;
+  border: 1px solid #eef0f4; border-radius: 12px; padding: 10px 14px; line-height: 1.95;
+}
+.dt-warn {
+  margin-top: 10px; background: var(--csoft, #fdf6e7); border: 1px solid var(--csoft, rgba(201, 146, 47, .35));
+  color: var(--c1, #7a4f11); border-radius: 12px; padding: 10px 14px; font-size: 12px;
+}
+.dt-progress { height: 8px; background: var(--csoft, #eee7dd); border-radius: 99px; overflow: hidden; margin: 10px 0 4px; }
+.dt-progress i { display: block; height: 100%; background: var(--c2, #0b2933); width: 0; transition: width .25s; }
+.dt-check {
+  display: flex; gap: 9px; align-items: flex-start; font-size: 13px; padding: 7px 0;
+  border-bottom: 1px dashed rgba(11, 41, 51, .12); cursor: pointer;
+}
+.dt-check input { margin-top: 5px; width: 17px; height: 17px; accent-color: var(--c2, #0b2933); flex: none; }
+.dt-check span.done { text-decoration: line-through; color: #9aa6ab; }
+.dt-copy { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.dt-copy button {
+  border: 1px solid var(--c2, #0b2933); background: #fff; color: var(--c1, #0b2933);
+  border-radius: 11px; padding: 8px 14px; font: inherit; font-size: 12px; font-weight: 800; cursor: pointer;
+}
+.dt-copy button:hover { background: var(--csoft, #f4efe6); }
+.dt-letter {
+  width: 100%; margin-top: 12px; border: 1px solid #e6e9ef; border-radius: 12px; padding: 12px;
+  font: inherit; font-size: 12.5px; line-height: 1.9; background: #fbfcfd; color: #0b2933;
+}
+
+@media (max-width: 760px) {
+  .dt-grid { grid-template-columns: 1fr; }
+}

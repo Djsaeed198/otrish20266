@@ -1,0 +1,10 @@
+/* فونت‌های اتریش‌نشین — ایران یکان (IRANYekan) به‌صورت محلی */
+/* ایران یکان جای وزیرمتن نشسته و با همان نام داخلی Vazirmatn معرفی شده تا همهٔ استایل‌های موجود بدون تغییر از آن استفاده کنند. */
+@font-face{font-family:'Vazirmatn';font-style:normal;font-weight:100;font-display:swap;src:url('/assets/fonts/iranyekan/iranyekan-100.woff2') format('woff2')}
+@font-face{font-family:'Vazirmatn';font-style:normal;font-weight:300;font-display:swap;src:url('/assets/fonts/iranyekan/iranyekan-300.woff2') format('woff2')}
+@font-face{font-family:'Vazirmatn';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/iranyekan/iranyekan-400.woff2') format('woff2')}
+@font-face{font-family:'Vazirmatn';font-style:normal;font-weight:500;font-display:swap;src:url('/assets/fonts/iranyekan/iranyekan-400.woff2') format('woff2')}
+@font-face{font-family:'Vazirmatn';font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/iranyekan/iranyekan-700.woff2') format('woff2')}
+@font-face{font-family:'Vazirmatn';font-style:normal;font-weight:800;font-display:swap;src:url('/assets/fonts/iranyekan/iranyekan-800.woff2') format('woff2')}
+@font-face{font-family:'Vazirmatn';font-style:normal;font-weight:900;font-display:swap;src:url('/assets/fonts/iranyekan/iranyekan-800.woff2') format('woff2')}
+/* تیترها (۸۰۰) دوباره با فایل واقعی ExtraBold نمایش داده می‌شوند. برای کم‌کردن تعداد فایل‌ها: ۹۰۰ (Black) هم از همان ۸۰۰ استفاده می‌کند، ۵۰۰ از ۴۰۰ و ۶۰۰ از ۷۰۰؛ فایل‌های فونت هم به گلیف‌های واقعی سایت محدود شده‌اند (scripts/subset-iranyekan-fonts.py). */

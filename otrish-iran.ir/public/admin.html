@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>پنل مدیریت | اتریش نشین</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b2933'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-size='22' font-weight='700' fill='%23f5a623' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/otrish-fonts-2026.css?v=20261206">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/vazirmatn-400-arabic.woff2">
+<link rel="stylesheet" href="assets/admin.css?v=20261123n">
+<link rel="stylesheet" href="/assets/admission-admin.css?v=20261210">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18607440382"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18607440382');
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=G-B840VNX7Y4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+</head>
+<body class="admin-body">
+
+<header class="admin-top">
+  <div class="container admin-top__in">
+    <a class="brand" href="index.html">
+      <img class="brand__logo" src="assets/logo.svg" alt="اتریش نشین">
+      <span class="brand__txt">
+        <strong>اتریش نشین</strong>
+        <small>پنل مدیریت درخواست‌ها</small>
+      </span>
+    </a>
+    <div class="admin-top__actions" id="top-actions" hidden>
+      <span class="admin-top__live" id="live-dot" title="به‌روزرسانی خودکار هر دقیقه"></span>
+      <button class="btn btn--ghost btn--sm" type="button" id="refresh">به‌روزرسانی</button>
+      <button class="btn btn--ghost btn--sm" type="button" id="logout">خروج</button>
+      <button class="btn btn--ghost btn--sm" type="button" id="logout-all" title="همهٔ نشست‌ها را در همهٔ دستگاه‌ها می‌بندد">خروج از همهٔ دستگاه‌ها</button>
+      <a class="btn btn--sm" href="index.html">بازگشت به سامانه</a>
+    </div>
+  </div>
+</header>
+
+<div class="container admin" id="loading-view">
+  <p class="admin-loading">در حال بارگذاری…</p>
+</div>
+
+<main class="container admin login-wrap" id="login-view" hidden>
+  <form class="login-card" id="login-form" novalidate>
+    <div class="login-card__head">
+      <img class="login-card__logo" src="assets/logo.svg" alt="اتریش نشین">
+      <h1>ورود مدیر</h1>
+      <p>برای دیدن درخواست‌های مشاوره همه کاربران، نام کاربری و رمز مدیر را وارد کنید.</p>
+    </div>
+    <div class="login-card__body">
+      <label class="field"><span>نام کاربری</span><input id="login-user" type="text" autocomplete="username" dir="ltr" required></label>
+      <label class="field"><span>رمز عبور</span><input id="login-pass" type="password" autocomplete="current-password" dir="ltr" required></label>
+      <label class="field" id="login-code-field" hidden><span>کد تأیید دو مرحله‌ای</span><input id="login-code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" dir="ltr" placeholder="۱۲۳۴۵۶"></label>
+      <div class="error" id="login-error" role="alert"></div>
+      <button class="btn" type="submit" id="login-btn">ورود به پنل</button>
+      <span class="login-note">این بخش مخصوص مدیر است. نشست شما تا ۲۴ ساعت فعال می‌ماند و با دکمه «خروج» بسته می‌شود.</span>
+    </div>
+  </form>
+</main>
+
+<main class="container admin" id="panel-view" hidden>
+  <div class="admin-head">
+    <span class="kicker">مدیریت</span>
+    <h1>درخواست‌ها در یک نگاه</h1>
+    <p>درخواست‌های ارزیابی، درخواست‌های فرم خدمات پس از ورود و پیام‌های فرم «ارتباط با ما» را ببینید، جست‌وجو کنید و وضعیت پیگیری هرکدام را مشخص کنید.</p>
+  </div>
+
+  <div class="admin-stats" id="stats"></div>
+
+  <div class="admin-insights" id="insights" hidden></div>
+
+  <div class="admin-note">
+    <span class="ic" data-icon="info"></span>
+    <div>
+      <b>این فهرست روی سرور ذخیره می‌شود و برای هر دستگاهی که با همین حساب وارد شود یکی است.</b>
+      <span>هر درخواست جدید بلافاصله اینجا دیده می‌شود. برای دیدن تغییرات دیگران، دکمه «به‌روزرسانی» را بزنید؛ صفحه هر دقیقه هم خودکار تازه می‌شود.</span>
+    </div>
+  </div>
+
+  <div class="admin-toolbar">
+    <div class="admin-tabs" role="tablist" aria-label="بخش‌های پنل مدیریت">
+      <button class="is-active" type="button" data-admin-tab="assessment" role="tab" aria-selected="true">درخواست‌های ارزیابی <span id="tab-count-assessment">۰</span></button>
+      <button type="button" data-admin-tab="after" role="tab" aria-selected="false">خدمات پس از ورود <span id="tab-count-after">۰</span></button>
+      <button type="button" data-admin-tab="needs" role="tab" aria-selected="false">ثبت کسب‌وکار <span id="tab-count-needs">۰</span></button>
+      <button type="button" data-admin-tab="messages" role="tab" aria-selected="false">پیام‌های ارتباط با ما <span id="tab-count-messages">۰</span></button>
+    </div>
+    <div class="admin-tools">
+      <input id="search" type="search" placeholder="جست‌وجوی نام، شماره، کد، شهر یا خدمت…">
+      <select id="sort-by" class="admin-select" aria-label="مرتب‌سازی فهرست">
+        <option value="new">جدیدترین</option>
+        <option value="score">بیشترین امتیاز</option>
+        <option value="route">مسیر</option>
+      </select>
+      <select id="route-filter" class="admin-select" aria-label="فیلتر مسیر مهاجرت">
+        <option value="">همه مسیرها</option>
+      </select>
+      <select id="score-filter" class="admin-select" aria-label="فیلتر بازهٔ امتیاز">
+        <option value="">همه امتیازها</option>
+        <option value="high">۷۰ و بالاتر</option>
+        <option value="mid">۵۰ تا ۶۹</option>
+        <option value="low">کمتر از ۵۰</option>
+        <option value="none">بدون امتیاز</option>
+      </select>
+      <select id="follow-filter" class="admin-select" aria-label="فیلتر وضعیت پیگیری">
+        <option value="">همه وضعیت‌ها</option>
+        <option value="open">پاسخ داده نشده</option>
+        <option value="new">جدید</option>
+        <option value="progress">در حال پیگیری</option>
+        <option value="done">پاسخ داده شد</option>
+      </select>
+      <details class="export-menu" id="export-menu" data-assessment-export>
+        <summary class="btn btn--ghost btn--sm">خروجی</summary>
+        <div class="export-menu__list">
+          <button type="button" id="export-csv">CSV خلاصه</button>
+          <button type="button" id="export-csv-full">CSV کامل</button>
+          <button type="button" id="export-csv-pending">CSV بی‌پاسخ‌ها</button>
+          <button type="button" id="export-json">JSON کامل</button>
+        </div>
+      </details>
+      <button class="btn btn--ghost btn--sm" type="button" id="export-backup" title="دریافت همهٔ درخواست‌ها و ثبت کسب‌وکارها در یک فایل">دانلود بکاپ</button>
+    </div>
+  </div>
+
+  <div id="panel" class="admin-panel"></div>
+
+  <details class="admin-log" id="login-log">
+    <summary>بازبینی لاگ ورود</summary>
+    <p class="admin-log__hint">۲۰۰ تلاش آخر ورود به پنل: موفق، رمز غلط و کد غلط.</p>
+    <button class="btn btn--ghost btn--sm" type="button" id="login-log-load">نمایش لاگ</button>
+    <div id="login-log-body" class="admin-log__body"></div>
+  </details>
+
+  <p class="admin-foot">اطلاعات تماس متقاضیان فقط برای هماهنگی مشاوره استفاده شود. این صفحه در موتورهای جست‌وجو نمایه نمی‌شود.</p>
+</main>
+
+<script src="assets/admin.js?v=20261211admjump2"></script>
+<script src="/assets/admission-data.js?v=20261210"></script>
+<script src="/assets/admission-admin.js?v=20261210"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+/* ==========================================================================
+   بخش «اقدامات ضروری ۸گانه پس از ورود به اتریش» صفحهٔ اصلی: از گرید به اسلایدر
+   افقی. در همهٔ اندازه‌های صفحه کارت‌ها در یک ردیف کنار هم می‌لغزند تا بخش کم‌جا
+   تر شود؛ با دکمه‌های چپ/راست هم می‌شود جابه‌جا شد. بقیهٔ بخش‌ها دست‌نخورده‌اند.
+   ========================================================================== */
+
+.otr-arr-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 12px;
+}
+
+.otr-arr-nav button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid #cfe0e5;
+  background: #ffffff;
+  color: #0b2933;
+  box-shadow: 0 2px 8px rgba(11, 41, 51, 0.07);
+  cursor: pointer;
+  transition: background-color 0.18s, border-color 0.18s, opacity 0.18s, transform 0.18s;
+}
+
+.otr-arr-nav button:hover:not(:disabled) {
+  background: #f2f8fa;
+  border-color: #0e5568;
+}
+
+.otr-arr-nav button:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.otr-arr-nav button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.otr-arr-nav svg {
+  width: 20px;
+  height: 20px;
+}
+
+.otr-arr-track {
+  display: flex !important;
+  grid-template-columns: none !important;
+  gap: 14px !important;
+  overflow-x: auto !important;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  touch-action: pan-x;
+  padding-bottom: 10px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.otr-arr-track::-webkit-scrollbar {
+  display: none;
+}
+
+.otr-arr-track > * {
+  scroll-snap-align: start;
+}
+
+/* در موبایل خود بخش دکمه‌های کشیدن دارد؛ دکمه‌های تکراری را پنهان می‌کنیم. */
+@media (max-width: 767px) {
+  .otr-arr-nav {
+    display: none !important;
+  }
+}
+
+/* در تبلت و دسکتاپ به‌جای گرید دو/چهارستونه، یک ردیف اسلایدر. */
+@media (min-width: 768px) {
+  .otr-arr-track > * {
+    flex: 0 0 calc(50% - 8px) !important;
+    width: auto !important;
+    max-width: none !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .otr-arr-track > * {
+    flex: 0 0 calc(25% - 11px) !important;
+  }
+}

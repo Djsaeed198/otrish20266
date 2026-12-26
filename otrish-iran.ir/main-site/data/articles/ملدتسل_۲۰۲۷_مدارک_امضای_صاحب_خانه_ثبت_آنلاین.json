@@ -1,0 +1,229 @@
+{
+  "id": "news-ملدتسل_۲۰۲۷_مدارک_امضای_صاحب_خانه_ثبت_آنلاین",
+  "slug": "ملدتسل_۲۰۲۷_مدارک_امضای_صاحب_خانه_ثبت_آنلاین",
+  "seoTitle": "Meldezettel ۲۰۲۷: مدارک، امضای Unterkunftgeber و ثبت آنلاین",
+  "metaDescription": "Meldezettel — ثبت اقامت در اتریش: مهلت سه‌روزه، امضای Unterkunftgeber و تکالیف قانونی او، مدارک لازم، ثبت آنلاین با ID Austria، Meldebestätigung، تغییر نشانی و…",
+  "canonicalUrl": "https://otrish-iran.ir/article/%D9%85%D9%84%D8%AF%D8%AA%D8%B3%D9%84_%DB%B2%DB%B0%DB%B2%DB%B7_%D9%85%D8%AF%D8%A7%D8%B1%DA%A9_%D8%A7%D9%85%D8%B6%D8%A7%DB%8C_%D8%B5%D8%A7%D8%AD%D8%A8_%D8%AE%D8%A7%D9%86%D9%87_%D8%AB%D8%A8%D8%AA_%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86",
+  "ogImagePath": "/assets/news/meldezettel-2027.webp",
+  "keywords": [
+    "Meldezettel",
+    "ثبت اقامت در اتریش",
+    "Unterkunftgeber",
+    "Meldebestätigung",
+    "ثبت نشانی آنلاین اتریش",
+    "ID Austria Meldezettel",
+    "Abmeldung اتریش"
+  ],
+  "category": "life-austria",
+  "categoryLabel": "زندگی شهری، مسکن و حمل‌ونقل",
+  "title": "Meldezettel ۲۰۲۷: مدارک، امضای Unterkunftgeber و ثبت آنلاین",
+  "shortSubtitle": "ثبت اقامت در اتریش: مهلت سه‌روزه، امضای Unterkunftgeber و تکالیف قانونی او، مدارک لازم، ثبت آنلاین با ID Austria، Meldebestätigung، تغییر نشانی و Abmeldung، و جریمه‌های تا ۷۲۶ یورو.",
+  "readingMinutes": 3,
+  "publishedDateFa": "۸ دسامبر ۲۰۲۶",
+  "publishedIso": "2026-12-08T12:00:00+01:00",
+  "author": "تحریریهٔ اتریش‌نشین",
+  "reviewedBy": "کارگروه تحریریه و پژوهش‌های اتریش‌نشین (Otrish-neshin · Wien)",
+  "officialSourcesText": "دولت اتریش — ثبت اقامت، مهلت سه‌روزه و جریمه‌ها، Meldegesetz 1991 — بند ۸ (تکالیف Unterkunftgeber) و بند ۹، Meldebestätigung — انواع و روش درخواست، شهرداری وین — مدارک ثبت نشانی، oesterreich.gv.at — ثبت حضوری و آنلاین (ID Austria)",
+  "heroImage": "/assets/news/meldezettel-2027.webp",
+  "heroImageAlt": "Meldezettel ۲۰۲۷: مدارک، امضای Unterkunftgeber و ثبت آنلاین",
+  "heroImageCaption": "ثبت اقامت در اتریش: مهلت سه‌روزه، امضای Unterkunftgeber و تکالیف قانونی او، مدارک لازم، ثبت آنلاین با ID Austria، Meldebestätigung، تغییر نشانی و Abmeldung، و جریمه‌های تا ۷۲۶ یورو.",
+  "midImage": "/assets/news/meldezettel-2027.webp",
+  "midImageAlt": "Meldezettel ۲۰۲۷: مدارک، امضای Unterkunftgeber و ثبت آنلاین",
+  "midImageCaption": "ثبت اقامت در اتریش: مهلت سه‌روزه، امضای Unterkunftgeber و تکالیف قانونی او، مدارک لازم، ثبت آنلاین با ID Austria، Meldebestätigung، تغییر نشانی و Abmeldung، و جریمه‌های تا ۷۲۶ یورو.",
+  "midImageAfterSectionId": "three-days",
+  "relatedServiceId": "srv-settlement-ma35",
+  "relatedCalculatorTab": "brutto",
+  "blufSummary": "Meldezettel اولین کاغذ رسمی زندگی شما در اتریش است و برخلاف اسمش، چیزی بیشتر از یک فرم است: بدون آن، نه حساب بانکی کامل باز می‌شود، نه بیمه به‌سادگی جابه‌جا می‌شود و نه پروندهٔ اقامت پیش می‌رود. سه چیز را باید بدانید: مهلت ثبت سه روز است، فرم باید امضای Unterkunftgeber (صاحب اقامتگاه) را داشته باشد، و ثبت اقامت بدون سکونت واقعی («Scheinmeldung») تخلف است.",
+  "toc": [
+    {
+      "id": "what",
+      "label": "Meldezettel دقیقاً چیست؟"
+    },
+    {
+      "id": "three-days",
+      "label": "مهلت سه‌روزه و پیامد تأخیر"
+    },
+    {
+      "id": "host",
+      "label": "امضای Unterkunftgeber: چه کسی و با چه شرایطی"
+    },
+    {
+      "id": "docs",
+      "label": "مدارک لازم"
+    },
+    {
+      "id": "online",
+      "label": "ثبت آنلاین با ID Austria"
+    },
+    {
+      "id": "confirmation",
+      "label": "Meldebestätigung و کاربردهایش"
+    },
+    {
+      "id": "move",
+      "label": "تغییر نشانی و Abmeldung"
+    },
+    {
+      "id": "checklist",
+      "label": "چک‌لیست یک‌صفحه‌ای ثبت اقامت"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what",
+      "title": "Meldezettel دقیقاً چیست؟",
+      "paragraphs": [
+        "Meldezettel امروز فقط نام فرم درخواست ثبت اقامت است. دفتر ثبت (Meldebehörde) اطلاعات آن را در ثبت مرکزی اقامت (ZMR) وارد می‌کند و به شما «تأییدیهٔ ثبت» می‌دهد. مهر قدیمی روی همان فرم، جای خود را به این تأییدیه داده است. اگر جایی به «مدرک نشانی» نیاز دارید، باید Meldebestätigung جدا بگیرید."
+      ]
+    },
+    {
+      "id": "three-days",
+      "title": "مهلت سه‌روزه و پیامد تأخیر",
+      "paragraphs": [
+        "هر کسی که در اتریش اقامت می‌گیرد، باید ظرف سه روز پس از ورود به خانه/اتاق، خود را ثبت کند. این قاعده برای اقامت اصلی و دوم (Hauptwohnsitz / Nebenwohnsitz) یکی است و شامل افراد زیر ۱۸ سال که با شما زندگی می‌کنند هم می‌شود.",
+        "در عمل جریمهٔ حداکثری برای تأخیر ساده کمتر پیش می‌آید، اما ثبت صوری می‌تواند پایهٔ اقامت و حتی وضعیت مالیاتی شما را خراب کند؛ فقط جایی ثبت کنید که واقعاً زندگی می‌کنید."
+      ],
+      "table": {
+        "headers": [
+          "تخلف",
+          "جریمه"
+        ],
+        "rows": [
+          [
+            "ثبت‌نکردن یا ثبت دیرهنگام اقامت",
+            "تا ۷۲۶ یورو"
+          ],
+          [
+            "تکرار تخلف",
+            "تا ۲٬۱۸۰ یورو"
+          ],
+          [
+            "امضای نادرست Unterkunftgeber (نفی سکونت واقعی)",
+            "تا ۳۶۰ یورو"
+          ],
+          [
+            "ترتیب دادن ثبت صوری با دریافت پول",
+            "تا ۱٬۵۰۰ یورو"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "host",
+      "title": "امضای Unterkunftgeber: چه کسی و با چه شرایطی",
+      "paragraphs": [
+        "قانون ثبت اقامت (Meldegesetz) می‌گوید صاحب اقامتگاه باید همهٔ فرم‌های امضاشده توسط متقاضی را با نام خوانا امضا کند. سه حالت رایج:",
+        "صاحب اقامتگاه اگر بداند فرد واقعاً وارد نشده یا ظرف یک هفته وارد نمی‌شود، باید از امضا خودداری کند. اگر بعداً بفهمد ثبت انجام نشده، باید ظرف ۱۴ روز به دفتر ثبت اطلاع بدهد."
+      ],
+      "bullets": [
+        {
+          "text": "مالک خانه هستید و خودتان می‌روید: هم به‌عنوان متقاضی و هم به‌عنوان Unterkunftgeber امضا می‌کنید."
+        },
+        {
+          "text": "مستأجر اصلی هستید و خودتان می‌روید: مالک یا مدیر ساختمان به‌عنوان Unterkunftgeber امضا می‌کند."
+        },
+        {
+          "text": "مستأجر اصلی هستید و فرد دیگری می‌آید: شما به‌عنوان Unterkunftgeber امضای او را تأیید می‌کنید."
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "title": "مدارک لازم",
+      "paragraphs": [],
+      "bullets": [
+        {
+          "text": "فرم Meldezettel کامل و امضاشده (توسط شما و Unterkunftgeber)."
+        },
+        {
+          "text": "گذرنامه یا کارت شناسایی معتبر (اصل یا کپی برابر اصل)."
+        },
+        {
+          "text": "برای ثبت کودک، مدارک هویتی کودک و حضور ولی."
+        },
+        {
+          "text": "در صورت ثبت توسط نماینده، وکالت یا مدرک مربوط."
+        }
+      ]
+    },
+    {
+      "id": "online",
+      "title": "ثبت آنلاین با ID Austria",
+      "paragraphs": [
+        "ثبت اقامت از طریق سرویس دیجیتال «Meldewesen» در oesterreich.gv.at با ID Austria (یا EU Login برای شهروندان اتحادیهٔ اروپا) ممکن است. این سرویس برای کودکان زیر سن قانونی که با شما در همان نشانی زندگی می‌کنند هم کار می‌کند، به شرط آنکه کودک در ثبت مرکزی احوال (ZPR) ثبت شده باشد. ثبت از طریق ایمیل یا فکس قانوناً ممکن نیست؛ ارسال پستی یا مراجعهٔ حضوری (یا شخص دیگر) ممکن است.",
+        "در وین مرجع ثبت، دفتر ناحیه (Magistratisches Bezirksamt) است. برای ثبت آنلاین، امضای Unterkunftgeber همچنان لازم است؛ در نسخهٔ دیجیتال، تأییدیهٔ او در فرایند ثبت گرفته می‌شود."
+      ]
+    },
+    {
+      "id": "confirmation",
+      "title": "Meldebestätigung و کاربردهایش",
+      "paragraphs": [
+        "Meldebestätigung سندی است که می‌گوید از چه تاریخی و در چه نشانی ثبت شده‌اید. دو نوع دارد: «ساده» و «تاریخی» (شامل ثبت‌های قبلی). می‌توانید نسخهٔ ثبت محلی یا نسخهٔ ثبت مرکزی (ZMR) را درخواست کنید؛ نسخهٔ ZMR از هر دفتر ثبت در اتریش قابل دریافت است. این سند هزینه دارد و در پرونده‌های اقامت، سفارت، بانک و بیمه پرکاربرد است."
+      ]
+    },
+    {
+      "id": "move",
+      "title": "تغییر نشانی و Abmeldung",
+      "paragraphs": [
+        "اگر جابه‌جا شدید، دوباره سه روز فرصت دارید تا نشانی جدید را ثبت کنید؛ در ثبت نشانی جدید می‌توان نشانی قبلی را هم‌زمان به «نشانی دوم» تبدیل یا لغو کرد. اگر از اتریش خارج می‌شوید و نشانی‌ای باقی نمی‌ماند، باید Abmeldung انجام شود. دو استثنای رایج: تغییر صاحب اقامتگاه یا مدیر ساختمان، و اقامت موقت کمتر از دو ماه به‌صورت رایگان نزد اقوام یا در بیمارستان."
+      ]
+    },
+    {
+      "id": "checklist",
+      "title": "چک‌لیست یک‌صفحه‌ای ثبت اقامت",
+      "paragraphs": [],
+      "bullets": [
+        {
+          "text": "فرم Meldezettel کامل است (نام، تاریخ تولد، نشانی دقیق با شمارهٔ واحد)."
+        },
+        {
+          "text": "امضای خودم و نام خوانا و امضای Unterkunftgeber موجود است."
+        },
+        {
+          "text": "گذرنامهٔ معتبر همراه دارم."
+        },
+        {
+          "text": "در مهلت سه روزه هستم یا دلیل تأخیر را می‌دانم."
+        },
+        {
+          "text": "نشانی در فرم دقیقاً همان نشانی قرارداد اجاره است."
+        },
+        {
+          "text": "تأییدیهٔ ثبت را گرفتم و Meldebestätigung را جدا درخواست کردم."
+        },
+        {
+          "text": "برای کودکان و اعضای خانواده، فرم جداگانه پر شده است."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "اگر صاحب‌خانه امضا نکند چه کنم؟",
+      "a": "بدون امضای Unterkunftgeber ثبت اقامت کامل نمی‌شود. این را قبل از امضای قرارداد اجاره روشن کنید؛ در قراردادهای استاندارد اتریشی، همکاری برای Meldezettel معمولاً پذیرفته است."
+    },
+    {
+      "q": "آیا Meldezettel جای Meldebestätigung را می‌گیرد؟",
+      "a": "نه. Meldezettel فرم درخواست است؛ برای اثبات نشانی به Meldebestätigung نیاز دارید."
+    },
+    {
+      "q": "برای اقامت دانشجویی هم لازم است؟",
+      "a": "بله؛ Meldezettel و Meldebestätigung از مدارک پروندهٔ اقامت و تمدید هستند و نشانی باید با قرارداد اجاره یکی باشد."
+    },
+    {
+      "q": "ثبت در خوابگاه چگونه است؟",
+      "a": "مدیر خوابگاه معمولاً به‌عنوان Unterkunftgeber امضا می‌کند؛ تأییدیهٔ اتاق را نگه دارید و Meldebestätigung بگیرید."
+    },
+    {
+      "q": "اگر چند روز دیر شده باشم؟",
+      "a": "هر چه زودتر ثبت کنید؛ تأخیر کوتاه معمولاً با جریمهٔ کم حل می‌شود، اما ثبت صوری یا ثبت‌نکردن طولانی، مشکل جدی است."
+    }
+  ],
+  "citations": [
+    "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/an__abmeldung_des_wohnsitzes/Seite.1180200",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005799",
+    "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/an__abmeldung_des_wohnsitzes/Seite.1180300",
+    "https://www.wien.gv.at/amtswege/anmelden-wohnsitz",
+    "https://www.oesterreich.gv.at/de/lebenslagen/Ich-wohne-bald-in-einem-neuen-Zuhause/Melden"
+  ]
+}

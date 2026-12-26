@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+    <meta name="google-site-verification" content="3ruzDMqth4ElmMzKQfqetqI1FLNLdhlQcHtAdkYrZPM">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>مدیریت اخبار | اتریش نشین</title>
+<link rel="stylesheet" href="/assets/otrish-fonts-2026.css?v=b3e12ab1">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/iranyekan/iranyekan-400.woff2">
+<style>
+  :root{--ink:#0b2933;--ink2:#164b57;--paper:#f6f3ee;--card:#fffdf9;--line:#e3ddd3;--gold:#b8892b;--red:#9e1b22;--muted:#5d6b70;--accent:#0e5568;--ok:#0f766e}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Vazirmatn,Tahoma,system-ui,sans-serif;font-size:14px;line-height:1.8}
+  a{color:var(--accent);text-decoration:none}
+  .top{background:var(--ink);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 8px 24px -16px rgba(0,0,0,.6)}
+  .top .wrap{max-width:1160px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .brand{color:#fff;font-weight:800;font-size:18px}
+  .brand span{color:#f5a623}
+  .top nav{display:flex;align-items:center;gap:14px;font-size:12.5px;flex-wrap:wrap}
+  .top nav a{color:#d6e3e6;font-weight:600}
+  .top nav a:hover{color:#fff}
+  .top nav button{border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font:inherit;font-size:12px;font-weight:700;padding:6px 12px;border-radius:10px;cursor:pointer}
+  .wrap{max-width:1160px;margin:0 auto;padding:22px 18px 60px}
+  h1{font-size:24px;margin:6px 0 6px}
+  .lead{color:var(--muted);font-size:13.5px;margin:0 0 18px;max-width:820px}
+  .statbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 14px;font-size:12.5px;color:var(--ink2);font-weight:700}
+  .stat b{color:var(--ink);font-size:15px;margin-inline-start:6px}
+  .toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+  .toolbar input[type=search]{flex:1 1 220px;min-width:180px;border:1px solid var(--line);background:#fff;border-radius:11px;padding:9px 12px;font:inherit;font-size:13px;color:var(--ink)}
+  .toolbar select{border:1px solid var(--line);background:#fff;border-radius:11px;padding:9px 12px;font:inherit;font-size:12.5px;color:var(--ink2);font-weight:600}
+  .btn{border:1px solid var(--ink);background:var(--ink);color:#fff;font:inherit;font-size:12.5px;font-weight:800;border-radius:11px;padding:9px 16px;cursor:pointer;transition:.15s}
+  .btn:hover{background:var(--ink2);border-color:var(--ink2)}
+  .btn--ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+  .btn--ghost:hover{background:#f1eeE7;border-color:#cfc8bb;color:var(--ink)}
+  .btn--gold{background:#f5a623;border-color:#f5a623;color:#3b2606}
+  .btn--gold:hover{background:#ffc45c;border-color:#ffc45c}
+  .btn--sm{font-size:11.5px;padding:6px 11px;border-radius:9px}
+  .card-list{display:flex;flex-direction:column;gap:10px}
+  .row{display:grid;grid-template-columns:96px 1fr auto;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:11px;align-items:center}
+  .row__thumb{width:96px;height:64px;border-radius:10px;object-fit:cover;background:#e6ebed;display:block}
+  .row__main{min-width:0}
+  .row__title{font-weight:700;font-size:14px;margin:0 0 3px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .row__meta{display:flex;gap:10px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);align-items:center}
+  .badge{display:inline-flex;align-items:center;gap:5px;border-radius:99px;padding:2px 9px;font-size:10.5px;font-weight:800;border:1px solid transparent}
+  .badge--published{background:#e6f6f1;color:#0f766e;border-color:#bfe6db}
+  .badge--hidden{background:#fdf2dc;color:#8a5a06;border-color:#f2dfb4}
+  .badge--deleted{background:#fdeaea;color:#9e1b22;border-color:#f3c9c9}
+  .badge--draft{background:#eef2f5;color:#3d5760;border-color:#dbe4e8}
+  .badge--scheduled{background:#e8f1ff;color:#1d4ed8;border-color:#c9dcff}
+  .hint{font-size:11.5px;color:var(--muted);line-height:1.9;margin:2px 0 0}
+  .gen{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:0 0 18px;overflow:hidden}
+  .gen>summary{list-style:none;cursor:pointer;padding:13px 16px;font-weight:800;font-size:13.5px;color:var(--ink);display:flex;align-items:center;gap:8px;background:#fbf8f2;border-bottom:1px solid transparent}
+  .gen>summary::-webkit-details-marker{display:none}
+  .gen[open]>summary{border-bottom-color:var(--line)}
+  .gen__icon{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:8px;background:#f5a623;color:#3b2606;font-size:13px}
+  .gen__icon--blue{background:#0e5568;color:#fff}
+  .gen__hint{margin-inline-start:auto;font-size:11.5px;font-weight:700;color:var(--muted)}
+  .gen__body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px}
+  .gen__row{display:flex;gap:8px;flex-wrap:wrap}
+  .gen__row select,.gen__row input{flex:1 1 220px;min-width:180px;border:1px solid var(--line);background:#fff;border-radius:11px;padding:9px 12px;font:inherit;font-size:12.5px;color:var(--ink)}
+  .gen__items{display:flex;flex-direction:column;gap:7px}
+  .gen__item{display:flex;align-items:center;gap:10px;justify-content:space-between;border:1px solid var(--line);border-radius:12px;padding:8px 11px;background:#fff}
+  .gen__item b{font-size:12.5px;font-weight:700;line-height:1.7;min-width:0}
+  .gen__item span{font-size:11px;color:var(--muted);white-space:nowrap}
+  .gen__progress{background:#eef3f5;border:1px solid #dbe4e8;border-radius:11px;padding:9px 12px;font-size:12.5px;font-weight:700;color:var(--ink2)}
+  .gen__settings{border-top:1px dashed var(--line);padding-top:10px}
+  .gen__settings>summary{cursor:pointer;font-size:12px;font-weight:800;color:var(--ink2)}
+  .gen__settings-body{padding-top:10px}
+  .gen__settings-body .btn{margin-top:4px}
+  .badge--origin{background:#eef3f5;color:#3d5760}
+  .row__actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+  .row__actions button{border:1px solid var(--line);background:#fff;color:var(--ink2);font:inherit;font-size:11.5px;font-weight:700;border-radius:9px;padding:6px 10px;cursor:pointer}
+  .row__actions button:hover{border-color:var(--accent);color:var(--accent)}
+  .row__actions .danger{color:var(--red);border-color:#f0d3d3}
+  .row__actions .danger:hover{background:#fdf3f3;border-color:var(--red);color:var(--red)}
+  .empty{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:34px 16px;text-align:center;color:var(--muted)}
+  .more{display:flex;justify-content:center;margin-top:16px}
+  .state{padding:24px;text-align:center;color:var(--muted)}
+  .login-wrap{max-width:440px;margin:8vh auto 0}
+  .login-card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 20px 50px -30px rgba(11,41,51,.4)}
+  .login-card__head{background:linear-gradient(135deg,#0b2933,#164b57);color:#fff;padding:20px}
+  .login-card__head h1{color:#fff;margin:0 0 4px;font-size:19px}
+  .login-card__head p{margin:0;font-size:12.5px;color:#dbe7e9}
+  .login-card__body{padding:18px}
+  .field{display:block;margin-bottom:12px}
+  .field span{display:block;font-size:12px;font-weight:700;color:var(--ink2);margin-bottom:5px}
+  .field input,.field textarea,.field select{width:100%;border:1px solid var(--line);background:#fff;border-radius:11px;padding:10px 12px;font:inherit;font-size:13px;color:var(--ink)}
+  .field textarea{min-height:120px;line-height:1.9;resize:vertical}
+  .field input[dir=ltr]{direction:ltr;text-align:left}
+  .err{color:var(--red);font-size:12.5px;font-weight:700;min-height:18px;margin-bottom:6px}
+  .editor{position:fixed;inset:0;background:rgba(11,41,51,.45);display:none;z-index:40}
+  .editor.is-open{display:block}
+  .editor__panel{position:absolute;inset-inline-start:0;top:0;bottom:0;width:min(560px,100%);background:var(--paper);box-shadow:-20px 0 60px rgba(0,0,0,.25);display:flex;flex-direction:column}
+  .editor__head{padding:16px 18px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .editor__head h2{margin:0;font-size:17px;color:#fff}
+  .editor__head button{border:0;background:transparent;color:#fff;font-size:22px;line-height:1;cursor:pointer;padding:0 4px}
+  .editor__body{padding:16px 18px;overflow:auto;flex:1}
+  .editor__foot{padding:12px 18px;border-top:1px solid var(--line);background:var(--card);display:flex;gap:8px;justify-content:flex-end}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .toast{position:fixed;inset-block-end:20px;inset-inline-start:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;font-size:12.5px;font-weight:700;padding:10px 18px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;z-index:60}
+  .toast.is-on{opacity:1;transform:translateX(-50%) translateY(0)}
+  /* حالت جاسازی داخل /workspace: بدون هدر و عنوان تکراری */
+  html.embed .top{display:none}
+  html.embed body{padding-top:18px;background:transparent}
+  html.embed #app-view>h1{display:none}
+  html.embed #app-view>.lead{display:none}
+  html.embed main.wrap{padding-bottom:8px}
+  @media(max-width:760px){
+    .row{grid-template-columns:70px 1fr;grid-template-areas:'thumb main' 'actions actions'}
+    .row__thumb{width:70px;height:52px;grid-area:thumb}
+    .row__main{grid-area:main}
+    .row__actions{grid-area:actions;justify-content:flex-start}
+    .grid2{grid-template-columns:1fr}
+    .editor__panel{width:100%}
+  }
+</style>
+<script>if(/[?&]embed=1/.test(location.search)){document.documentElement.className+=' embed';}</script>
+<!-- Google tag (gtag.js) -->
+
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18607440382');
+</script>
+<script defer src="/assets/otrish-tags-defer-20261206.js?v=465c1f2c" data-otr-tags data-ga4="G-B840VNX7Y4" data-ads="AW-18607440382"></script>
+  <script src="https://analytics.ahrefs.com/analytics.js" data-key="/WJQGG9Dltm74NhHWO9snA" async></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><span>اتریش</span>‌نشین</a>
+    <nav>
+      <a href="/news" target="_blank" rel="noopener">صفحهٔ اخبار ↗</a>
+      <a href="/workspace">پنل درخواست‌ها</a>
+      <button type="button" id="logout" hidden>خروج</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="loading-view"><p class="state">در حال بارگذاری…</p></section>
+
+  <section id="login-view" class="login-wrap" hidden>
+    <form class="login-card" id="login-form" novalidate>
+      <div class="login-card__head">
+        <h1>ورود مدیر</h1>
+        <p>برای مدیریت خبرها با همان نام کاربری و رمز پنل وارد شوید.</p>
+      </div>
+      <div class="login-card__body">
+        <label class="field"><span>نام کاربری</span><input id="login-user" type="text" autocomplete="username" dir="ltr" required></label>
+        <label class="field"><span>رمز عبور</span><input id="login-pass" type="password" autocomplete="current-password" dir="ltr" required></label>
+        <label class="field" id="login-code-field" hidden><span>کد تأیید دو مرحله‌ای</span><input id="login-code" type="text" inputmode="numeric" maxlength="6" dir="ltr" placeholder="۱۲۳۴۵۶"></label>
+        <div class="err" id="login-error" role="alert"></div>
+        <button class="btn btn--gold" type="submit" style="width:100%">ورود به پنل</button>
+      </div>
+    </form>
+  </section>
+
+  <section id="app-view" hidden>
+    <h1>مدیریت اخبار</h1>
+    <p class="lead">خبرهایی که سامانهٔ خودکار تولید می‌کند به‌صورت خودکار در همین آرشیو ذخیره می‌شوند. از این‌جا می‌توانید هر خبر را ویرایش، پنهان یا حذف کنید، خبر تازه بنویسید و آن را به‌صورت پیش‌نویس نگه دارید یا برای تاریخ و ساعتی در آینده زمان‌بندی کنید.</p>
+
+    <details class="gen" id="auto" open>
+      <summary><span class="gen__icon gen__icon--blue">⟳</span> خبرگیری خودکار از گوگل و رسانه‌های اتریش <span class="gen__hint" id="auto-state">در حال بررسی…</span></summary>
+      <div class="gen__body">
+        <p class="hint" style="margin:0">لازم نیست سرویس خبر را خودتان انتخاب کنید. هر ۳ ساعت آخرین خبرهای اجتماعی، حوادث، خدمات اجتماعی، خبر فوری، مهاجرت و تحصیل از گوگل‌نیوز و رسانه‌های اتریش (ORF، Der Standard، Kurier، Die Presse، Kleine Zeitung، APA) گرفته می‌شود، تیتر و متن هر خبر خودکار به فارسی روان ترجمه می‌شود و به‌صورت پیش‌نویس در فهرست پایین می‌آید تا ویرایش یا منتشر کنید. خبری که ترجمه نشود ذخیره نمی‌شود.</p>
+        <div class="gen__row">
+          <button class="btn btn--gold" type="button" id="auto-run">دریافت همین حالا</button>
+          <button class="btn btn--ghost" type="button" id="fa-run">فارسی‌سازی پیش‌نویس‌های قبلی</button>
+          <span class="hint" id="fa-state"></span>
+        </div>
+        <div class="gen__items" id="auto-sources"></div>
+      </div>
+    </details>
+
+    <details class="gen" id="gen">
+      <summary><span class="gen__icon">✦</span> تولید خودکار خبر با هوش مصنوعی <span class="gen__hint" id="gen-state">در حال بررسی…</span></summary>
+      <div class="gen__body">
+        <p class="hint" style="margin:0">یک خبر از فید اتریش انتخاب کنید یا نشانی یک خبر را بچسبانید؛ سایت متن را می‌خواند، به فارسی بازنویسی می‌کند و نتیجه را به‌صورت <b>پیش‌نویس</b> در فهرست پایین می‌گذارد تا خودتان ویرایش و زمان‌بندی کنید.</p>
+
+        <div class="gen__row">
+          <select id="gen-feed" aria-label="فید خبری"></select>
+          <button class="btn btn--ghost" type="button" id="gen-load">نمایش خبرهای فید</button>
+        </div>
+        <div class="gen__items" id="gen-items"></div>
+
+        <div class="gen__row">
+          <input id="gen-url" type="url" dir="ltr" placeholder="https://… نشانی یک خبر">
+          <button class="btn btn--gold" type="button" id="gen-url-go">تولید از این نشانی</button>
+        </div>
+
+        <div class="gen__progress" id="gen-progress" hidden></div>
+
+        <details class="gen__settings" id="gen-settings">
+          <summary>تنظیمات هوش مصنوعی</summary>
+          <div class="gen__settings-body">
+            <label class="field"><span>کلید API</span><input id="gen-key" type="password" dir="ltr" placeholder="کلید را اینجا بچسبانید (برای تغییر ندادن، خالی بگذارید)"></label>
+            <div class="grid2">
+              <label class="field"><span>آدرس سرویس</span><input id="gen-base" type="text" dir="ltr"></label>
+              <label class="field"><span>مدل</span><input id="gen-model" type="text" dir="ltr"></label>
+            </div>
+            <button class="btn" type="button" id="gen-save">ذخیرهٔ تنظیمات</button>
+            <p class="hint" id="gen-key-state"></p>
+          </div>
+        </details>
+      </div>
+    </details>
+
+    <details class="gen" id="remote">
+      <summary><span class="gen__icon gen__icon--blue">⇄</span> آرشیو سامانهٔ خبری اتریش‌نشین <span class="gen__hint" id="remote-state">—</span></summary>
+      <div class="gen__body">
+        <p class="hint" style="margin:0">این همان سامانه‌ای است که خبرهای اتریش را تولید می‌کند. خبری را جستجو کنید و با یک کلیک به سایت اضافه کنید؛ خبرهایی که از قبل در آرشیو هستند با برچسب «در آرشیو» مشخص می‌شوند.</p>
+        <div class="gen__row">
+          <input id="remote-q" type="search" placeholder="جستجو در عنوان… مثلاً ویزا">
+          <input id="remote-tag" type="search" placeholder="برچسب… مثلاً سفارت">
+          <button class="btn btn--ghost" type="button" id="remote-search">جستجو در سامانه</button>
+        </div>
+        <div class="gen__items" id="remote-items"></div>
+      </div>
+    </details>
+
+    <div class="statbar" id="stats"></div>
+
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="جستجو در عنوان و خلاصهٔ خبرها…" aria-label="جستجو در خبرها">
+      <select id="status" aria-label="وضعیت">
+        <option value="">همهٔ وضعیت‌ها</option>
+        <option value="live">منتشرشده (روی سایت)</option>
+        <option value="scheduled">زمان‌بندی‌شده</option>
+        <option value="draft">پیش‌نویس</option>
+        <option value="hidden">پنهان</option>
+        <option value="deleted">حذف‌شده</option>
+      </select>
+      <select id="category" aria-label="دسته">
+        <option value="">همهٔ دسته‌ها</option>
+        <option value="breaking">خبر فوری اتریش</option>
+        <option value="social">اجتماعی اتریش</option>
+        <option value="incidents">حوادث اتریش</option>
+        <option value="services">خدمات اجتماعی</option>
+        <option value="immigration">مهاجرت و ویزا</option>
+        <option value="education">تحصیل و دانشگاه</option>
+        <option value="economy">اقتصاد</option>
+        <option value="iran-austria">ایران و اتریش</option>
+        <option value="top">برترین‌ها</option>
+      </select>
+      <select id="sort" aria-label="ترتیب">
+        <option value="new">تازه‌ترین</option>
+        <option value="views">پربازدیدترین</option>
+      </select>
+      <button class="btn btn--ghost" type="button" id="sync">دریافت خبرهای تازه</button>
+      <button class="btn btn--gold" type="button" id="new">+ خبر تازه</button>
+    </div>
+
+    <div class="card-list" id="list"></div>
+    <div class="more"><button class="btn btn--ghost" type="button" id="more" hidden>نمایش بیشتر</button></div>
+  </section>
+</main>
+
+<div class="editor" id="editor" aria-hidden="true">
+  <div class="editor__panel" role="dialog" aria-modal="true" aria-labelledby="editor-title">
+    <div class="editor__head">
+      <h2 id="editor-title">ویرایش خبر</h2>
+      <button type="button" id="editor-close" aria-label="بستن">×</button>
+    </div>
+    <form id="editor-form">
+      <div class="editor__body">
+        <label class="field"><span>عنوان خبر</span><input id="f-title" type="text" required></label>
+        <div class="grid2">
+          <label class="field"><span>دسته</span>
+            <select id="f-category">
+              <option value="breaking">خبر فوری اتریش</option>
+              <option value="social">اجتماعی اتریش</option>
+              <option value="incidents">حوادث اتریش</option>
+              <option value="services">خدمات اجتماعی</option>
+              <option value="immigration">مهاجرت و ویزا</option>
+              <option value="education">تحصیل و دانشگاه</option>
+              <option value="economy">اقتصاد</option>
+              <option value="iran-austria">ایران و اتریش</option>
+              <option value="top">برترین‌ها</option>
+            </select>
+          </label>
+          <label class="field"><span>وضعیت</span>
+            <select id="f-status">
+              <option value="draft">پیش‌نویس</option>
+              <option value="published">منتشرشده</option>
+              <option value="hidden">پنهان</option>
+              <option value="deleted">حذف‌شده</option>
+            </select>
+          </label>
+        </div>
+        <p class="hint">برای زمان‌بندی، وضعیت را «منتشرشده» بگذارید و تاریخ انتشار را در آینده انتخاب کنید؛ خبر در همان تاریخ و ساعت خودکار روی سایت می‌آید. برای ذخیرهٔ بدون انتشار، «پیش‌نویس» را انتخاب کنید.</p>
+        <label class="field"><span>نامک آدرس (خالی بگذارید تا از عنوان ساخته شود)</span><input id="f-slug" type="text" dir="ltr"></label>
+        <label class="field"><span>خلاصه (در کارت‌ها و توضیحات گوگل دیده می‌شود)</span><textarea id="f-excerpt" style="min-height:80px"></textarea></label>
+        <label class="field"><span>متن کامل خبر (HTML ساده مجاز است)</span><textarea id="f-content" style="min-height:200px"></textarea></label>
+        <div class="grid2">
+          <label class="field"><span>تاریخ انتشار</span><input id="f-published" type="datetime-local" dir="ltr"></label>
+          <label class="field"><span>تصویر شاخص (مسیر یا نشانی)</span><input id="f-cover" type="text" dir="ltr" placeholder="/assets/news/vienna-skyline.webp"></label>
+        </div>
+        <div class="grid2">
+          <label class="field"><span>نام منبع</span><input id="f-source-name" type="text" dir="ltr"></label>
+          <label class="field"><span>نشانی منبع</span><input id="f-source-url" type="text" dir="ltr"></label>
+        </div>
+        <div class="err" id="editor-error" role="alert"></div>
+      </div>
+      <div class="editor__foot">
+        <button class="btn btn--ghost" type="button" id="editor-cancel">انصراف</button>
+        <button class="btn" type="submit" id="editor-save">ذخیره</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var state = { page: 1, total: 0, q: '', status: '', category: '', sort: 'new', editing: null, loading: false };
+  var $ = function (id) { return document.getElementById(id); };
+  var STATUS_LABEL = { published: 'منتشرشده', hidden: 'پنهان', draft: 'پیش‌نویس', deleted: 'حذف‌شده', scheduled: 'زمان‌بندی‌شده' };
+
+  function esc(value) {
+    return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function faNum(value) {
+    return String(value == null ? '' : value).replace(/\d/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[d]; });
+  }
+  function faDate(iso) {
+    if (!iso) return 'بدون تاریخ';
+    try {
+      return new Intl.DateTimeFormat('fa-IR', { year: 'numeric', month: 'long', day: 'numeric' }).format(new Date(iso));
+    } catch (error) { return String(iso).slice(0, 10); }
+  }
+  function toast(message) {
+    var box = $('toast');
+    box.textContent = message;
+    box.classList.add('is-on');
+    clearTimeout(toast.timer);
+    toast.timer = setTimeout(function () { box.classList.remove('is-on'); }, 2600);
+  }
+  function api(path, options) {
+    var init = Object.assign({ credentials: 'same-origin' }, options || {});
+    if (init.body) init.headers = Object.assign({ 'Content-Type': 'application/json' }, init.headers || {});
+    return fetch(path, init).then(function (response) {
+      return response.json().catch(function () { return {}; }).then(function (data) {
+        if (!response.ok) {
+          var error = new Error(data && data.error ? data.error : 'http_' + response.status);
+          error.status = response.status;
+          error.data = data;
+          throw error;
+        }
+        return data;
+      });
+    });
+  }
+
+  /* ---------- ورود ---------- */
+  function showLogin(mfa) {
+    $('loading-view').hidden = true;
+    $('app-view').hidden = true;
+    $('login-view').hidden = false;
+    if (mfa) $('login-code-field').hidden = false;
+    $('login-user').focus();
+  }
+  $('login-form').addEventListener('submit', function (event) {
+    event.preventDefault();
+    var user = $('login-user').value.trim();
+    var pass = $('login-pass').value;
+    var code = $('login-code').value.replace(/\D/g, '');
+    var errorBox = $('login-error');
+    errorBox.textContent = '';
+    if (!user || !pass) { errorBox.textContent = 'نام کاربری و رمز را وارد کنید.'; return; }
+    api('/api/login', { method: 'POST', body: JSON.stringify({ user: user, pass: pass, code: code }) })
+      .then(function () { $('login-view').hidden = true; start(); })
+      .catch(function (error) {
+        if (error.message === 'mfa_required') {
+          $('login-code-field').hidden = false;
+          errorBox.textContent = 'کد تأیید دو مرحله‌ای را وارد کنید.';
+          return;
+        }
+        errorBox.textContent = error.message === 'too_many_attempts'
+          ? 'تعداد تلاش‌ها زیاد شده؛ ۱۵ دقیقه بعد دوباره امتحان کنید.'
+          : 'نام کاربری یا رمز درست نیست.';
+      });
+  });
+
+  $('logout').addEventListener('click', function () {
+    api('/api/logout', { method: 'POST' }).then(function () { location.reload(); });
+  });
+
+  /* ---------- فهرست ---------- */
+  function statHtml(counts) {
+    return '<span class="stat">منتشرشده<b>' + faNum(counts.published) + '</b></span>' +
+      '<span class="stat">زمان‌بندی‌شده<b>' + faNum(counts.scheduled) + '</b></span>' +
+      '<span class="stat">پیش‌نویس<b>' + faNum(counts.draft) + '</b></span>' +
+      '<span class="stat">پنهان<b>' + faNum(counts.hidden) + '</b></span>' +
+      '<span class="stat">حذف‌شده<b>' + faNum(counts.deleted) + '</b></span>' +
+      '<span class="stat">کل آرشیو<b>' + faNum(counts.all) + '</b></span>';
+  }
+
+  function rowHtml(article) {
+    var cover = article.coverUrl || '/assets/news/vienna-skyline.webp';
+    var status = article.status || 'published';
+    var visual = status === 'published' && article.scheduled ? 'scheduled' : status;
+    var actions = '<button type="button" data-act="edit" data-id="' + article.id + '">ویرایش</button>';
+    if (visual === 'published') actions += '<button type="button" data-act="hide" data-id="' + article.id + '">پنهان</button>';
+    if (visual === 'hidden') actions += '<button type="button" data-act="publish" data-id="' + article.id + '">انتشار</button>';
+    if (visual === 'scheduled' || visual === 'draft') actions += '<button type="button" data-act="publish-now" data-id="' + article.id + '">انتشار همین حالا</button>';
+    if (visual === 'deleted') actions += '<button type="button" data-act="publish" data-id="' + article.id + '">بازگردانی</button>';
+    if (visual !== 'deleted') actions += '<button type="button" data-act="delete" data-id="' + article.id + '" class="danger">حذف</button>';
+    return '<article class="row">' +
+      '<img class="row__thumb" src="' + esc(cover) + '" alt="' + esc(article.title || 'تصویر خبر اتریش‌نشین') + '" loading="lazy" decoding="async">' +
+      '<div class="row__main">' +
+        '<h2 class="row__title">' + esc(article.title) + '</h2>' +
+        '<div class="row__meta">' +
+          '<span class="badge badge--' + visual + '">' + STATUS_LABEL[visual] + '</span>' +
+          '<span class="badge badge--origin">' + (article.origin === 'manual' ? 'دستی' : article.origin === 'ai' ? 'هوش مصنوعی' : 'خودکار') + '</span>' +
+          '<span>' + esc(article.categoryLabel || '') + '</span>' +
+          '<span>' + (visual === 'scheduled' ? 'انتشار: ' : '') + faDate(article.publishedAt) + '</span>' +
+          '<span>' + faNum(article.views || 0) + ' بازدید</span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="row__actions">' + actions +
+        '<a class="btn btn--ghost btn--sm" href="/news/' + encodeURIComponent(article.slug) + '" target="_blank" rel="noopener">دیدن</a>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function load(reset) {
+    if (state.loading) return;
+    state.loading = true;
+    if (reset) { state.page = 1; }
+    var params = new URLSearchParams({ page: String(state.page), limit: '20', sort: state.sort });
+    if (state.status) params.set('status', state.status);
+    if (state.category) params.set('category', state.category);
+    if (state.q) params.set('q', state.q);
+    if (reset) $('list').innerHTML = '<p class="state">در حال بارگذاری…</p>';
+    api('/api/admin/news?' + params.toString()).then(function (data) {
+      state.total = Number(data.total || 0);
+      state.byId = state.byId || {};
+      (data.articles || []).forEach(function (item) { state.byId[item.id] = item; });
+      $('stats').innerHTML = statHtml(data.counts || { published: 0, hidden: 0, deleted: 0, all: 0 });
+      var html = (data.articles || []).map(rowHtml).join('');
+      if (reset) $('list').innerHTML = html || '<div class="empty">خبری با این فیلتر پیدا نشد.</div>';
+      else $('list').insertAdjacentHTML('beforeend', html);
+      var shown = Math.min(state.total, state.page * 20);
+      $('more').hidden = shown >= state.total;
+      state.loading = false;
+    }).catch(function (error) {
+      state.loading = false;
+      if (error.status === 401) { showLogin(); return; }
+      $('list').innerHTML = '<div class="empty">دریافت فهرست خبر ممکن نشد. دوباره تلاش کنید.</div>';
+    });
+  }
+
+  /* ---------- ویرایشگر ---------- */
+  function openEditor(article) {
+    state.editing = article || null;
+    $('editor-title').textContent = article ? 'ویرایش خبر' : 'خبر تازه';
+    $('f-title').value = article ? article.title : '';
+    $('f-slug').value = article ? article.slug : '';
+    $('f-excerpt').value = article ? (article.excerpt || '') : '';
+    $('f-content').value = article ? (article.content || '') : '';
+    $('f-category').value = article ? (article.category || 'top') : 'top';
+    $('f-status').value = article
+      ? (article.status === 'published' && article.scheduled ? 'published' : (article.status || 'published'))
+      : 'draft';
+    $('f-cover').value = article ? (article.cover || article.coverImage || article.coverUrl || '') : '';
+    $('f-source-name').value = article ? (article.sourceName || '') : '';
+    $('f-source-url').value = article ? (article.sourceUrl || '') : '';
+    $('f-published').value = article && article.publishedAt
+      ? new Date(article.publishedAt).toISOString().slice(0, 16)
+      : new Date().toISOString().slice(0, 16);
+    $('editor-error').textContent = '';
+    $('editor').classList.add('is-open');
+    $('editor').setAttribute('aria-hidden', 'false');
+    setTimeout(function () { $('f-title').focus(); }, 60);
+  }
+  function closeEditor() {
+    $('editor').classList.remove('is-open');
+    $('editor').setAttribute('aria-hidden', 'true');
+    state.editing = null;
+  }
+
+  $('editor-form').addEventListener('submit', function (event) {
+    event.preventDefault();
+    var title = $('f-title').value.trim();
+    if (!title) { $('editor-error').textContent = 'عنوان خبر لازم است.'; return; }
+    var payload = {
+      title: title,
+      slug: $('f-slug').value.trim(),
+      excerpt: $('f-excerpt').value.trim(),
+      content: $('f-content').value,
+      category: $('f-category').value,
+      status: $('f-status').value,
+      cover: $('f-cover').value.trim(),
+      sourceName: $('f-source-name').value.trim(),
+      sourceUrl: $('f-source-url').value.trim(),
+      publishedAt: $('f-published').value ? new Date($('f-published').value).toISOString() : ''
+    };
+    var editingId = state.editing ? state.editing.id : null;
+    var request = editingId
+      ? api('/api/admin/news/' + editingId, { method: 'PATCH', body: JSON.stringify(payload) })
+      : api('/api/admin/news', { method: 'POST', body: JSON.stringify(payload) });
+    $('editor-save').disabled = true;
+    request.then(function () {
+      $('editor-save').disabled = false;
+      closeEditor();
+      toast(editingId ? 'خبر ذخیره شد.' : 'خبر تازه ساخته شد.');
+      load(true);
+    }).catch(function (error) {
+      $('editor-save').disabled = false;
+      $('editor-error').textContent = error.message === 'slug_exists'
+        ? 'این نامک قبلاً استفاده شده است؛ نامک دیگری بگذارید.'
+        : 'ذخیره نشد. دوباره تلاش کنید.';
+    });
+  });
+
+  $('editor-close').addEventListener('click', closeEditor);
+  $('editor-cancel').addEventListener('click', closeEditor);
+  $('editor').addEventListener('click', function (event) {
+    if (event.target === $('editor')) closeEditor();
+  });
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && $('editor').classList.contains('is-open')) closeEditor();
+  });
+
+  /* ---------- عملیات فهرست ---------- */
+  $('list').addEventListener('click', function (event) {
+    var button = event.target.closest('button[data-act]');
+    if (!button) return;
+    var id = Number(button.getAttribute('data-id'));
+    var action = button.getAttribute('data-act');
+    if (action === 'edit') {
+      var cached = (state.byId || {})[id];
+      openEditor(cached || null);
+      return;
+    }
+    if (action === 'delete' && !window.confirm('این خبر از سایت برداشته شود؟ (بعداً می‌توانید بازگردانی کنید)')) return;
+    var request;
+    if (action === 'delete') {
+      request = api('/api/admin/news/' + id, { method: 'DELETE' });
+    } else if (action === 'publish-now') {
+      request = api('/api/admin/news/' + id, { method: 'PATCH', body: JSON.stringify({ status: 'published', publishedAt: new Date().toISOString() }) });
+    } else {
+      request = api('/api/admin/news/' + id, { method: 'PATCH', body: JSON.stringify({ status: action === 'hide' ? 'hidden' : 'published' }) });
+    }
+    request.then(function () {
+      toast(action === 'delete' ? 'خبر از سایت برداشته شد.' : action === 'hide' ? 'خبر پنهان شد.' : action === 'publish-now' ? 'خبر همین حالا منتشر شد.' : 'خبر منتشر شد.');
+      load(true);
+    }).catch(function () { toast('عملیات انجام نشد.'); });
+  });
+
+  /* ---------- فیلترها و دکمه‌ها ---------- */
+  var debounce = null;
+  $('q').addEventListener('input', function () {
+    clearTimeout(debounce);
+    debounce = setTimeout(function () { state.q = $('q').value.trim(); load(true); }, 350);
+  });
+  $('status').addEventListener('change', function () { state.status = $('status').value; load(true); });
+  $('category').addEventListener('change', function () { state.category = $('category').value; load(true); });
+  $('sort').addEventListener('change', function () { state.sort = $('sort').value; load(true); });
+  $('more').addEventListener('click', function () { state.page += 1; load(false); });
+  $('new').addEventListener('click', function () { openEditor(null); });
+  $('sync').addEventListener('click', function () {
+    var button = $('sync');
+    button.disabled = true;
+    button.textContent = 'در حال دریافت…';
+    api('/api/admin/news/sync', { method: 'POST' }).then(function (data) {
+      button.disabled = false;
+      button.textContent = 'دریافت خبرهای تازه';
+      toast(data.added ? faNum(data.added) + ' خبر تازه اضافه شد.' : 'خبر تازه‌ای نبود.');
+      load(true);
+    }).catch(function () {
+      button.disabled = false;
+      button.textContent = 'دریافت خبرهای تازه';
+      toast('دریافت خبر ممکن نشد.');
+    });
+  });
+
+  /* ---------- تولید خودکار خبر ---------- */
+  var genBusy = false;
+
+  function genProgress(text) {
+    var box = $('gen-progress');
+    if (!text) { box.hidden = true; box.textContent = ''; return; }
+    box.hidden = false;
+    box.textContent = text;
+  }
+
+  function loadAiSettings() {
+    api('/api/admin/news/ai').then(function (data) {
+      var stateLabel = $('gen-state');
+      stateLabel.textContent = data.configured ? 'آماده' : 'کلید تنظیم نشده';
+      stateLabel.style.color = data.configured ? '#0f766e' : '#9e1b22';
+      $('gen-base').value = data.baseUrl || '';
+      $('gen-model').value = data.model || '';
+      $('gen-key-state').textContent = data.configured
+        ? 'کلید ذخیره شده است (پایان: ' + data.keyHint + '). برای تغییر، کلید تازه را وارد کنید.'
+        : 'برای شروع، کلید API سرویس هوش مصنوعی را وارد کنید.';
+      if (!data.configured) $('gen-settings').open = true;
+    }).catch(function () { $('gen-state').textContent = 'نامشخص'; });
+  }
+
+  function loadFeeds() {
+    api('/api/admin/news/feeds').then(function (data) {
+      $('gen-feed').innerHTML = (data.feeds || []).map(function (feed) {
+        return '<option value="' + esc(feed.id) + '">' + esc(feed.label) + '</option>';
+      }).join('');
+    }).catch(function () {});
+  }
+
+  function genItemsHtml(items) {
+    if (!items.length) return '<p class="hint">خبری در این فید پیدا نشد.</p>';
+    return items.map(function (item) {
+      var date = item.date ? '<span>' + esc(faDate(item.date)) + '</span>' : '';
+      return '<div class="gen__item"><b>' + esc(item.title) + '</b>' + date +
+        '<button class="btn btn--ghost btn--sm" type="button" data-gen="' + esc(item.link) + '">تولید</button></div>';
+    }).join('');
+  }
+
+  function genStatusText(data) {
+    var map = {
+      ai_not_configured: 'کلید هوش مصنوعی تنظیم نشده است؛ در تنظیمات همین کارت واردش کنید.',
+      source_empty: 'در منبع، متن قابل استفاده‌ای پیدا نشد.',
+      bad_source_url: 'نشانی منبع پذیرفته نشد (فقط آدرس عمومی http یا https).',
+      ai_no_title: 'مدل نتوانست تیتر بسازد؛ دوباره تلاش کنید.',
+      ai_empty: 'پاسخ هوش مصنوعی خالی بود.'
+    };
+    if (map[data.error]) return map[data.error];
+    var code = String(data.error || '');
+    if (code.indexOf('ai_') === 0) return 'سرویس هوش مصنوعی پاسخ نداد (' + code.replace('ai_', '') + ').';
+    if (code.indexOf('source_') === 0) return 'منبع خبر پاسخ نداد (' + code.replace('source_', '') + ').';
+    return 'تولید خبر ناموفق بود.';
+  }
+
+  function pollJob(jobId) {
+    api('/api/admin/news/generate/' + jobId).then(function (data) {
+      if (data.state === 'running') {
+        genProgress(data.step === 'ai' ? 'در حال بازنویسی فارسی با هوش مصنوعی…'
+          : data.step === 'save' ? 'در حال ذخیرهٔ پیش‌نویس…' : 'در حال خواندن منبع خبر…');
+        setTimeout(function () { pollJob(jobId); }, 2000);
+        return;
+      }
+      genProgress('');
+      genBusy = false;
+      if (data.state === 'done') {
+        toast('پیش‌نویس ساخته شد؛ در فهرست پایین ویرایش و زمان‌بندی کنید.');
+        state.status = 'draft';
+        $('status').value = 'draft';
+        load(true);
+        return;
+      }
+      toast(genStatusText(data));
+    }).catch(function () {
+      genProgress('');
+      genBusy = false;
+      toast('وضعیت تولید خبر خوانده نشد.');
+    });
+  }
+
+  function generateFrom(url) {
+    if (genBusy) { toast('یک تولید در حال اجراست.'); return; }
+    genBusy = true;
+    genProgress('در حال ارسال درخواست…');
+    api('/api/admin/news/generate', { method: 'POST', body: JSON.stringify({ url: url }) })
+      .then(function (data) { pollJob(data.jobId); })
+      .catch(function (error) {
+        genBusy = false;
+        genProgress('');
+        toast(error.message === 'ai_not_configured'
+          ? 'اول کلید هوش مصنوعی را در تنظیمات ذخیره کنید.'
+          : 'درخواست تولید خبر ثبت نشد.');
+      });
+  }
+
+  $('gen-load').addEventListener('click', function () {
+    genProgress('در حال خواندن فید…');
+    api('/api/admin/news/feed?id=' + encodeURIComponent($('gen-feed').value))
+      .then(function (data) { genProgress(''); $('gen-items').innerHTML = genItemsHtml(data.items || []); })
+      .catch(function () { genProgress(''); toast('خواندن فید ممکن نشد.'); });
+  });
+
+  $('gen-items').addEventListener('click', function (event) {
+    var button = event.target.closest('button[data-gen]');
+    if (button) generateFrom(button.getAttribute('data-gen'));
+  });
+
+  $('gen-url-go').addEventListener('click', function () { generateFrom($('gen-url').value.trim()); });
+
+  $('gen-save').addEventListener('click', function () {
+    var button = $('gen-save');
+    button.disabled = true;
+    api('/api/admin/news/ai', {
+      method: 'POST',
+      body: JSON.stringify({ apiKey: $('gen-key').value.trim(), baseUrl: $('gen-base').value.trim(), model: $('gen-model').value.trim() })
+    }).then(function (data) {
+      button.disabled = false;
+      $('gen-key').value = '';
+      $('gen-state').textContent = data.configured ? 'آماده' : 'کلید تنظیم نشده';
+      $('gen-state').style.color = data.configured ? '#0f766e' : '#9e1b22';
+      $('gen-key-state').textContent = data.configured ? 'کلید ذخیره شد.' : 'کلید ذخیره نشد.';
+      toast('تنظیمات ذخیره شد.');
+    }).catch(function () { button.disabled = false; toast('ذخیرهٔ تنظیمات ممکن نشد.'); });
+  });
+
+  /* ---------- آرشیو سامانهٔ خبری بیرونی ---------- */
+  function remoteItemsHtml(items) {
+    if (!items.length) return '<p class="hint">خبری در سامانه پیدا نشد.</p>';
+    return items.map(function (item) {
+      var action = item.imported
+        ? '<span class="badge badge--hidden">در آرشیو</span>'
+        : '<button class="btn btn--gold btn--sm" type="button" data-import="' + esc(item.slug) + '">افزودن به سایت</button>';
+      return '<div class="gen__item"><b>' + esc(item.title) + '</b>' +
+        '<span>' + esc(item.categoryLabel || '') + ' · ' + faDate(item.publishedAt) + '</span>' +
+        action + '</div>';
+    }).join('');
+  }
+
+  function searchRemote() {
+    var box = $('remote-items');
+    box.innerHTML = '<p class="hint">در حال جستجو در سامانه…</p>';
+    var params = new URLSearchParams({ limit: '12' });
+    if ($('remote-q').value.trim()) params.set('q', $('remote-q').value.trim());
+    if ($('remote-tag').value.trim()) params.set('tag', $('remote-tag').value.trim());
+    api('/api/admin/news/remote?' + params.toString()).then(function (data) {
+      $('remote-state').textContent = faNum(data.total) + ' خبر';
+      box.innerHTML = remoteItemsHtml(data.items || []);
+    }).catch(function () {
+      $('remote-state').textContent = 'در دسترس نیست';
+      box.innerHTML = '<p class="hint">سامانهٔ خبری پاسخ نداد؛ چند دقیقهٔ دیگر دوباره تلاش کنید.</p>';
+    });
+  }
+
+  $('remote-search').addEventListener('click', searchRemote);
+  ['remote-q', 'remote-tag'].forEach(function (id) {
+    $(id).addEventListener('keydown', function (event) {
+      if (event.key === 'Enter') { event.preventDefault(); searchRemote(); }
+    });
+  });
+  $('remote').addEventListener('toggle', function () {
+    if ($('remote').open && !$('remote-items').dataset.loaded) {
+      $('remote-items').dataset.loaded = '1';
+      searchRemote();
+    }
+  });
+  $('remote-items').addEventListener('click', function (event) {
+    var button = event.target.closest('button[data-import]');
+    if (!button) return;
+    var slug = button.getAttribute('data-import');
+    button.disabled = true;
+    api('/api/admin/news/import', { method: 'POST', body: JSON.stringify({ slug: slug }) })
+      .then(function (data) {
+        toast(data.added ? 'خبر به سایت اضافه شد.' : 'این خبر از قبل در آرشیو بود.');
+        button.outerHTML = '<span class="badge badge--hidden">در آرشیو</span>';
+        load(true);
+      })
+      .catch(function () { button.disabled = false; toast('افزودن خبر ممکن نشد.'); });
+  });
+
+  /* ---------- خبرگیری خودکار ---------- */
+  var autoTimer = null;
+  function autoStateText(state) {
+    if (!state) return 'در حال بررسی…';
+    if (state.running) return 'در حال دریافت از منابع…';
+    if (!state.lastRun) return 'هنوز اجرا نشده';
+    return 'آخرین دریافت: ' + faDate(new Date(state.lastRun).toISOString()) + ' · ' + faNum(state.added) + ' خبر فارسی تازه' +
+      (state.skipped ? ' · ' + faNum(state.skipped) + ' بی‌ترجمه رد شد' : '');
+  }
+  function renderAuto(data) {
+    $('auto-state').textContent = autoStateText(data.state);
+    var byId = {};
+    (data.state.items || []).forEach(function (row) { byId[row.id] = row; });
+    $('auto-sources').innerHTML = (data.sources || []).map(function (source) {
+      var row = byId[source.id];
+      var info = row ? (row.failed ? 'بی‌پاسخ' : faNum(row.count) + ' خبر') : source.categoryLabel;
+      return '<div class="gen__item"><b>' + esc(source.label) + '</b><span>' + esc(source.categoryLabel) + '</span>' +
+        '<span class="badge">' + esc(info) + '</span></div>';
+    }).join('');
+  }
+  function loadAuto() {
+    api('/api/admin/news/auto').then(function (data) {
+      renderAuto(data);
+      if (data.state.running) pollAuto();
+    }).catch(function () { $('auto-state').textContent = 'در دسترس نیست'; });
+  }
+  function pollAuto() {
+    clearTimeout(autoTimer);
+    autoTimer = setTimeout(function () {
+      api('/api/admin/news/auto').then(function (data) {
+        renderAuto(data);
+        if (data.state.running) pollAuto();
+        else { toast('دریافت خودکار تمام شد.'); load(true); }
+      }).catch(function () { });
+    }, 3000);
+  }
+  $('auto-run').addEventListener('click', function () {
+    $('auto-state').textContent = 'در حال دریافت و ترجمه از منابع…';
+    api('/api/admin/news/auto/run', { method: 'POST', body: '{}' }).then(function () { pollAuto(); })
+      .catch(function () { toast('شروع دریافت ممکن نشد.'); });
+  });
+
+  var faTimer = null;
+  function pollTranslate() {
+    clearTimeout(faTimer);
+    faTimer = setTimeout(function () {
+      api('/api/admin/news/translate').then(function (data) {
+        var s = data.state || {};
+        if (s.running) {
+          $('fa-state').textContent = 'در حال ترجمه… ' + faNum(s.done) + ' از ' + faNum(s.total);
+          pollTranslate();
+          return;
+        }
+        $('fa-state').textContent = s.lastRun ? ('ترجمه شد: ' + faNum(s.done) + ' · ناموفق: ' + faNum(s.failed)) : '';
+        if (s.done) { toast('پیش‌نویس‌ها فارسی شدند.'); load(true); }
+      }).catch(function () { });
+    }, 2500);
+  }
+  $('fa-run').addEventListener('click', function () {
+    $('fa-state').textContent = 'در حال شروع…';
+    api('/api/admin/news/translate/run', { method: 'POST', body: '{}' }).then(function () { pollTranslate(); })
+      .catch(function () { toast('شروع فارسی‌سازی ممکن نشد.'); });
+  });
+
+  function start() {
+    $('loading-view').hidden = true;
+    $('app-view').hidden = false;
+    $('logout').hidden = false;
+    load(true);
+    loadAuto();
+    loadAiSettings();
+    loadFeeds();
+  }
+
+  api('/api/session').then(function (data) {
+    if (data && data.authenticated) start();
+    else showLogin(data && data.mfa);
+  }).catch(function () { showLogin(false); });
+})();
+</script>
+<script>
+  /* در حالت جاسازی، ارتفاع خود را به پنل میزبان (/workspace) خبر می‌دهد. */
+  (function () {
+    if (!/[?&]embed=1/.test(location.search)) return;
+    var last = 0;
+    function report() {
+      var height = Math.ceil(document.documentElement.scrollHeight);
+      if (Math.abs(height - last) < 8) return;
+      last = height;
+      try { parent.postMessage({ type: 'otrish-news-height', height: height }, location.origin); } catch (error) { /* خارج از قاب */ }
+    }
+    window.addEventListener('load', report);
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(report).observe(document.body);
+    } else {
+      setInterval(report, 900);
+    }
+    document.addEventListener('click', function () { setTimeout(report, 400); });
+    setInterval(report, 1800);
+  })();
+</script>
+  <script defer src="/assets/otrish-nav-2026.js?v=50faefcb"></script>
+<script defer src="/assets/otrish-conversions-2026.js?v=6a59af88"></script>
+</body>
+</html>

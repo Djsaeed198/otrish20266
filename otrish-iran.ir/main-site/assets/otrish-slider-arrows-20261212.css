@@ -1,0 +1,119 @@
+/* ==========================================================================
+   فلش‌های چپ و راست همهٔ اسلایدرهای اتریش‌نشین — رنگ‌دار و خوانا
+   نسخهٔ ۲ (۲۰۲۶-۱۲-۱۲): دکمه‌ها در موبایل بزرگ‌تر شدند (۴۴ پیکسل، اندازهٔ
+   راحت برای لمس) و فلش اسلایدر مقاله‌ها هم رنگ گرفت.
+
+   سه اسلایدر دستی (اقدامات ورود، پادکست، اخبار)، اسلایدر نمونه‌ویزاها و
+   اسلایدر «مقاله‌های منتخب» قبلاً دکمهٔ سفید یا نیمه‌شفاف داشتند و روی
+   پس‌زمینهٔ روشن دیده نمی‌شدند. همه اینجا پس‌زمینهٔ سبزآبی برند و آیکن
+   سفید می‌گیرند؛ با نگه‌داشتن ماوس طلایی می‌شوند.
+   ========================================================================== */
+
+/* دکمه‌های اسلایدر مقاله‌ها در دسکتاپ کمی بزرگ‌تر از قبل (۳۶ → ۴۰). */
+@media (min-width: 768px) {
+  [aria-label="مقالات قبلی"],
+  [aria-label="مقالات بعدی"] {
+    width: 40px !important;
+    height: 40px !important;
+  }
+}
+
+/* ---------- اسلایدرهای دستی: اقدامات ورود، پادکست، اخبار ---------- */
+.otr-arr-nav button,
+.otr-pod-nav button,
+.otr-news-nav button,
+[aria-label="اسلاید قبلی"],
+[aria-label="اسلاید بعدی"],
+[aria-label="مقالات قبلی"],
+[aria-label="مقالات بعدی"] {
+  background: #0e5568 !important;
+  border: 1px solid #0e5568 !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 16px -6px rgba(14, 85, 104, 0.55) !important;
+}
+
+.otr-arr-nav button:hover:not(:disabled),
+.otr-pod-nav button:hover:not(:disabled),
+.otr-news-nav button:hover:not(:disabled),
+.otr-arr-nav button:focus-visible,
+.otr-pod-nav button:focus-visible,
+.otr-news-nav button:focus-visible,
+[aria-label="اسلاید قبلی"]:hover,
+[aria-label="اسلاید بعدی"]:hover,
+[aria-label="مقالات قبلی"]:hover,
+[aria-label="مقالات بعدی"]:hover,
+[aria-label="مقالات قبلی"]:focus-visible,
+[aria-label="مقالات بعدی"]:focus-visible {
+  background: #f5a623 !important;
+  border-color: #f5a623 !important;
+  color: #08222b !important;
+}
+
+.otr-arr-nav button:disabled,
+.otr-pod-nav button:disabled,
+.otr-news-nav button:disabled,
+[aria-label="اسلاید قبلی"]:disabled,
+[aria-label="اسلاید بعدی"]:disabled,
+[aria-label="مقالات قبلی"]:disabled,
+[aria-label="مقالات بعدی"]:disabled {
+  /* رنگ می‌ماند تا شکل دکمه پیدا باشد؛ فقط کم‌رنگ می‌شود. */
+  background: #0e5568 !important;
+  border-color: #0e5568 !important;
+  color: #ffffff !important;
+  opacity: 0.45;
+}
+
+.otr-arr-nav svg,
+.otr-pod-nav svg,
+.otr-news-nav svg,
+[aria-label="اسلاید قبلی"] svg,
+[aria-label="اسلاید بعدی"] svg,
+[aria-label="مقالات قبلی"] svg,
+[aria-label="مقالات بعدی"] svg {
+  stroke: currentColor !important;
+}
+
+/* ---------- موبایل: دکمه‌ها پنهان نمانند و کوچک نباشند ---------- */
+@media (max-width: 767px) {
+  /* در اسلایدر مقاله‌ها کل ردیف فلش‌ها در موبایل پنهان می‌شد؛
+     با همین قاعده دوباره نشان داده می‌شود. */
+  div.hidden:has([aria-label="مقالات بعدی"]) {
+    display: flex !important;
+    margin-top: 2px;
+  }
+}
+
+@media (max-width: 767px) {
+  .otr-arr-nav,
+  .otr-pod-nav,
+  .otr-news-nav {
+    display: flex !important;
+    margin: 4px 0 10px !important;
+  }
+
+  /* ۴۴ پیکسل: اندازهٔ استاندارد برای لمس راحت با انگشت. */
+  .otr-arr-nav button,
+  .otr-pod-nav button,
+  .otr-news-nav button,
+  [aria-label="اسلاید قبلی"],
+  [aria-label="اسلاید بعدی"],
+  [aria-label="مقالات قبلی"],
+  [aria-label="مقالات بعدی"] {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    border-radius: 12px !important;
+  }
+
+  .otr-arr-nav svg,
+  .otr-pod-nav svg,
+  .otr-news-nav svg,
+  [aria-label="اسلاید قبلی"] svg,
+  [aria-label="اسلاید بعدی"] svg,
+  [aria-label="مقالات قبلی"] svg,
+  [aria-label="مقالات بعدی"] svg {
+    width: 20px !important;
+    height: 20px !important;
+  }
+}

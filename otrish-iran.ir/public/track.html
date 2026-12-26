@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پیگیری درخواست | اتریش نشین</title>
+<meta name="description" content="وضعیت درخواست مشاوره خود را با کد رهگیری و شماره تماس پیگیری کنید.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b2933'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-size='22' font-weight='700' fill='%23f5a623' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/otrish-fonts-2026.css?v=20261206">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/vazirmatn-400-arabic.woff2">
+<link rel="stylesheet" href="assets/track.css?v=20261123k">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18607440382"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18607440382');
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=G-B840VNX7Y4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+</head>
+<body id="top">
+
+<header class="topbar">
+  <div class="container topbar__in">
+    <a class="brand" href="index.html">
+      <img class="brand__logo" src="assets/logo.svg" alt="اتریش نشین">
+      <span class="brand__txt">
+        <strong>اتریش نشین</strong>
+        <small>AUSTRIA SMART ASSESSMENT</small>
+      </span>
+    </a>
+    <nav class="topnav">
+      <a href="index.html#wizard">ارزیابی</a>
+      <a href="track.html">پیگیری درخواست</a>
+    </nav>
+    <a class="btn btn--sm" href="index.html#wizard">شروع ارزیابی</a>
+  </div>
+</header>
+
+<main class="container track-main">
+  <div class="track-wrap">
+    <div class="track-head">
+      <span class="kicker">پیگیری</span>
+      <h1>وضعیت درخواست مشاوره شما</h1>
+      <p>کد رهگیری و شماره تماسی که هنگام ثبت درخواست وارد کردید را بنویسید تا آخرین وضعیت پرونده را ببینید.</p>
+    </div>
+
+    <form class="track-card" id="track-form" novalidate>
+      <div class="track-grid">
+        <label class="field"><span>کد رهگیری</span><input id="t-code" type="text" dir="ltr" placeholder="ASA-123456" autocomplete="off" required></label>
+        <label class="field"><span>شماره تماس ثبت‌شده</span><input id="t-phone" type="tel" dir="ltr" inputmode="tel" placeholder="0912 345 6789" autocomplete="tel" required></label>
+      </div>
+      <div class="error" id="t-error" role="alert"></div>
+      <button class="btn" type="submit" id="t-submit">دیدن وضعیت</button>
+      <span class="track-hint">اگر کد رهگیری را ندارید، در ایمیل یا پیام واتساپ تأیید درخواست جست‌وجو کنید؛ با کد <span dir="ltr">ASA-</span> شروع می‌شود.</span>
+    </form>
+
+    <section class="track-card track-result" id="result" aria-live="polite">
+      <div class="tr-top">
+        <div>
+          <b id="r-name">—</b>
+          <small id="r-date">—</small>
+        </div>
+        <div style="text-align:left">
+          <span class="code" id="r-code">—</span>
+          <small id="r-follow">—</small>
+        </div>
+      </div>
+
+      <ol class="tr-steps" id="r-steps">
+        <li class="tr-step is-done"><span class="tr-step__dot">۱</span><div><b>ثبت درخواست</b><span>درخواست شما در سامانه ثبت و برای کارشناس ارسال شد.</span></div></li>
+        <li class="tr-step"><span class="tr-step__dot">۲</span><div><b>بررسی کارشناس</b><span>خلاصه ارزیابی، مسیر پیشنهادی و مدارک ناقص بررسی می‌شود.</span></div></li>
+        <li class="tr-step"><span class="tr-step__dot">۳</span><div><b>پاسخ و هماهنگی مشاوره</b><span>کارشناس برای تعیین وقت مشاوره با شما تماس می‌گیرد.</span></div></li>
+      </ol>
+
+      <div class="tr-grid" id="r-grid"></div>
+
+      <div class="tr-actions">
+        <a class="btn btn--ghost btn--sm" id="r-wa" href="https://wa.me/436889763256?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87%20%D9%88%D8%B6%D8%B9%DB%8C%D8%AA%20%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%20%D9%85%D9%86%20%D8%AF%D8%B1%20%D8%A7%D8%AA%D8%B1%DB%8C%D8%B4%E2%80%8C%D9%86%D8%B4%DB%8C%D9%86%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%AF%D8%A7%D8%B4%D8%AA%D9%85." target="_blank" rel="noopener">گفت‌وگو در واتساپ</a>
+        <a class="btn btn--gold btn--sm" href="index.html#wizard">ارزیابی جدید</a>
+        <a class="btn btn--ghost btn--sm" href="index.html">بازگشت به سامانه</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="container foot__in">
+    <div>
+      <strong>اتریش نشین</strong>
+      <div class="powered" style="font-size:11px;color:#E7CFA9">OTRISH NESHIN · سامانه هوشمند ارزیابی</div>
+    </div>
+    <div class="foot__links">
+      <a href="index.html#wizard">شروع ارزیابی</a>
+      <a href="track.html">پیگیری درخواست</a>
+    </div>
+    <div class="script">Dream Big. Live in Austria.</div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (s) { return document.querySelector(s); };
+  var faNum = function (v) { return String(v).replace(/[0-9]/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[+d]; }); };
+  var num = function (v) { return faNum(Number(v).toLocaleString('en-US')); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var STATUS_LABEL = { ok: 'واجد شرایط', warn: 'نیازمند تکمیل', no: 'فاقد شرایط' };
+  var FOLLOW_LABEL = { 'new': 'در انتظار بررسی', progress: 'در حال پیگیری', done: 'پاسخ داده شد' };
+  var FOLLOW_NOTE = { 'new': 'درخواست شما در صف بررسی است.', progress: 'کارشناس درخواست شما را در دست بررسی دارد.', done: 'کارشناس پاسخ داده و هماهنگی انجام شده است.' };
+
+  var form = $('#track-form');
+  var errorBox = $('#t-error');
+
+  function showError(msg) {
+    errorBox.textContent = msg || '';
+    errorBox.classList.toggle('is-on', !!msg);
+  }
+
+  function fmtDate(at) {
+    try {
+      return new Intl.DateTimeFormat('fa-IR', { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(at));
+    } catch (e) { return ''; }
+  }
+
+  function render(data) {
+    var r = data.request;
+    $('#r-name').textContent = (r.name || 'متقاضی') + ' عزیز';
+    $('#r-date').textContent = 'تاریخ ثبت: ' + fmtDate(r.createdAt);
+    $('#r-code').textContent = r.code || '—';
+    var waBtn = document.getElementById('r-wa');
+    if (waBtn) {
+      waBtn.href = 'https://wa.me/436889763256?text=' + encodeURIComponent('سلام، درباره وضعیت درخواست من در اتریش‌نشین (کد رهگیری: ' + (r.code || '') + ') سؤال داشتم.');
+    }
+    $('#r-follow').textContent = FOLLOW_LABEL[r.follow] || FOLLOW_LABEL['new'];
+
+    var steps = document.querySelectorAll('#r-steps .tr-step');
+    var stage = r.follow === 'done' ? 3 : r.follow === 'progress' ? 2 : 1;
+    for (var i = 0; i < steps.length; i++) {
+      steps[i].classList.toggle('is-done', i + 1 < stage || (i + 1 === stage && stage === 3));
+      steps[i].classList.toggle('is-on', i + 1 === stage && stage !== 3);
+    }
+    var note = document.createElement('span');
+    note.textContent = FOLLOW_NOTE[r.follow] || FOLLOW_NOTE['new'];
+
+    var cells = [
+      r.routeTitle ? ['مسیر پیشنهادی', esc(r.routeTitle)] : null,
+      r.score != null ? ['امتیاز ارزیابی', num(r.score) + (r.need != null ? ' از ' + num(r.need) : '')] : null,
+      r.status ? ['نتیجه ارزیابی', STATUS_LABEL[r.status] || esc(r.status)] : null,
+      r.docsMissing != null ? ['مدارک ناقص', num(r.docsMissing) + ' مورد'] : null
+    ].filter(Boolean);
+
+    $('#r-grid').innerHTML = cells.map(function (c) {
+      return '<div class="tr-cell"><small>' + c[0] + '</small><b>' + c[1] + '</b></div>';
+    }).join('');
+
+    var result = $('#result');
+    result.classList.add('is-on');
+    var top = result.querySelector('.tr-top');
+    top.setAttribute('data-follow', r.follow || 'new');
+    result.querySelector('#r-follow').title = note.textContent;
+    result.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var code = ($('#t-code').value || '').trim().toUpperCase();
+    var phone = ($('#t-phone').value || '').replace(/[۰-۹]/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'.indexOf(d); }).replace(/[^\d+]/g, '');
+    if (!/^ASA-\d{4,12}$/i.test(code)) return showError('کد رهگیری شبیه ASA-123456 است؛ آن را کامل و لاتین وارد کنید.');
+    if (phone.replace(/\D/g, '').length < 9) return showError('شماره تماسی که هنگام ثبت درخواست دادید را کامل وارد کنید.');
+    showError('');
+    var btn = $('#t-submit');
+    btn.disabled = true;
+    var original = btn.textContent;
+    btn.textContent = 'در حال بررسی…';
+
+    fetch('/api/track', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ code: code, phone: phone })
+    }).then(function (res) {
+      return res.json().then(function (data) { return { status: res.status, data: data }; });
+    }).then(function (out) {
+      btn.disabled = false;
+      btn.textContent = original;
+      if (out.status === 200 && out.data.request) { render(out.data); return; }
+      if (out.status === 429) return showError('تلاش‌های زیاد از این دستگاه؛ کمی بعد دوباره امتحان کنید.');
+      if (out.status === 404) return showError('درخواستی با این کد و شماره پیدا نشد. هر دو را دقیقاً همان‌طور که ثبت شده وارد کنید.');
+      return showError('بررسی وضعیت ممکن نشد؛ دوباره تلاش کنید.');
+    }).catch(function () {
+      btn.disabled = false;
+      btn.textContent = original;
+      showError('ارتباط با سرور برقرار نشد؛ اتصال اینترنت را بررسی کنید.');
+    });
+  });
+
+  var prefill = new URLSearchParams(location.search).get('code');
+  if (prefill) $('#t-code').value = prefill.toUpperCase();
+})();
+</script>
+</body>
+</html>

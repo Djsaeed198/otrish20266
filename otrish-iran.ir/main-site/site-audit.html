@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+    <meta name="google-site-verification" content="3ruzDMqth4ElmMzKQfqetqI1FLNLdhlQcHtAdkYrZPM">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ممیزی سئوی چهار سایت · تحلیل‌گر سئو</title>
+<link rel="stylesheet" href="/assets/otrish-fonts-2026.css?v=b3e12ab1">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/iranyekan/iranyekan-400.woff2">
+<style>
+  :root{--cream:#f7f3ea;--paper:#fffdf8;--ink:#0b2933;--ink2:#41585d;--line:#e5ded1;--red:#9e1b22;--gold:#c99b45;--green:#1f7a4d;--amber:#b7791f;--teal:#0f6f6c}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:Vazirmatn,system-ui,sans-serif;line-height:1.85}
+  .wrap{max-width:1320px;margin:0 auto;padding:22px 18px 60px}
+  .top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:14px}
+  .brand .dot{width:12px;height:12px;border-radius:50%;background:var(--red)}
+  .brand small{font-size:11px;font-weight:600;color:var(--ink2)}
+  .actions{display:flex;gap:8px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:8px 16px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;text-decoration:none}
+  .btn--dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .btn--gold{background:var(--gold);color:#231a08;border-color:var(--gold)}
+  .btn[disabled]{opacity:.55;cursor:wait}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:16px 18px;margin-bottom:16px}
+  .hero{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .hero h1{margin:0;font-size:19px}
+  .hero p{margin:2px 0 0;font-size:12px;color:var(--ink2)}
+  .field-label{display:block;margin-top:14px;font-size:11.5px;font-weight:700;color:var(--ink2)}
+  .runbox{display:grid;grid-template-columns:1fr 150px auto;gap:8px;margin-top:6px}
+  .runbox input,.runbox select{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 12px;font:inherit;font-size:12.5px;color:var(--ink);width:100%}
+  .hint{font-size:11.5px;color:var(--ink2);margin:8px 0 0}
+  .progress{display:none;margin-top:12px;background:#f1ece1;border-radius:999px;height:9px;overflow:hidden}
+  .progress.on{display:block}
+  .progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--gold));transition:width .3s}
+  .status{font-size:12px;color:var(--ink2);margin-top:6px;min-height:20px}
+  .totals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:4px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+  .stat span{display:block;font-size:11px;color:var(--ink2)}
+  .stat b{font-size:22px;line-height:1.3}
+  .sites{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+  .site{text-align:right;border:1px solid var(--line);background:var(--paper);border-radius:18px;padding:14px 15px;cursor:pointer;font:inherit;color:inherit;transition:border-color .15s,box-shadow .15s}
+  .site:hover{border-color:var(--gold)}
+  .site.on{border-color:var(--ink);box-shadow:0 0 0 2px rgba(11,41,51,.12)}
+  .site .nm{font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:space-between;gap:6px}
+  .site .host{font-size:10.5px;color:var(--ink2);direction:ltr;text-align:left;display:block}
+  .score{display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:30px;border-radius:10px;font-weight:800;font-size:13px;background:#e9f2ef;color:var(--teal)}
+  .score.mid{background:#fbf0d8;color:var(--amber)}
+  .score.low{background:#f9e3e3;color:var(--red)}
+  .site .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px;font-size:10.5px;color:var(--ink2)}
+  .site .meta b{color:var(--ink)}
+  .badge{display:inline-block;border-radius:999px;padding:1px 8px;font-size:10px;font-weight:800}
+  .b-crit{background:#f9e3e3;color:var(--red)}
+  .b-warn{background:#fbf0d8;color:var(--amber)}
+  .b-ok{background:#e4f3ea;color:var(--green)}
+  .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+  .tab{border:1px solid var(--line);background:#faf7f0;border-radius:999px;padding:6px 14px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;color:var(--ink)}
+  .tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .sitehead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+  .sitehead h2{margin:0;font-size:16px}
+  .sitehead .facts{display:flex;gap:14px;flex-wrap:wrap;font-size:11.5px;color:var(--ink2)}
+  .sitehead .facts b{color:var(--ink)}
+  .tablebox{overflow:auto;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+  table{width:100%;border-collapse:collapse;font-size:12px;min-width:760px}
+  thead th{position:sticky;top:0;background:var(--ink);color:#fff;font-size:10.5px;font-weight:700;padding:9px 8px;text-align:right;white-space:nowrap}
+  tbody td{border-top:1px solid var(--line);padding:9px 8px;vertical-align:top}
+  tbody tr:hover{background:#fbf8f1}
+  .u{font-size:10.5px;color:var(--ink2);direction:ltr;display:block;text-align:left;word-break:break-all;text-decoration:none}
+  .t{font-weight:700;display:block;margin-bottom:2px}
+  .num{font-variant-numeric:tabular-nums;white-space:nowrap}
+  .issue{display:inline-block;margin:1px 0 1px 4px;border:1px solid var(--line);border-radius:99px;padding:0 8px;font-size:10px;color:var(--ink2);background:#faf7f0;white-space:nowrap}
+  .issue.c{background:#f9e3e3;border-color:#eccaca;color:#8f1d1d}
+  .empty{padding:24px;text-align:center;color:var(--ink2);font-size:12.5px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .box{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--paper)}
+  .box h4{margin:0 0 6px;font-size:12.5px}
+  .box ol,.box ul{margin:0;padding-inline-start:18px;font-size:11.5px;color:var(--ink2)}
+  .box li{margin:3px 0}
+  .box li a{color:var(--ink);text-decoration:none}
+  .box li b{color:var(--ink)}
+  .note{font-size:11px;color:var(--ink2);background:#faf7f0;border:1px dashed var(--line);border-radius:12px;padding:9px 12px;margin-top:10px}
+  .op{display:grid;grid-template-columns:1.4fr .7fr 1.2fr;gap:10px}
+  .op .box{display:flex;flex-direction:column;gap:3px}
+  .op .topic{font-weight:800;font-size:13px}
+  .op .src{font-size:11px;color:var(--ink2)}
+  .op .title{font-size:11.5px;color:var(--green)}
+  .toast{position:fixed;inset-inline:0;bottom:18px;display:none;justify-content:center;z-index:30}
+  .toast div{background:var(--ink);color:#fff;border-radius:999px;padding:9px 20px;font-size:12.5px}
+  .skeleton{padding:40px;text-align:center;color:var(--ink2);font-size:13px}
+  @media(max-width:1000px){.sites{grid-template-columns:1fr 1fr}.totals{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}}
+  @media(max-width:640px){.sites{grid-template-columns:1fr}.runbox{grid-template-columns:1fr}.op{grid-template-columns:1fr}}
+</style>
+  <script src="https://analytics.ahrefs.com/analytics.js" data-key="/WJQGG9Dltm74NhHWO9snA" async></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand"><span class="dot"></span> ممیزی سئوی چندسایتی <small>(فقط مدیر)</small></div>
+    <div class="actions">
+      <a class="btn" href="/seo-analyzer">بازگشت به تحلیل‌گر سئو</a>
+      <a class="btn" href="/workspace-admin.html">پنل مدیریت</a>
+    </div>
+  </div>
+
+  <section class="card">
+    <div class="hero">
+      <div>
+        <h1>ممیزی محتوا، لینک داخلی و فرصت‌های محتوایی چهار سایت</h1>
+        <p>دیاکو · اتریش‌نشین · یونان‌نشین · اسپانیانشین — خزش از سایتمپ، تحلیل واقعی صفحات و مقایسهٔ موضوعی با رقبا.</p>
+      </div>
+    </div>
+    <label class="field-label" for="competitors">دامنهٔ رقبا — اختیاری، با کاما جدا کنید</label>
+    <div class="runbox">
+      <input id="competitors" type="text" dir="ltr" placeholder="مثلاً dia-co.ir, alman-iran.ir">
+      <select id="maxPages" aria-label="تعداد صفحات هر سایت">
+        <option value="60">۶۰ صفحه از هر سایت (سریع)</option>
+        <option value="120" selected>۱۲۰ صفحه از هر سایت</option>
+        <option value="200">۲۰۰ صفحه از هر سایت</option>
+      </select>
+      <button class="btn btn--dark" id="run" type="button">اجرای ممیزی</button>
+    </div>
+    <div class="progress" id="progress"><i id="bar"></i></div>
+    <div class="status" id="status">گزارش ذخیره‌شده بارگذاری می‌شود…</div>
+    <p class="hint">هر خزش یک گزارش تازه می‌سازد. صفحات از سایتمپ هر سایت انتخاب و به‌ترتیب اولویت محتوایی خزش می‌شوند؛ اگر رقیب وارد کنید، موضوعات پرتکرار صفحات رقیب با موضوعات شما مقایسه می‌شود.</p>
+  </section>
+
+  <div id="loading" class="skeleton">در حال خواندن گزارش ممیزی…</div>
+  <main id="app" hidden>
+    <div class="totals card" style="margin-bottom:16px">
+      <div class="stat"><span>صفحات خزش‌شده</span><b id="t-pages">—</b></div>
+      <div class="stat"><span>مجموع یافته‌ها</span><b id="t-issues">—</b></div>
+      <div class="stat"><span>یافته‌های بحرانی</span><b id="t-crit">—</b></div>
+      <div class="stat"><span>صفحات یتیم</span><b id="t-orphans">—</b></div>
+    </div>
+
+    <div class="sites" id="sites"></div>
+
+    <section class="card" id="detail" style="margin-top:16px">
+      <div class="sitehead">
+        <h2 id="site-name">—</h2>
+        <div class="facts" id="site-facts"></div>
+      </div>
+      <div class="tabs" role="tablist" id="tabs">
+        <button class="tab on" type="button" data-tab="content">ساختار محتوا</button>
+        <button class="tab" type="button" data-tab="internal">لینک‌سازی داخلی</button>
+        <button class="tab" type="button" data-tab="external">لینک‌سازی خارجی</button>
+        <button class="tab" type="button" data-tab="opportunities">فرصت‌های محتوایی</button>
+      </div>
+      <div id="tab-body"></div>
+    </section>
+
+    <p class="hint" id="generated"></p>
+  </main>
+
+  <div class="toast" id="toast"><div></div></div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  const fa = (n) => Number(n || 0).toLocaleString('fa-IR');
+  const $ = (id) => document.getElementById(id);
+  const state = { report: null, site: '', tab: 'content', poll: 0 };
+  const ISSUE_SEV = { critical: 'c', warning: 'w', info: 'i' };
+
+  function toast(text) {
+    const box = $('toast');
+    box.firstElementChild.textContent = text;
+    box.style.display = 'flex';
+    clearTimeout(toast.timer);
+    toast.timer = setTimeout(() => { box.style.display = 'none'; }, 3200);
+  }
+
+  function scoreClass(score) {
+    if (score >= 80) return 'ok';
+    return score >= 60 ? 'mid' : 'low';
+  }
+
+  function site() {
+    return (state.report?.sites || []).find((s) => s.id === state.site) || (state.report?.sites || [])[0] || null;
+  }
+
+  function renderSites() {
+    $('sites').innerHTML = (state.report.sites || []).map((s) => `
+      <button class="site${s.id === state.site ? ' on' : ''}" type="button" data-site="${s.id}">
+        <span class="nm">${s.name}<span class="score ${scoreClass(s.score)}">${fa(s.score)}</span></span>
+        <span class="host">${s.base.replace('https://', '')}</span>
+        <span class="meta">
+          <span><b>${fa(s.pagesCrawled)}</b> صفحه</span>
+          <span><b>${fa(s.issues.critical)}</b> بحرانی</span>
+          <span><b>${fa(s.internal.orphanCount)}</b> یتیم</span>
+          <span><b>${fa(s.external.domains.length)}</b> دامنهٔ خارجی</span>
+          ${s.renderedPages ? `<span><b>${fa(s.renderedPages)}</b> رندرشده</span>` : ''}
+          ${s.spaPages ? `<span><b>${fa(s.spaPages)}</b> بدون رندر</span>` : ''}
+        </span>
+      </button>`).join('');
+  }
+
+  function issueChip(issue) {
+    const sev = issue.severity === 'critical' ? 'c' : '';
+    return `<span class="issue ${sev}" title="${issue.message || ''}">${issue.label}${issue.evidence && issue.evidence.count ? ' · ' + fa(issue.evidence.count) : ''}</span>`;
+  }
+
+  function renderContent(s) {
+    const rows = (s.contentIssues || []).map((page) => `
+      <tr>
+        <td><a class="t" href="${page.url}" target="_blank" rel="noopener">${(page.title || '—').replace(/</g, '&lt;')}</a><a class="u" href="${page.url}" target="_blank" rel="noopener">${decodeURIComponent(page.url.replace(s.base, '') || '/')}</a></td>
+        <td class="num">${fa(page.words)}</td>
+        <td class="num">${fa(page.titleLength)}</td>
+        <td class="num">${fa(page.descriptionLength)}</td>
+        <td class="num">${fa(page.h2Count)}</td>
+        <td class="num"><strong>${fa(page.score)}</strong></td>
+        <td>${page.spa ? '<span class="issue" title="این صفحه فقط متادیتای هدر را دارد؛ رندر مرورگر برایش ممکن نشد.">بدون رندر</span>' : ''}${(page.issues || []).map(issueChip).join('')}</td>
+      </tr>`).join('');
+    return `
+      <div class="tablebox"><table>
+        <thead><tr><th>صفحه</th><th>کلمات</th><th>عنوان</th><th>توضیح</th><th>H2</th><th>امتیاز</th><th>یافته‌ها</th></tr></thead>
+        <tbody>${rows || '<tr><td colspan="7" class="empty">یافتهٔ محتوایی ثبت نشده است.</td></tr>'}</tbody>
+      </table></div>
+      ${s.renderedPages ? `<div class="note">${fa(s.renderedPages)} صفحه پس از اجرای جاوااسکریپت (رندر مرورگر) تحلیل شد؛ صفحات «بدون رندر» فقط متادیتای هدر را دارند.</div>` : ''}
+      ${s.contentNote ? `<div class="note">${s.contentNote}</div>` : ''}
+      <div class="note">میانگین‌ها: ${fa(s.averages.words)} کلمه، عنوان ${fa(s.averages.titleLength)} نویسه، توضیح ${fa(s.averages.descriptionLength)} نویسه، ${fa(s.averages.h2)} عدد H2، پاسخ ${fa(s.averages.responseMs)} میلی‌ثانیه.</div>`;
+  }
+
+  function renderInternal(s) {
+    const orphan = (s.internal.orphan || []).map((page) => `<li><a href="${page.url}" target="_blank" rel="noopener">${(page.title || page.url).replace(/</g, '&lt;').slice(0, 70)}</a> <span style="opacity:.7">· امتیاز ${fa(page.score)}</span></li>`).join('');
+    const authority = (s.internal.topAuthority || []).map((page) => `<li><a href="${page.url}" target="_blank" rel="noopener">${(page.title || page.url).replace(/</g, '&lt;').slice(0, 70)}</a> <span style="opacity:.7">· ${fa(page.inlinks)} لینک ورودی</span></li>`).join('');
+    const weak = (s.internal.weakAuthority || []).map((page) => `<li><a href="${page.url}" target="_blank" rel="noopener">${(page.title || page.url).replace(/</g, '&lt;').slice(0, 70)}</a> <span style="opacity:.7">· ${fa(page.inlinks)} لینک ورودی</span></li>`).join('');
+    return `
+      <div class="grid2">
+        <div class="box"><h4>صفحات یتیم — بدون لینک داخلی ورودی (${fa(s.internal.orphanCount)})</h4><ol>${orphan || '<li>صفحهٔ یتیمی پیدا نشد.</li>'}</ol></div>
+        <div class="box"><h4>پرارجاع‌ترین صفحات (PageRank داخلی)</h4><ol>${authority || '<li>—</li>'}</ol></div>
+        <div class="box"><h4>صفحات مهم کم‌لینک — نیازمند لینک داخلی</h4><ol>${weak || '<li>—</li>'}</ol></div>
+        <div class="box"><h4>خلاصهٔ گراف</h4>
+          <ul>
+            <li>${fa(s.internal.edges)} یال داخلی بین صفحات خزش‌شده</li>
+            <li>${fa(s.internal.genericAnchorCount)} صفحه با متن لینک غیرتوصیفی</li>
+            <li>میانگین ${fa(Math.round((s.internal.edges || 0) / Math.max(1, s.pagesCrawled)))} لینک داخلی در هر صفحه</li>
+          </ul>
+          <div class="note">${s.internal.note || ''}</div>
+        </div>
+      </div>`;
+  }
+
+  function renderExternal(s) {
+    const domains = (s.external.domains || []).map((domain) => `
+      <tr><td dir="ltr" style="text-align:left">${domain.domain}</td><td class="num">${fa(domain.count)}</td><td class="num">${fa(domain.follow)}</td><td class="num">${fa(domain.nofollow)}</td></tr>`).join('');
+    return `
+      <div class="grid2" style="margin-bottom:12px">
+        <div class="box"><h4>پروفایل لینک خروجی</h4>
+          <ul>
+            <li>${fa(s.external.outbound)} لینک خروجی در صفحات خزش‌شده</li>
+            <li>${fa(s.external.follow)} لینک follow و ${fa(s.external.nofollow)} لینک nofollow</li>
+            <li>${fa(s.external.nofollowPct)}٪ از لینک‌های خارجی nofollow هستند</li>
+          </ul>
+        </div>
+        <div class="box"><h4>دامنه‌های خارجی پرتکرار</h4><div style="max-height:180px;overflow:auto"><ul>${(s.external.domains || []).slice(0, 10).map((d) => `<li dir="ltr" style="text-align:left">${d.domain} — ${fa(d.count)} لینک</li>`).join('') || '<li>—</li>'}</ul></div></div>
+      </div>
+      <div class="tablebox"><table>
+        <thead><tr><th>دامنهٔ مقصد</th><th>لینک</th><th>follow</th><th>nofollow</th></tr></thead>
+        <tbody>${domains || '<tr><td colspan="4" class="empty">لینک خارجی ثبت نشده است.</td></tr>'}</tbody>
+      </table></div>
+      <div class="note">${s.external.note || ''}</div>`;
+  }
+
+  function renderOpportunities(s) {
+    const list = s.opportunities || [];
+    if (!list.length) return '<div class="empty">فرصت محتوایی تازه‌ای با این معیار پیدا نشد. اگر رقیب وارد کنید، مقایسه دقیق‌تر می‌شود.</div>';
+    return `<div class="op">${list.map((item) => `
+      <div class="box">
+        <span class="topic">${item.topic}</span>
+        <span class="src">در ${fa(item.competitorPages)} صفحه از ${item.source} — شما ندارید</span>
+        ${(item.examples || []).length ? `<span class="title">نمونه: ${item.examples.map((path) => `<a href="${encodeURI(path)}" target="_blank" rel="noopener">${path}</a>`).join(' · ')}</span>` : ''}
+        <span class="title">پیشنهاد: ${item.suggestedTitle}</span>
+      </div>`).join('')}</div>
+    <div class="note">این فهرست از تکرار موضوع در عنوان، H1، H2 و توضیح متای صفحات رقیب ساخته می‌شود؛ موضوعاتی که در سایت شما پوشش ندارند اولویت دارند. صفحات جاوااسکریپتی رقیب هم رندر می‌شوند.</div>`;
+  }
+
+  function renderDetail() {
+    const s = site();
+    if (!s) return;
+    $('site-name').textContent = s.name;
+    $('site-facts').innerHTML = [
+      ['امتیاز سلامت', fa(s.score)],
+      ['صفحات', fa(s.pagesCrawled)],
+      ['حل‌شده', fa(s.issues.critical) + ' بحرانی'],
+      ['هشدار', fa(s.issues.warning)],
+      ['ورودی', fa(s.internal.edges)]
+    ].map(([k, v]) => `<span>${k}: <b>${v}</b></span>`).join('');
+    document.querySelectorAll('#tabs .tab').forEach((tab) => tab.classList.toggle('on', tab.dataset.tab === state.tab));
+    $('tab-body').innerHTML = state.tab === 'content' ? renderContent(s)
+      : state.tab === 'internal' ? renderInternal(s)
+      : state.tab === 'external' ? renderExternal(s)
+      : renderOpportunities(s);
+  }
+
+  function fill(report) {
+    state.report = report;
+    if (!report.sites || !report.sites.length) {
+      $('loading').textContent = 'گزارشی موجود نیست. دکمهٔ اجرای ممیزی را بزنید.';
+      return;
+    }
+    if (!state.site) state.site = report.sites[0].id;
+    const totals = report.totals || {};
+    $('t-pages').textContent = fa(totals.pages);
+    $('t-issues').textContent = fa(totals.issues);
+    $('t-crit').textContent = fa(totals.critical);
+    $('t-orphans').textContent = fa(totals.orphans);
+    renderSites();
+    renderDetail();
+    $('loading').hidden = true;
+    $('app').hidden = false;
+    const when = new Date(report.generatedAt);
+    $('generated').textContent = 'آخرین ممیزی: ' + when.toLocaleString('fa-IR') + ' · ' + Math.round((report.durationMs || 0) / 1000) + ' ثانیه' + (report.competitors && report.competitors.length ? ' · رقبا: ' + report.competitors.map((c) => c.domain).join('، ') : '');
+  }
+
+  async function loadReport() {
+    try {
+      const response = await fetch('/api/admin/site-audit', { credentials: 'same-origin', headers: { Accept: 'application/json' } });
+      if (response.status === 401) { location.href = '/workspace-admin.html'; return; }
+      if (response.status === 404 || response.status === 503) { fill({ sites: [] }); $('status').textContent = 'هنوز ممیزی‌ای اجرا نشده است.'; return; }
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      fill(await response.json());
+      $('status').textContent = 'گزارش ذخیره‌شده بارگذاری شد.';
+    } catch (error) {
+      $('loading').textContent = 'خواندن گزارش ممکن نشد (' + error.message + ').';
+    }
+  }
+
+  function setProgress(percent) {
+    $('progress').classList.add('on');
+    $('bar').style.width = Math.max(3, Math.min(100, percent)) + '%';
+  }
+
+  function pollStatus() {
+    clearInterval(state.poll);
+    state.poll = setInterval(async () => {
+      try {
+        const response = await fetch('/api/admin/site-audit/status', { credentials: 'same-origin', headers: { Accept: 'application/json' } });
+        if (!response.ok) return;
+        const status = await response.json();
+        if (status.running) {
+          $('status').textContent = status.message || 'در حال خزش…';
+          if (status.percent) setProgress(status.percent);
+          return;
+        }
+        clearInterval(state.poll);
+        $('run').disabled = false;
+        if (status.error) {
+          $('status').textContent = 'ممیزی ناموفق بود: ' + status.error;
+          $('progress').classList.remove('on');
+          return;
+        }
+        setProgress(100);
+        $('status').textContent = 'ممیزی پایان یافت.';
+        await loadReport();
+        setTimeout(() => $('progress').classList.remove('on'), 1200);
+      } catch { /* دوباره تلاش می‌کند */ }
+    }, 2500);
+  }
+
+  async function runAudit() {
+    const button = $('run');
+    button.disabled = true;
+    $('status').textContent = 'آماده‌سازی خزش…';
+    setProgress(4);
+    try {
+      const response = await fetch('/api/admin/site-audit/run', {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          competitors: $('competitors').value.split(',').map((value) => value.trim()).filter(Boolean),
+          maxPages: Number($('maxPages').value) || 120
+        })
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || !result.ok) throw new Error(result.error || 'شروع نشد');
+      pollStatus();
+    } catch (error) {
+      button.disabled = false;
+      $('status').textContent = 'شروع ممیزی ممکن نشد (' + error.message + ').';
+      $('progress').classList.remove('on');
+    }
+  }
+
+  document.addEventListener('click', (event) => {
+    const siteButton = event.target.closest('[data-site]');
+    if (siteButton) {
+      state.site = siteButton.dataset.site;
+      state.tab = 'content';
+      renderSites();
+      renderDetail();
+      return;
+    }
+    const tab = event.target.closest('#tabs [data-tab]');
+    if (tab) { state.tab = tab.dataset.tab; renderDetail(); }
+  });
+
+  $('run').addEventListener('click', runAudit);
+
+  fetch('/api/session', { credentials: 'same-origin' })
+    .then((response) => response.json())
+    .then((session) => {
+      if (!session.authenticated) { location.href = '/workspace-admin.html'; return; }
+      return fetch('/api/admin/site-audit/status', { credentials: 'same-origin' }).then((r) => r.json()).then((status) => {
+        if (status && status.running) { $('status').textContent = status.message || 'در حال خزش…'; $('run').disabled = true; pollStatus(); }
+      }).catch(() => {});
+    })
+    .then(loadReport)
+    .catch(() => { location.href = '/workspace-admin.html'; });
+})();
+</script>
+<script defer src="/assets/otrish-conversions-2026.js?v=6a59af88"></script>
+</body>
+</html>

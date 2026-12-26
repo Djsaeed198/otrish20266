@@ -1,0 +1,187 @@
+/* ============================================================
+   Otrish-neshin — German section (/de/)
+   The German pages reuse the Persian design system (Vazirmatn,
+   Tailwind build, unified shell, tools template). This file
+   adds only LTR corrections, the German helpers and the German ticker.
+
+   Change log:
+     2026-12-21  LTR fixes for .otr-uni-bar / .otr-mmenu, hero helpers
+                 (.de-answer, .de-hero-meta), .de-prose, .de-fq, German ticker.
+     2026-12-21  Inlined into every German page (no extra CSS request).
+                 [lang="fa"] uses the system font so the Arabic Vazirmatn
+                 subset is not loaded; .de-hero-figure for the service photos;
+                 .otr-uni-lang for the "فارسی" chip in the chip bar.
+   ============================================================ */
+
+/* Persian components that hard-code RTL get LTR on German pages */
+body.otr-unified .otr-uni-bar,
+.otr-uni-toc { direction: ltr; }
+.otr-mmenu { direction: ltr; text-align: left; }
+.otr-mmenu__panel { box-shadow: 24px 0 70px rgba(4, 20, 27, .28); }
+.otr-mmenu__chev { transform: none; }
+.otr-mmenu__hero-btn svg { transform: scaleX(-1); }
+
+body.otr-unified,
+body.ip-page {
+  font-family: Vazirmatn, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Persian links inside the German sidebar stay left-aligned */
+.hz-links a[dir="rtl"] { text-align: left; unicode-bidi: plaintext; }
+
+/* ---------- White hero card helpers (unified pages) ---------- */
+.de-hero-meta {
+  margin: 0 0 4px;
+  font-size: 12.5px;
+  line-height: 2;
+  color: #5a6c70;
+  text-align: center;
+}
+.de-hero-meta a { color: #0e5568; font-weight: 700; text-decoration: none; }
+.de-hero-meta a:hover { text-decoration: underline; }
+
+.de-answer {
+  margin: 16px 0 14px;
+  padding: 14px 17px;
+  border: 1px solid #d9e6e9;
+  border-radius: 14px;
+  background: #f4fafb;
+  text-align: left;
+}
+.de-answer p {
+  margin: 0 !important;
+  max-width: none !important;
+  font-size: 14.5px !important;
+  line-height: 2 !important;
+  color: #1f3d46 !important;
+  text-align: left !important;
+}
+body.otr-unified .otr-uni-hero .de-answer p { text-align: center !important; }
+body.otr-unified .otr-uni-hero .de-answer p,
+body.otr-unified .otr-uni-hero .de-answer p * { color: #1f3d46 !important; }
+.de-answer strong { font-weight: 800; color: #0b2933 !important; }
+.otr-uni-hero .de-answer { max-width: 940px; margin-left: auto; margin-right: auto; }
+
+/* ---------- Rich text inside white cards (like .svc-rich) ---------- */
+.de-prose { margin-top: 14px; }
+.de-prose p { font-size: 13px; line-height: 2; color: #475569; margin: 0 0 10px; }
+.de-prose h3 { font-size: 14px; font-weight: 800; color: #0b2933; margin: 18px 0 6px; }
+.de-prose ul, .de-prose ol { margin: 0 0 12px; padding: 0; list-style: none; display: grid; gap: 10px; }
+.de-prose li { position: relative; font-size: 13px; line-height: 1.95; color: #334155; padding-left: 16px; }
+.de-prose ul li::before { content: ""; position: absolute; left: 0; top: 10px; width: 6px; height: 6px; border-radius: 50%; background: #f5a623; }
+.de-prose ol { counter-reset: de-li; }
+.de-prose ol li { counter-increment: de-li; padding-left: 26px; }
+.de-prose ol li::before {
+  content: counter(de-li); position: absolute; left: 0; top: 4px; width: 19px; height: 19px;
+  border-radius: 6px; background: #0b2933; color: #f5a623; font-size: 11px; font-weight: 800;
+  display: grid; place-items: center;
+}
+.de-prose a { color: #0b5c72; font-weight: 700; text-decoration: none; }
+.de-prose a:hover { text-decoration: underline; }
+.de-prose table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.de-prose th, .de-prose td { border: 1px solid #e2e8f0; padding: 10px 12px; text-align: left; line-height: 1.9; vertical-align: top; }
+.de-prose th { background: #f8fafc; color: #0b2933; font-weight: 800; white-space: nowrap; }
+.de-prose td { color: #334155; }
+@media (max-width: 640px) {
+  .de-prose table { font-size: 12px; }
+  .de-prose th, .de-prose td { padding: 8px 9px; }
+}
+
+/* ---------- FAQ accordion (like .fq) ---------- */
+.de-fq {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #f9fbfc;
+  padding: 13px 16px;
+  margin-top: 10px;
+}
+.de-fq[open] { background: #fff; border-color: #f0c987; box-shadow: 0 16px 36px -26px rgba(11, 41, 51, .55); }
+.de-fq summary {
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+  padding-right: 28px;
+  font-size: 14px;
+  font-weight: 800;
+  color: #0b2933;
+  line-height: 1.9;
+}
+.de-fq summary::-webkit-details-marker { display: none; }
+.de-fq summary::after { content: "+"; position: absolute; right: 0; top: 0; font-size: 18px; font-weight: 800; color: #b9740a; line-height: 1.5; }
+.de-fq[open] summary::after { content: "−"; }
+.de-fq p { margin: 8px 0 0; font-size: 13.5px; line-height: 2.05; color: #42555c; }
+.de-fq p a { color: #b9740a; font-weight: 700; text-decoration: none; }
+
+/* ---------- Contact channels ---------- */
+.de-channel-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 800; color: #0b5c72; text-decoration: none; }
+.de-channel-link:hover { text-decoration: underline; }
+
+/* ---------- German news ticker (2026-12-21) ----------
+   Same look as the Persian .otr-ticker bar injected by
+   otrish-news-ticker.js on Persian pages: 40px dark gradient, red label,
+   scrolling track and "all" link. Rendered statically on /de/ pages so the
+   German pages carry German labels and German links only. */
+.otr-ticker {
+  position: relative; z-index: 60; display: flex; align-items: stretch; direction: ltr;
+  background: linear-gradient(90deg, #0b2933 0%, #123742 55%, #0b2933 100%); color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, .12); height: 40px; overflow: hidden;
+  font-family: "Vazirmatn", "IRANSans", system-ui, sans-serif;
+}
+.otr-ticker__label {
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; padding: 0 14px 0 10px;
+  background: #9e1b22; color: #fff; font-size: 11.5px; font-weight: 800; letter-spacing: 0;
+  white-space: nowrap; text-decoration: none;
+}
+.otr-ticker__label svg { width: 15px; height: 15px; }
+.otr-ticker__label .dot { width: 6px; height: 6px; border-radius: 50%; background: #ffd166; animation: otr-ticker-pulse 1.8s ease-in-out infinite; }
+.otr-ticker__viewport {
+  position: relative; flex: 1 1 auto; overflow: hidden; direction: ltr;
+  mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+}
+.otr-ticker__track {
+  display: flex; align-items: center; height: 100%; width: max-content; direction: ltr;
+  animation: otr-ticker-move-ltr 75s linear infinite; will-change: transform;
+}
+.otr-ticker:hover .otr-ticker__track, .otr-ticker:focus-within .otr-ticker__track { animation-play-state: paused; }
+.otr-ticker__group { display: flex; align-items: center; height: 100%; }
+.otr-ticker__item {
+  display: inline-flex; align-items: center; gap: 6px; height: 100%; color: #fff; text-decoration: none;
+  font-size: 12.5px; font-weight: 600; white-space: nowrap; padding: 0 4px; transition: color .15s;
+}
+.otr-ticker__item:hover { color: #ffd166; }
+.otr-ticker__item svg.cat { width: 13px; height: 13px; color: #ffd166; flex: 0 0 auto; }
+.otr-ticker__cat { font-size: 10.5px; font-weight: 800; color: #ff9a9f; opacity: .95; }
+.otr-ticker__sep { width: 11px; height: 11px; color: rgba(255, 255, 255, .4); flex: 0 0 auto; margin: 0 8px; }
+.otr-ticker__all {
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; padding: 0 12px;
+  background: rgba(255, 255, 255, .08); color: #fff; font-size: 11.5px; font-weight: 800;
+  text-decoration: none; white-space: nowrap; border-left: 1px solid rgba(255, 255, 255, .14);
+}
+.otr-ticker__all:hover { background: #9e1b22; }
+.otr-ticker__all svg { width: 13px; height: 13px; }
+@keyframes otr-ticker-move-ltr { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes otr-ticker-pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(.75); } }
+@media (max-width: 640px) {
+  .otr-ticker { height: 36px; }
+  .otr-ticker__label { font-size: 10.5px; padding: 0 10px 0 8px; gap: 4px; }
+  .otr-ticker__item { font-size: 11.5px; }
+  .otr-ticker__cat { display: none; }
+  .otr-ticker__all { font-size: 10.5px; padding: 0 9px; }
+  .otr-ticker__all span { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .otr-ticker__track { animation-duration: 220s; } }
+
+
+/* ---------- Persian language link (2026-12-21) ----------
+   The word "فارسی" uses the system font, so German pages never download the
+   46 KB Arabic Vazirmatn subset. */
+[lang="fa"] { font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; }
+.otr-uni-bar .otr-uni-lang { font-weight: 800; color: #0b2933; }
+
+/* ---------- Service hero photo (2026-12-21) ---------- */
+.de-hero-figure {
+  margin: 24px 0 0; border-radius: 24px; overflow: hidden; border: 1px solid #e2e8f0;
+  background: #eef2f4; box-shadow: 0 10px 30px -12px rgba(8, 30, 38, .12);
+}
+.de-hero-figure img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 648; object-fit: cover; }

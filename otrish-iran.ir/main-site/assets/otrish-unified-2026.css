@@ -1,0 +1,331 @@
+/* ============================================================
+   اتریش‌نشین — پوستهٔ یکپارچهٔ مقاله‌ای (۲۰۲۶-۱۲-۱۸)
+   همهٔ صفحه‌های ثابت سایت این پوسته را می‌گیرند تا مثل صفحهٔ مقاله
+   (نوار خبر، هدر سفید، نوار مسیر، کارت سفید عنوان، کارت‌های مقاله،
+   فهرست مطالب و فوتر تیره) یک‌شکل دیده شوند.
+   ============================================================ */
+
+body.otr-unified {
+  background: #faf8f4 !important;
+  color: #102a2e;
+}
+
+/* همهٔ زمینه‌های رنگی قدیمی به کرم روشن صفحهٔ مقاله تبدیل می‌شوند */
+body.otr-unified main,
+body.otr-unified main > div,
+body.otr-unified main > section,
+body.otr-unified main > article,
+body.otr-unified > div {
+  background-color: transparent !important;
+}
+body.otr-unified [class*="bg-[#f3f6f9]"],
+body.otr-unified [class*="bg-[#f4f6f8]"],
+body.otr-unified main .min-h-screen,
+body.otr-unified main .bg-slate-50 {
+  background-color: #faf8f4 !important;
+}
+
+/* هدر یکپارچه: بالای صفحه، سفید و چسبان مثل صفحهٔ مقاله */
+body.otr-unified > header {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 50 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: rgba(255, 255, 255, .94) !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(226, 232, 240, .85) !important;
+  box-shadow: none !important;
+  color: #0b2933 !important;
+  backdrop-filter: blur(10px);
+}
+body.otr-unified > header a {
+  text-decoration: none;
+}
+
+/* عرض یکسان محتوا در همهٔ صفحه‌ها (هم‌اندازهٔ صفحهٔ مقاله) */
+body.otr-unified main .max-w-7xl {
+  max-width: 1120px !important;
+}
+body.otr-unified main .max-w-6xl {
+  max-width: 1080px !important;
+}
+
+/* بعضی صفحه‌های قدیمی یک قاعدهٔ سراسری «.grid» دارند که چیدمان دکمه‌های
+   هدر/فوتر را خراب می‌کند؛ کلاس grid در بخش‌های تزریقی به کلاس امن خودمان
+   تبدیل می‌شود. */
+.otr-uni-tw-grid {
+  display: grid;
+}
+
+/* نوار مسیر و اشتراک‌گذاری، زیر هدر — هم‌شکل نوار بالای مقاله */
+.otr-uni-bar {
+  background: #fff;
+  border-bottom: 1px solid #e3ddd3;
+  direction: rtl;
+}
+.otr-uni-bar__in {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+.otr-uni-bar__crumbs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  font-weight: 700;
+  color: #6b7a7e;
+  min-width: 0;
+  flex-wrap: nowrap;
+  overflow: hidden;
+}
+.otr-uni-bar__crumbs .otr-uni-chip {
+  flex: 0 0 auto;
+}
+.otr-uni-bar__crumbs b {
+  color: #102a2e;
+  font-weight: 800;
+}
+.otr-uni-bar__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.otr-uni-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #e3ddd3;
+  background: #fff;
+  color: #102a2e;
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.7;
+  white-space: nowrap;
+  flex: 0 0 auto;
+  cursor: pointer;
+  text-decoration: none !important;
+  transition: background .15s, border-color .15s;
+}
+.otr-uni-chip:hover {
+  background: #fffdf9;
+  border-color: #cfc6b7;
+  color: #0b2933;
+}
+
+/* مسیر صفحهٔ قدیمی وقتی نوار مسیر تازه اضافه شد، پنهان می‌شود */
+.otr-uni-oldcrumb {
+  display: none !important;
+}
+
+/* کارت سفید عنوان (جای هیروهای رنگی قدیمی) */
+body.otr-unified .otr-uni-hero {
+  position: relative;
+  max-width: 100%;
+  margin: 18px auto 26px !important;
+  padding: 34px 26px 30px !important;
+  background: #fff !important;
+  border: 1px solid #e3ddd3 !important;
+  border-radius: 26px !important;
+  box-shadow: 0 14px 40px -24px rgba(11, 41, 51, .3) !important;
+  text-align: center !important;
+  color: #102a2e !important;
+  overflow: hidden !important;
+}
+body.otr-unified .otr-uni-hero .otr-uni-hero-in {
+  padding: 0 !important;
+  margin: 0 !important;
+  max-width: 100% !important;
+  color: #102a2e !important;
+}
+body.otr-unified .otr-uni-hero h1 {
+  margin: 14px auto 14px !important;
+  max-width: 920px;
+  font-size: clamp(26px, 3.3vw, 42px) !important;
+  font-weight: 900 !important;
+  line-height: 1.55 !important;
+  color: #0b2933 !important;
+  text-align: center !important;
+  text-wrap: balance;
+}
+body.otr-unified .otr-uni-hero p {
+  margin: 10px auto !important;
+  max-width: 780px;
+  font-size: 14.5px !important;
+  line-height: 2 !important;
+  color: #4a6266 !important;
+  text-align: center !important;
+}
+body.otr-unified .otr-uni-hero-top {
+  justify-content: center !important;
+  gap: 12px !important;
+  flex-wrap: wrap !important;
+}
+body.otr-unified .otr-uni-hero .otr-uni-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  background: #c8102e !important;
+  color: #fff !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  padding: 5px 14px !important;
+  font-size: 11.5px !important;
+  font-weight: 800 !important;
+  line-height: 1.7 !important;
+}
+body.otr-unified .otr-uni-hero .otr-uni-cta {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  background: #f5a623 !important;
+  color: #08222b !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  padding: 10px 18px !important;
+  font-size: 12.5px !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+}
+body.otr-unified .otr-uni-hero .otr-uni-cta * {
+  color: #08222b !important;
+}
+body.otr-unified .otr-uni-hero .otr-uni-stat {
+  background: #faf8f4 !important;
+  border: 1px solid #e3ddd3 !important;
+  border-radius: 16px !important;
+  padding: 12px 14px !important;
+  text-align: center !important;
+  color: #102a2e !important;
+  box-shadow: none !important;
+}
+body.otr-unified .otr-uni-hero .otr-uni-stat * {
+  color: #102a2e !important;
+}
+body.otr-unified .otr-uni-hero .otr-uni-icon {
+  background: #faf8f4 !important;
+  border: 1px solid #e3ddd3 !important;
+  border-radius: 16px !important;
+  color: #0b2933 !important;
+  backdrop-filter: none !important;
+}
+body.otr-unified .otr-uni-hero .otr-uni-icon * {
+  color: #0b2933 !important;
+}
+body.otr-unified .otr-uni-hero .otr-uni-hide {
+  display: none !important;
+}
+
+/* عنوان صفحه‌هایی که کارت هیرو ندارند */
+body.otr-unified main h1 {
+  color: #0b2933;
+  font-weight: 900;
+}
+body.otr-unified main h2,
+body.otr-unified main h3 {
+  color: #0b2933;
+}
+
+/* حاشیه‌ها و کارت‌ها: لحن گرم کرم/نواری صفحهٔ مقاله */
+body.otr-unified main [class*="border-slate-200"] {
+  border-color: #e3ddd3 !important;
+}
+body.otr-unified main .svc-rich details {
+  background: #fbf9f4 !important;
+  border-color: #e3ddd3 !important;
+}
+body.otr-unified main .svc-rich p,
+body.otr-unified main .svc-rich li {
+  color: #33474c !important;
+}
+
+/* کادر فهرست مطالب (مثل ستون کنار مقاله) */
+.otr-uni-toc {
+  background: #fff;
+  border: 1px solid #e3ddd3;
+  border-radius: 20px;
+  padding: 18px 20px;
+  margin: 0 0 20px;
+  direction: rtl;
+  box-shadow: 0 10px 26px -18px rgba(11, 41, 51, .25);
+}
+.otr-uni-toc--inline {
+  max-width: 1120px;
+  margin: 0 auto 22px !important;
+}
+.otr-uni-toc__title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #efeae1;
+  font-size: 14px;
+  font-weight: 800;
+  color: #0b2933;
+}
+.otr-uni-toc__title svg {
+  width: 16px;
+  height: 16px;
+  color: #c8102e;
+}
+.otr-uni-toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+.otr-uni-toc a {
+  display: block;
+  padding: 3px 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.9;
+  color: #0b5c72;
+  text-decoration: none;
+}
+.otr-uni-toc a:hover,
+.otr-uni-toc a.is-active {
+  color: #9e1b22;
+  font-weight: 800;
+}
+/* کادرهایی که خود صفحه‌های راهنما از قبل دارند هم همان لحن را می‌گیرند */
+body.otr-unified.otrish-hub .toc,
+body.otr-unified .otrish-hub .toc {
+  background: #fff !important;
+  border: 1px solid #e3ddd3 !important;
+  border-radius: 20px !important;
+  padding: 18px 20px !important;
+}
+
+/* فوتر تیرهٔ یکپارچه */
+body.otr-unified > footer {
+  margin-top: 40px;
+}
+
+/* نوار خبر بالای صفحه */
+body.otr-unified > .otr-ticker {
+  border-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  body.otr-unified .otr-uni-hero {
+    padding: 24px 16px 22px !important;
+    border-radius: 22px !important;
+  }
+  .otr-uni-bar__in {
+    padding: 8px 12px;
+  }
+}

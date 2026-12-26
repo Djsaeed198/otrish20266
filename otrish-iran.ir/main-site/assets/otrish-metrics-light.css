@@ -1,0 +1,29 @@
+/* ==========================================================================
+   بخش «اعداد و استانداردهای دقیق سامانه اتریش‌نشین»:
+   پس‌زمینهٔ سفید، کارت‌های آماری همان رنگ تیرهٔ خودشان.
+   ========================================================================== */
+
+#metrics-briefings > section {
+  background: #fff !important;
+  color: #0f2b30 !important;
+  border-block: 1px solid #ece9e2;
+  padding-block: 56px !important;
+}
+
+#metrics-briefings > section h2 {
+  color: #0f2b30 !important;
+}
+
+/* خط بالای عنوان (زرد کمرنگ روی سفید خوانا نبود) */
+#metrics-briefings > section p[class*="ffc45c"],
+#metrics-briefings > section span[class*="ffc45c"] {
+  color: #9a6b1f !important;
+}
+
+/* فلش‌های اسلایدر موبایل روی پس‌زمینهٔ سفید */
+#metrics-briefings > section button[aria-label="اسلاید قبلی"],
+#metrics-briefings > section button[aria-label="اسلاید بعدی"] {
+  border-color: #e6e2da !important;
+  background: #fbfaf7 !important;
+  color: #0f2b30 !important;
+}

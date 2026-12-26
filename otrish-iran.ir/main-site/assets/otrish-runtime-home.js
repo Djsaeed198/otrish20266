@@ -1,0 +1,2047 @@
+/* اتریش‌نشین — بستهٔ سبک اسکریپت‌های صفحهٔ اصلی (ساخته‌شده خودکار) */
+/* otrish-arrival-tones.js */
+;(function(){
+/* رنگ‌بندی کارت‌های «اقدامات ضروری ۸گانه پس از ورود به اتریش»
+   هشت طیف نرم و متفاوت: فیروزه‌ای، نیلی، کهربایی، گلبهی، زمردی، آبی آسمانی،
+   بنفش و نارنجی. هر مدخل: [پس‌زمینهٔ کارت، حاشیه، حاشیه در هاور، پس‌زمینهٔ آیکون، رنگ آیکون]
+   این فایل فقط همان هشت کارت را پیدا و رنگ‌آمیزی می‌کند. */
+(function () {
+  var TONES = [
+    ['#f3fafb', '#b7dbe4', '#4d94a8', '#e0f2f7', '#0e5568'],
+    ['#f6f6fe', '#c7c9f2', '#6f76e0', '#e7e9fd', '#3f46c4'],
+    ['#fffbf0', '#f2ddae', '#d9a53a', '#fdf0cf', '#96631a'],
+    ['#fff6f7', '#f6cbd2', '#dd708a', '#fde3e7', '#b03a52'],
+    ['#f3fbf7', '#bfe6d2', '#4cac81', '#ddf5e7', '#1c7a53'],
+    ['#f4faff', '#c2ddf5', '#59a6da', '#e2f1fd', '#1f6396'],
+    ['#faf6ff', '#ddc9f5', '#9a72d3', '#f0e5fd', '#6b3fa8'],
+    ['#fff8f3', '#f6d5b8', '#dc8b48', '#fde7d5', '#a2550f']
+  ];
+  var VARS = ['--otr-card-bg', '--otr-card-border', '--otr-card-hover', '--otr-icon-bg', '--otr-icon-fg'];
+  /* هر کارت به صفحهٔ کامل همان موضوع وصل می‌شود (به همان ترتیب کارت‌ها). */
+  var ROUTES = [
+    '/arrival/meldezettel',
+    '/arrival/mietvertrag',
+    '/arrival/bankkonto',
+    '/arrival/krankenversicherung-ogk',
+    '/arrival/aufenthaltstitel',
+    '/arrival/rwr-plus-familiennachzug',
+    '/arrival/schule-kindergarten',
+    '/arrival/deutschkurse'
+  ];
+
+  function link(card, href) {
+    if (!card || !href || card.getAttribute('data-otr-link')) return;
+    card.setAttribute('data-otr-link', href);
+    card.setAttribute('role', 'link');
+    card.setAttribute('tabindex', '0');
+    card.addEventListener('click', function () {
+      window.location.href = href;
+    });
+    card.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        window.location.href = href;
+      }
+    });
+  }
+
+  function paint() {
+    var heads = document.querySelectorAll('h2');
+    for (var i = 0; i < heads.length; i++) {
+      var head = heads[i];
+      if (head.textContent.indexOf('اقدامات ضروری') === -1) continue;
+      var section = head.closest('section');
+      if (!section || section.getAttribute('data-otr-tones') === '1') continue;
+      var cards = section.querySelectorAll('.mobile-swipe-slider > div');
+      if (cards.length < 8) continue;
+      for (var j = 0; j < cards.length && j < TONES.length; j++) {
+        for (var k = 0; k < VARS.length; k++) cards[j].style.setProperty(VARS[k], TONES[j][k]);
+        link(cards[j], ROUTES[j]);
+      }
+      section.setAttribute('data-otr-tones', '1');
+    }
+  }
+
+  var timer = null;
+  function schedule() {
+    if (timer) return;
+    timer = window.setTimeout(function () {
+      timer = null;
+      paint();
+    }, 60);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', schedule);
+  } else {
+    schedule();
+  }
+
+  if (window.MutationObserver) {
+    new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
+  }
+})();
+})();
+/* otrish-arrival-slider.js */
+;(function(){
+/* اسلایدر افقی بخش «اقدامات ضروری ۸گانه پس از ورود به اتریش» صفحهٔ اصلی.
+   فقط همین بخش را هدف می‌گیرد: ردیف کارت‌ها را به اسلایدر تبدیل می‌کند و
+   دو دکمهٔ جابه‌جایی اضافه می‌کند؛ وقتی به ابتدا یا انتها برسد، دکمهٔ مربوطه
+   غیرفعال می‌شود. */
+(function () {
+  var LEFT_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>';
+  var RIGHT_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
+
+  function setup(track) {
+    if (track.getAttribute('data-otr-arr') === '1') return;
+    var section = track.closest('section');
+    if (!section) return;
+    track.setAttribute('data-otr-arr', '1');
+    track.classList.add('otr-arr-track');
+
+    var nav = document.createElement('div');
+    nav.className = 'otr-arr-nav';
+    nav.innerHTML =
+      '<button type="button" data-otr-arr-prev aria-label="کارت قبلی">' + RIGHT_ICON + '</button>' +
+      '<button type="button" data-otr-arr-next aria-label="کارت بعدی">' + LEFT_ICON + '</button>';
+    track.parentNode.insertBefore(nav, track);
+
+    var prev = nav.querySelector('[data-otr-arr-prev]');
+    var next = nav.querySelector('[data-otr-arr-next]');
+
+    function step() {
+      var card = track.firstElementChild;
+      var width = card ? card.getBoundingClientRect().width : 300;
+      return Math.max(width + 14, track.clientWidth * 0.5);
+    }
+
+    /* در چیدمان راست‌به‌چپ، scrollLeft منفی می‌شود؛ موقعیت را از قدر مطلق می‌سنجیم. */
+    function maxScroll() {
+      return track.scrollWidth - track.clientWidth;
+    }
+
+    function progress() {
+      return Math.abs(track.scrollLeft);
+    }
+
+    function sync() {
+      var max = maxScroll();
+      var pos = progress();
+      prev.disabled = pos <= 4;
+      next.disabled = pos >= max - 4;
+      nav.style.display = max <= 4 ? 'none' : 'flex';
+    }
+
+    function delta() {
+      return (getComputedStyle(track).direction === 'rtl' ? -1 : 1) * step();
+    }
+
+    prev.addEventListener('click', function () {
+      track.scrollBy({ left: -delta(), behavior: 'smooth' });
+    });
+    next.addEventListener('click', function () {
+      track.scrollBy({ left: delta(), behavior: 'smooth' });
+    });
+    track.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    window.addEventListener('load', sync);
+    if (window.ResizeObserver) new ResizeObserver(sync).observe(track);
+    window.setTimeout(sync, 300);
+    window.setTimeout(sync, 1200);
+    sync();
+  }
+
+  function scan() {
+    var heads = document.querySelectorAll('h2');
+    for (var i = 0; i < heads.length; i++) {
+      var head = heads[i];
+      if ((head.textContent || '').indexOf('اقدامات ضروری') === -1) continue;
+      var section = head.closest('section');
+      if (!section) continue;
+      var track = section.querySelector('.mobile-swipe-slider');
+      if (track) setup(track);
+    }
+  }
+
+  var timer = null;
+  function schedule() {
+    if (timer) return;
+    timer = window.setTimeout(function () {
+      timer = null;
+      scan();
+    }, 80);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', schedule);
+  } else {
+    schedule();
+  }
+
+  if (window.MutationObserver) {
+    new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
+  }
+})();
+})();
+/* otrish-podcast-slider.js */
+;(function(){
+/* اسلایدر افقی بخش پادکست صفحهٔ اصلی.
+   فقط همین بخش را هدف می‌گیرد: نوار کارت‌ها را به اسلایدر تبدیل می‌کند و
+   دو دکمهٔ جابه‌جایی اضافه می‌کند؛ وقتی به ابتدا یا انتها برسد، دکمهٔ مربوطه
+   غیرفعال می‌شود. */
+(function () {
+  var LEFT_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>';
+  var RIGHT_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
+
+  function isPodcastHeading(el) {
+    var text = (el.textContent || '').replace(/\u200c/g, '');
+    return text.indexOf('پادکست') !== -1 && text.indexOf('گزارش') !== -1;
+  }
+
+  function setup(track) {
+    if (track.getAttribute('data-otr-pod') === '1') return;
+    var section = track.closest('section');
+    if (!section) return;
+    track.setAttribute('data-otr-pod', '1');
+    track.classList.add('otr-pod-track');
+
+    var nav = document.createElement('div');
+    nav.className = 'otr-pod-nav';
+    nav.innerHTML =
+      '<button type="button" data-otr-pod-prev aria-label="کارت قبلی">' + RIGHT_ICON + '</button>' +
+      '<button type="button" data-otr-pod-next aria-label="کارت بعدی">' + LEFT_ICON + '</button>';
+    track.parentNode.insertBefore(nav, track);
+
+    var prev = nav.querySelector('[data-otr-pod-prev]');
+    var next = nav.querySelector('[data-otr-pod-next]');
+
+    function step() {
+      var card = track.firstElementChild;
+      var width = card ? card.getBoundingClientRect().width : 320;
+      return Math.max(width + 16, track.clientWidth * 0.8);
+    }
+
+    /* در راست‌به‌چپ، scrollLeft منفی است؛ برای همین جهت‌ها را از موقعیت واقعی می‌سنجیم. */
+    function maxScroll() {
+      return track.scrollWidth - track.clientWidth;
+    }
+
+    function progress() {
+      return Math.abs(track.scrollLeft);
+    }
+
+    function sync() {
+      var max = maxScroll();
+      var pos = progress();
+      prev.disabled = pos <= 4;
+      next.disabled = pos >= max - 4;
+      nav.style.display = max <= 4 ? 'none' : 'flex';
+    }
+
+    /* در چیدمان راست‌به‌چپ، مقدار scrollLeft منفی می‌شود؛ برای همین جهت
+       لغزش را از جهت واقعی متن می‌گیریم تا دکمه‌ها در هر مرورگری درست کار کنند. */
+    function delta() {
+      /* در RTL مقدار scrollLeft از صفر به سمت منفی می‌رود، پس «بعدی» منفی است. */
+      return (getComputedStyle(track).direction === 'rtl' ? -1 : 1) * step();
+    }
+
+    prev.addEventListener('click', function () {
+      track.scrollBy({ left: -delta(), behavior: 'smooth' });
+    });
+    next.addEventListener('click', function () {
+      track.scrollBy({ left: delta(), behavior: 'smooth' });
+    });
+    track.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    window.addEventListener('load', sync);
+    if (window.ResizeObserver) new ResizeObserver(sync).observe(track);
+    window.setTimeout(sync, 300);
+    window.setTimeout(sync, 1200);
+    sync();
+  }
+
+  function scan() {
+    var tracks = document.querySelectorAll('#metrics-briefings .mobile-swipe-slider');
+    for (var i = 0; i < tracks.length; i++) {
+      var section = tracks[i].closest('section');
+      var heading = section && section.querySelector('h2');
+      if (heading && isPodcastHeading(heading)) setup(tracks[i]);
+    }
+  }
+
+  var timer = null;
+  function schedule() {
+    if (timer) return;
+    timer = window.setTimeout(function () {
+      timer = null;
+      scan();
+    }, 80);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', schedule);
+  } else {
+    schedule();
+  }
+
+  if (window.MutationObserver) {
+    new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
+  }
+})();
+})();
+/* otrish-news-section.js */
+;(function(){
+/* بخش «اخبار اتریش» در صفحهٔ اصلی + آیتم «اخبار اتریش» در منو.
+   اگر API پاسخ ندهد، هیچ بخشی به صفحه اضافه نمی‌شود و ظاهر صفحه دست‌نخورده
+   می‌ماند. */
+(function () {
+  /* آدرس پایدار روی دامنهٔ خودمان؛ دامنه‌های موقتی سامانه پشتیبان هستند. */
+  var NEWS_HOSTS = ['/news-api'];
+  var NEWS_API = NEWS_HOSTS[0];
+  var NEWS_KEY = '28cdcac35353bc88d3b3d0593319dbae';
+  var LIMIT = 9;
+  var MENU_HREF = '/news';
+  var MENU_LABEL = 'اخبار اتریش';
+
+  function newsFetch(path, query) {
+    var index = 0;
+    function attempt() {
+      if (index >= NEWS_HOSTS.length) return Promise.reject(new Error('news_unavailable'));
+      var host = NEWS_HOSTS[index++];
+      return fetch(host + path + '?' + query, { cache: 'default', headers: { Accept: 'application/json' } })
+        .then(function (response) {
+          if (!response.ok) throw new Error('news_' + response.status);
+          NEWS_API = host; /* دامنهٔ سالم، برای آدرس تصویرها */
+          return response.json();
+        })
+        .catch(attempt);
+    }
+    return attempt();
+  }
+
+  function esc(value) {
+    return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function assetUrl(url) {
+    if (!url) return '';
+    var raw = String(url);
+    /* تصویر محلی همین سایت دست‌نخورده می‌ماند؛ تصویر خارجی به تصویر محلی
+       جایگزین می‌شود چون سامانهٔ خبری تصویرهایش را سرو نمی‌کند. */
+    if (raw.charAt(0) === '/') return raw;
+    return '/assets/news/vienna-skyline.webp';
+  }
+
+  function faNum(value) {
+    return String(value == null ? '' : value).replace(/\d/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[d]; });
+  }
+
+  function faDate(iso) {
+    if (!iso) return '';
+    try {
+      return new Intl.DateTimeFormat('fa-IR', { month: 'long', day: 'numeric' }).format(new Date(iso));
+    } catch (error) {
+      return '';
+    }
+  }
+
+  /* ---------- آیتم منو ---------- */
+  function addMenuLink() {
+    var navs = document.querySelectorAll('header nav');
+    for (var i = 0; i < navs.length; i++) {
+      var nav = navs[i];
+      var links = nav.querySelectorAll('a');
+      if (!links.length) continue;
+      var news = nav.querySelector('a[href="/news"]');
+      if (!news) {
+        var anchor = links[0];
+        news = anchor.cloneNode(false);
+        news.setAttribute('href', MENU_HREF);
+        news.textContent = MENU_LABEL;
+        news.removeAttribute('aria-current');
+        anchor.parentNode.insertBefore(news, anchor.nextSibling);
+      }
+      if (!nav.querySelector('a[href="/downloads"]')) {
+        var downloads = news.cloneNode(false);
+        downloads.setAttribute('href', '/downloads');
+        downloads.textContent = 'دانلودها';
+        downloads.removeAttribute('aria-current');
+        news.parentNode.insertBefore(downloads, news.nextSibling);
+      }
+    }
+  }
+
+  /* ---------- بخش خبرها ---------- */
+  function buildSection(articles) {
+    var section = document.createElement('section');
+    section.className = 'otr-news-section';
+    section.id = 'otrish-news-preview';
+    section.setAttribute('aria-labelledby', 'otr-news-heading');
+
+    var cards = articles.map(function (article) {
+      var cover = assetUrl(article.coverUrl);
+      return '<a class="otr-news-card" href="/news/' + encodeURIComponent(article.slug) + '">' +
+        (cover ? '<span class="otr-news-thumb" role="img" aria-label="' + esc(article.title) + '" data-bg="' + esc(cover) + '"></span>' : '') +
+        '<div class="otr-news-body">' +
+        '<span class="otr-news-cat">' + esc(article.categoryLabel || 'اخبار اتریش') + '</span>' +
+        '<h3>' + esc(article.title) + '</h3>' +
+        '<p>' + esc(article.excerpt || '') + '</p>' +
+        '<span class="otr-news-meta"><span>' + esc(faDate(article.publishedAt)) + '</span>' +
+        (article.readingTime ? '<span>' + faNum(article.readingTime) + ' دقیقه مطالعه</span>' : '') +
+        '</span></div></a>';
+    }).join('');
+
+    section.innerHTML =
+      '<div class="otr-news-inner">' +
+      '<div class="otr-news-head"><div>' +
+      '<p class="otr-news-kicker">سامانه خبری خودکار اتریش‌نشین</p>' +
+      '<h2 class="otr-news-title" id="otr-news-heading">اخبار اتریش</h2>' +
+      '<p class="otr-news-sub">تازه‌ترین خبرهای مهاجرت، اقامت و اقتصاد اتریش — گردآوری خودکار از منابع رسمی</p>' +
+      '</div><a class="otr-news-all" href="/news">همهٔ اخبار ←</a></div>' +
+      '<div class="otr-news-slider">' +
+      '<div class="otr-news-nav">' +
+      '<button type="button" data-otr-news-prev aria-label="خبر قبلی">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>' +
+      '<button type="button" data-otr-news-next aria-label="خبر بعدی">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>' +
+      '</div>' +
+      '<div class="otr-news-track">' + cards + '</div>' +
+      '</div>' +
+      '</div>';
+
+    return section;
+  }
+
+  /* کارت‌ها به‌جای گرید، در یک ردیف افقی می‌لغزند؛ دکمه‌های قبلی/بعدی هم
+     مثل بخش پادکست در ابتدا و انتها غیرفعال می‌شوند. */
+  function setupSlider(section) {
+    var track = section.querySelector('.otr-news-track');
+    var nav = section.querySelector('.otr-news-nav');
+    if (!track || !nav) return;
+    var prev = nav.querySelector('[data-otr-news-prev]');
+    var next = nav.querySelector('[data-otr-news-next]');
+
+    /* در راست‌به‌چپ مقدار scrollLeft منفی می‌شود؛ موقعیت را با قدرمطلق
+       می‌سنجیم تا دکمه‌ها در هر مرورگری درست کار کنند. */
+    function maxScroll() {
+      return track.scrollWidth - track.clientWidth;
+    }
+
+    var lastKey = '';
+    function sync() {
+      var max = maxScroll();
+      var pos = Math.abs(track.scrollLeft);
+      var key = (pos <= 4 ? '1' : '0') + (pos >= max - 4 ? '1' : '0') + (max <= 4 ? '1' : '0');
+      if (key === lastKey) return;
+      lastKey = key;
+      prev.disabled = pos <= 4;
+      next.disabled = pos >= max - 4;
+      nav.style.display = max <= 4 ? 'none' : 'flex';
+    }
+
+    function step() {
+      var card = track.firstElementChild;
+      var width = card ? card.getBoundingClientRect().width : 320;
+      return Math.max(width + 16, track.clientWidth * 0.7);
+    }
+
+    function delta() {
+      var direction = getComputedStyle(track).direction === 'rtl' ? -1 : 1;
+      return direction * step();
+    }
+
+    prev.addEventListener('click', function () {
+      track.scrollBy({ left: -delta(), behavior: 'smooth' });
+    });
+    next.addEventListener('click', function () {
+      track.scrollBy({ left: delta(), behavior: 'smooth' });
+    });
+    track.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    window.addEventListener('load', sync);
+    if (window.ResizeObserver) new ResizeObserver(sync).observe(track);
+    if (window.requestAnimationFrame) window.requestAnimationFrame(sync);
+    else sync();
+  }
+
+  function observeThumbs(section) {
+    var thumbs = section.querySelectorAll('.otr-news-thumb[data-bg]');
+    function load(el) {
+      var bg = el.getAttribute('data-bg');
+      if (!bg) return;
+      el.style.backgroundImage = 'url("' + bg.replace(/"/g, '%22') + '")';
+      el.removeAttribute('data-bg');
+    }
+    if (!thumbs.length) return;
+    if (!('IntersectionObserver' in window)) {
+      for (var i = 0; i < thumbs.length; i++) load(thumbs[i]);
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        load(entry.target);
+        io.unobserve(entry.target);
+      });
+    }, { rootMargin: '400px 0px' });
+    for (var j = 0; j < thumbs.length; j++) io.observe(thumbs[j]);
+  }
+
+  function placeSection(articles) {
+    if (document.getElementById('otrish-news-preview')) return;
+    var section = buildSection(articles);
+    var anchor = document.getElementById('articles-preview') ||
+      document.getElementById('weekly-newsletter') ||
+      document.querySelector('#metrics-briefings');
+    if (anchor && anchor.parentNode) {
+      anchor.parentNode.insertBefore(section, anchor.nextSibling);
+    } else {
+      var main = document.querySelector('main');
+      if (main) main.appendChild(section);
+    }
+    setupSlider(section);
+    observeThumbs(section);
+  }
+
+  var cache = null;
+  var fetching = false;
+
+  /* ---------- خبرهای ثابت اسلایدر ----------
+     این خبر‌ها همیشه اول اسلایدر می‌مانند و با آمدن خبر تازه‌تر عقب
+     نمی‌روند؛ بقیهٔ کارت‌ها مثل قبل از تازه‌ترین خبر‌ها پر می‌شوند. */
+  var PINNED = [
+    { slug: 'اجاره‌نامه-برای-سفارت-اتریش-ویزا-۲۰۲۶' }
+  ];
+
+  function loadPinned() {
+    if (!PINNED.length) return Promise.resolve([]);
+    return Promise.all(PINNED.map(function (item) {
+      return newsFetch('/api/news/' + encodeURIComponent(item.slug), 'key=' + encodeURIComponent(NEWS_KEY) + '&t=' + Math.floor(Date.now() / 300000))
+        .then(function (data) {
+          var article = data && (data.article || data);
+          return article && article.slug ? article : null;
+        })
+        .catch(function () { return null; });
+    })).then(function (rows) {
+      return rows.filter(Boolean);
+    });
+  }
+
+  function mergePinned(pinned, list) {
+    var seen = {};
+    var output = [];
+    pinned.concat(list).forEach(function (article) {
+      if (!article || !article.slug || seen[article.slug]) return;
+      seen[article.slug] = true;
+      output.push(article);
+    });
+    return output.slice(0, Math.max(LIMIT, PINNED.length));
+  }
+
+  function load() {
+    if (cache && cache.length) {
+      placeSection(cache);
+      return;
+    }
+    if (fetching) return;
+    fetching = true;
+    Promise.all([
+      loadPinned(),
+      newsFetch('/api/news', 'key=' + encodeURIComponent(NEWS_KEY) + '&limit=' + LIMIT + '&sort=new&t=' + Math.floor(Date.now() / 300000))
+        .then(function (data) { return (data && data.articles) || []; })
+        .catch(function () { return []; })
+    ]).then(function (results) {
+      fetching = false;
+      cache = mergePinned(results[0], results[1]);
+      if (!cache.length) return;
+      if (isHome()) {
+        /* ساخت کارت‌های خبر و چیدمان اسلایدر در زمان بیکاری مرورگر انجام
+           می‌شود تا در شلوغ‌ترین لحظهٔ بارگذاری صفحه (TBT) نباشد. */
+        var runPlace = function () { if (isHome()) placeSection(cache); };
+        if (window.requestIdleCallback) window.requestIdleCallback(runPlace, { timeout: 2500 });
+        else window.setTimeout(runPlace, 250);
+      }
+    }).catch(function () {
+      fetching = false;
+      /* بی‌صدا رد می‌شود؛ صفحه بدون بخش خبر هم کامل است. */
+    });
+  }
+
+  /* بخش خبرها فقط در صفحهٔ اصلی می‌آید؛ در صفحهٔ مقالات و بقیهٔ صفحه‌ها
+     هیچ خبری از این سامانه نمایش داده نمی‌شود. */
+  function isHome() {
+    var p = location.pathname.replace(/\/index\.html$/, '/');
+    return p === '/' || p === '';
+  }
+
+  function removeSection() {
+    var existing = document.getElementById('otrish-news-preview');
+    if (existing) existing.remove();
+  }
+
+  /* بخش اخبار پایین صفحهٔ اصلی است؛ واکشی آن تا نزدیک‌شدن کاربر به بخش مقالات
+     عقب می‌افتد (و حداکثر ۲٫۵ ثانیه بعد از load) تا با باندل و تصویر هیرو رقابت نکند. */
+  var loadArmed = false;
+  function armLoad() {
+    if (loadArmed) return;
+    var anchor = document.getElementById('articles-preview') || document.getElementById('otrish-news-preview');
+    if (!anchor) {
+      if (!armLoad.fallback) armLoad.fallback = window.setTimeout(function () { armLoad.fallback = 0; if (isHome()) { loadArmed = true; load(); } }, 2500);
+      return;
+    }
+    loadArmed = true;
+    if (armLoad.fallback) { clearTimeout(armLoad.fallback); armLoad.fallback = 0; }
+    var go = function () { load(); };
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        for (var i = 0; i < entries.length; i++) {
+          if (entries[i].isIntersecting) {
+            io.disconnect();
+            if (window.requestIdleCallback) window.requestIdleCallback(go, { timeout: 1500 });
+            else window.setTimeout(go, 150);
+            return;
+          }
+        }
+      }, { rootMargin: '700px 0px' });
+      io.observe(anchor);
+      window.setTimeout(function () { io.disconnect(); go(); }, 2500);
+    } else {
+      window.setTimeout(go, 300);
+    }
+  }
+
+  function sync() {
+    addMenuLink();
+    if (isHome()) armLoad();
+    else removeSection();
+  }
+
+  function boot() {
+    sync();
+  }
+
+  var timer = null;
+  function schedule() {
+    if (timer) return;
+    timer = window.setTimeout(function () {
+      timer = null;
+      boot();
+    }, 120);
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', schedule);
+  else schedule();
+
+  if (window.MutationObserver) {
+    new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
+  }
+
+  /* جابه‌جایی بین صفحه‌ها در این سایت بدون بازخوانی کامل انجام می‌شود؛
+     پس مسیر را زیر نظر می‌گیریم تا بخش خبر فقط در خانه بماند. */
+  ['pushState', 'replaceState'].forEach(function (name) {
+    var original = history[name];
+    if (typeof original !== 'function') return;
+    history[name] = function () {
+      var result = original.apply(this, arguments);
+      schedule();
+      return result;
+    };
+  });
+  window.addEventListener('popstate', schedule);
+})();
+})();
+/* otrish-tags-defer-20261207.js */
+;(function(){
+/* بارگذاری تگ‌های شخص ثالث بعد از اینکه صفحه آرام شد.
+   نسخهٔ ۲۰۲۶-۱۲-۰۷: به‌جای رویداد load، تا اولین تعامل کاربر یا ۳٫۵ ثانیه بعد از
+   load صبر می‌کند و Clarity آخر از همه می‌آید. این سه اسکریپت در موبایل سه وظیفهٔ
+   طولانی می‌ساختند و بیشتر بار TBT را می‌گذاشتند.
+   تنظیم‌ها از data-attribute روی همین اسکریپت خوانده می‌شوند. */
+(function () {
+  var self = document.currentScript || document.querySelector('script[data-otr-tags]');
+  if (!self || !self.dataset) return;
+  var d = self.dataset;
+  var started = false;
+  var armed = false;
+
+  function addScript(src) {
+    var el = document.createElement('script');
+    el.async = true;
+    el.src = src;
+    document.head.appendChild(el);
+  }
+
+  /* Ahrefs هم مثل GA/Clarity بعد از آرام‌شدن صفحه (تعامل کاربر یا تأخیر data-delay) می‌آید؛
+     اسکریپت آن data-key را از خود تگ می‌خواند. */
+  function loadAhrefs() {
+    var el = document.createElement('script');
+    el.async = true;
+    el.setAttribute('data-key', d.ahrefs);
+    el.src = 'https://analytics.ahrefs.com/analytics.js';
+    document.head.appendChild(el);
+  }
+
+  function loadClarity() {
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, 'clarity', 'script', d.clarity);
+  }
+
+  function boot() {
+    if (started) return;
+    started = true;
+    /* خود صفحه config را در dataLayer می‌ریزد؛ اینجا فقط اسکریپت اضافه می‌شود
+       تا هیت دوگانه ساخته نشود. */
+    window.dataLayer = window.dataLayer || [];
+    if (typeof window.gtag !== 'function') {
+      window.gtag = function () { window.dataLayer.push(arguments); };
+    }
+    if (d.ahrefs) loadAhrefs();
+    if (d.ga4) addScript('https://www.googletagmanager.com/gtm.js?id=' + d.ga4);
+    if (d.ads) addScript('https://www.googletagmanager.com/gtag/js?id=' + d.ads);
+    if (d.clarity) {
+      /* Clarity تنها زمانی که گوگل هم بار می‌شود، با فاصله می‌آید تا دو وظیفهٔ
+         طولانی روی هم سوار نشوند. */
+      if (d.ga4 || d.ads) setTimeout(loadClarity, 900);
+      else loadClarity();
+    }
+  }
+
+  function whenIdle(fn, timeout) {
+    if ('requestIdleCallback' in window) requestIdleCallback(fn, { timeout: timeout });
+    else setTimeout(fn, Math.min(timeout, 1200));
+  }
+
+  var events = ['scroll', 'wheel', 'pointerdown', 'touchstart', 'keydown'];
+
+  function onInteract() {
+    disarm();
+    whenIdle(boot, 1500);
+  }
+
+  function disarm() {
+    if (!armed) return;
+    armed = false;
+    for (var i = 0; i < events.length; i++) window.removeEventListener(events[i], onInteract);
+  }
+
+  function arm() {
+    armed = true;
+    for (var i = 0; i < events.length; i++) window.addEventListener(events[i], onInteract, { passive: true });
+    var delay = parseInt(d.delay || '3500', 10);
+    setTimeout(function () { disarm(); whenIdle(boot, 2000); }, delay);
+  }
+
+  if (document.readyState === 'complete') arm();
+  else window.addEventListener('load', arm, { once: true });
+})();
+})();
+/* otrish-sticky-nav-20261212.js */
+;(function(){
+/* نوار بالای سایت (تیتر خبری و منوی اصلی) در همهٔ صفحه‌ها هنگام اسکرول ثابت
+   می‌ماند، به‌جز صفحهٔ اصلی. صفحهٔ اصلی با کلاس otr-home روی <html> مشخص
+   می‌شود. ارتفاع نوار خبری در متغیر --otr-ticker-h نگه داشته می‌شود تا منو
+   دقیقاً زیر آن بنشیند. */
+(function () {
+  'use strict';
+  var STYLE_ID = 'otr-sticky-nav-style';
+  var CSS = [
+    '#otr-ticker{position:sticky;top:0;z-index:60}',
+    'html:not(.otr-home) header.sticky.top-0{top:var(--otr-ticker-h,0px)}',
+    'html.otr-home header.sticky.top-0{position:static!important;top:auto!important}',
+    'html.otr-home #otr-ticker{position:relative!important;top:auto!important}'
+  ].join('');
+
+  function ensureStyle() {
+    if (document.getElementById(STYLE_ID)) return;
+    var style = document.createElement('style');
+    style.id = STYLE_ID;
+    style.textContent = CSS;
+    (document.head || document.documentElement).appendChild(style);
+  }
+
+  function isHome() {
+    var path = String(location.pathname || '/').replace(/\/+$/, '');
+    return path === '';
+  }
+
+  function syncTickerHeight(home) {
+    if (home === undefined) home = isHome();
+    /* در صفحهٔ اصلی نوار بالای سایت ثابت نیست؛ خواندن offsetHeight لازم نیست. */
+    if (home) {
+      if (document.documentElement.style.getPropertyValue('--otr-ticker-h') !== '0px') {
+        document.documentElement.style.setProperty('--otr-ticker-h', '0px');
+      }
+      return;
+    }
+    var ticker = document.getElementById('otr-ticker');
+    var height = 0;
+    if (ticker && getComputedStyle(ticker).display !== 'none') height = ticker.offsetHeight || 0;
+    if (document.documentElement.style.getPropertyValue('--otr-ticker-h') !== height + 'px') {
+      document.documentElement.style.setProperty('--otr-ticker-h', height + 'px');
+    }
+  }
+
+  function tick() {
+    ensureStyle();
+    var home = isHome();
+    if (document.documentElement.classList.contains('otr-home') !== home) {
+      document.documentElement.classList.toggle('otr-home', home);
+    }
+    syncTickerHeight(home);
+  }
+
+  /* با رفتن از صفحهٔ اصلی به مقاله (بدون بارگذاری دوباره) هم کلاس به‌روز شود. */
+  function wrapHistory(name) {
+    var original = history[name];
+    if (typeof original !== 'function') return;
+    history[name] = function () {
+      var result = original.apply(this, arguments);
+      setTimeout(tick, 0);
+      return result;
+    };
+  }
+  wrapHistory('pushState');
+  wrapHistory('replaceState');
+  window.addEventListener('popstate', function () { setTimeout(tick, 0); });
+  window.addEventListener('resize', syncTickerHeight);
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tick);
+  else tick();
+
+  /* نوار خبری ممکن است کمی دیرتر ساخته شود؛ ارتفاعش را دنبال می‌کنیم. */
+  var stable = 0;
+  var ticks = 0;
+  var timer = setInterval(function () {
+    ticks += 1;
+    tick();
+    if (document.getElementById('otr-ticker')) stable += 1;
+    if ((isHome() && ticks >= 2) || stable >= 4 || ticks > 30) clearInterval(timer);
+  }, 600);
+})();
+})();
+/* otrish-whatsapp.js */
+;(function(){
+/* ============================================================
+   دکمهٔ شناور واتساپ اتریش‌نشین
+   مستقل از باندل ری‌اکت؛ پیام آماده بر اساس صفحهٔ فعلی ساخته می‌شود.
+   ============================================================ */
+(function () {
+  'use strict';
+
+  if (window.__otrWhatsAppReady) return;
+  window.__otrWhatsAppReady = true;
+
+  var PHONE = '436889763256';
+
+  var ICON = '<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="#fff" d="M16 3.2C8.9 3.2 3.2 8.9 3.2 16c0 2.3.6 4.4 1.7 6.4L3.2 28.8l6.6-1.7c1.9 1 4 1.6 6.2 1.6 7.1 0 12.8-5.7 12.8-12.8S23.1 3.2 16 3.2Zm0 23.3c-2 0-3.9-.5-5.5-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.4 10.4 0 0 1 5.5 16C5.5 10.2 10.2 5.5 16 5.5S26.5 10.2 26.5 16 21.8 26.5 16 26.5Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.1s-.8 1-1 1.2-.4.2-.7.1a8.5 8.5 0 0 1-2.5-1.5 9.4 9.4 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5s0-.4 0-.5-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.1.2 2.1 3.2 5.1 4.5 2.6 1.1 3.1.9 3.7.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.3Z"/></svg>';
+
+  var CSS = [
+    '.otr-wa{position:fixed;right:16px;z-index:46;display:inline-flex;align-items:center;gap:8px;height:54px;padding:0 14px;border-radius:999px;background:#25d366;color:#fff;font-family:Vazirmatn,system-ui,-apple-system,sans-serif;font-size:13px;font-weight:800;line-height:1;text-decoration:none;box-shadow:0 12px 28px -10px rgba(0,0,0,.45);direction:rtl;transition:transform .18s ease,box-shadow .18s ease}',
+    '.otr-wa:hover,.otr-wa:focus-visible{transform:translateY(-2px);box-shadow:0 16px 32px -12px rgba(0,0,0,.5);color:#fff;outline:none}',
+    '.otr-wa svg{width:26px;height:26px;flex:none;display:block}',
+    '.otr-wa-label{white-space:nowrap}',
+    '@media(max-width:640px){.otr-wa{right:12px;width:52px;height:52px;padding:0;justify-content:center}.otr-wa-label{display:none}}',
+    '@media(prefers-reduced-motion:reduce){.otr-wa{transition:none}.otr-wa:hover,.otr-wa:focus-visible{transform:none}}'
+  ].join('');
+
+  function tidy(value) {
+    return String(value || '').replace(/\u200c/g, '\u200c').replace(/\s+/g, ' ').trim();
+  }
+
+  function heading() {
+    var h1 = document.querySelector('#root h1, main h1, article h1, h1');
+    var text = h1 ? tidy(h1.textContent) : '';
+    if (!text) {
+      var raw = String(document.title || '').split('|')[0];
+      text = tidy(raw);
+    }
+    return text;
+  }
+
+  function message() {
+    var path = (location.pathname || '/').replace(/\/+$/, '') || '/';
+    var title = heading();
+
+    if (path.indexOf('/article/') === 0) {
+      return 'سلام، دربارهٔ مقالهٔ «' + title + '» در اتریش‌نشین سؤال داشتم.\n' + location.origin + location.pathname;
+    }
+    if (path === '/articles') {
+      return 'سلام، از آرشیو مقالات اتریش‌نشین پیام می‌دهم؛ برای انتخاب مسیر مناسب راهنمایی می‌خواهم.';
+    }
+    if (path.indexOf('/guide/') === 0) {
+      return 'سلام، دربارهٔ راهنمای «' + title + '» در اتریش‌نشین سؤال داشتم.';
+    }
+    if (path === '/') {
+      return 'سلام، می‌خواهم دربارهٔ مهاجرت و زندگی در اتریش مشورت بگیرم.';
+    }
+    if (title) {
+      return 'سلام، دربارهٔ «' + title + '» در اتریش‌نشین سؤال داشتم.';
+    }
+    return 'سلام، از اتریش‌نشین پیام می‌دهم و راهنمایی می‌خواهم.';
+  }
+
+  function waHref() {
+    return 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(message());
+  }
+
+  /* دکمهٔ داخل کارت «ابزار کاربردی مرتبط» مقاله هم از همین پیام استفاده می‌کند */
+  window.__otrWaHref = waHref;
+
+  /* دکمه بالای قرص «ارزیابی رایگان» می‌نشیند تا روی هم نیفتند */
+  var lastBottom = -1;
+  function place() {
+    var btn = document.getElementById('otr-wa');
+    if (!btn || btn.style.display === 'none') return;
+    var bottom = 18;
+    var pill = document.getElementById('otrish-assess-pill');
+    if (pill) {
+      var rect = pill.getBoundingClientRect();
+      if (rect.height) bottom = Math.max(18, Math.round(window.innerHeight - rect.top + 10));
+    }
+    if (bottom === lastBottom && btn.style.bottom === bottom + 'px') return;
+    lastBottom = bottom;
+    btn.style.bottom = bottom + 'px';
+  }
+
+  function mount() {
+    if (!document.body || document.getElementById('otr-wa')) return;
+
+    var style = document.createElement('style');
+    style.id = 'otr-wa-style';
+    style.textContent = CSS;
+    document.head.appendChild(style);
+
+    var link = document.createElement('a');
+    link.id = 'otr-wa';
+    link.className = 'otr-wa';
+    link.href = waHref();
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.setAttribute('aria-label', 'گفت‌وگو در واتساپ با اتریش‌نشین');
+    link.innerHTML = ICON + '<span class="otr-wa-label">واتساپ</span>';
+    link.addEventListener('click', function () {
+      /* مسیر ممکن است بدون بارگذاری صفحه عوض شده باشد (اپ تک‌صفحه‌ای) */
+      link.href = waHref();
+    });
+    ['focus', 'pointerenter', 'touchstart', 'mousedown', 'contextmenu'].forEach(function (type) {
+      link.addEventListener(type, function () { link.href = waHref(); }, { passive: true });
+    });
+
+    document.body.appendChild(link);
+    refresh();
+    place();
+
+    /* اپ تک‌صفحه‌ای محتوای مقاله را بعد از تغییر مسیر می‌سازد؛
+       با هر تغییر DOM وضعیت دکمه را دوباره می‌سنجیم. */
+    if (window.MutationObserver) {
+      var scheduled = false;
+      var observer = new MutationObserver(function () {
+        if (scheduled) return;
+        scheduled = true;
+        setTimeout(function () { scheduled = false; refresh(); }, 400);
+      });
+      observer.observe(document.body, { childList: true, subtree: true });
+    }
+    setTimeout(place, 600);
+    setTimeout(place, 2000);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mount);
+  } else {
+    mount();
+  }
+
+  /* در اپ تک‌صفحه‌ای نشانی بدون بارگذاری عوض می‌شود؛ لینک را هم‌زمان تازه نگه می‌داریم */
+  var lastPath = '';
+  var lastHide = null;
+  var scanCount = 0;
+  function refresh() {
+    var btn = document.getElementById('otr-wa');
+    if (!btn) return;
+    var href = waHref();
+    if (btn.getAttribute('href') !== href) btn.href = href;
+    var path = location.pathname || '';
+    if (path !== lastPath) { lastPath = path; scanCount = 0; }
+    /* در صفحهٔ مقاله دکمهٔ واتساپ داخل کارت ابزارهاست؛ فقط وقتی آنجا
+       واقعاً رندر شده، دکمهٔ شناور را پنهان می‌کنیم. اسکن فقط چند بار
+       اول انجام می‌شود تا روی هر تغییر DOM کل لینک‌ها پیمایش نشوند. */
+    var hide = lastHide === true;
+    if (/^\/article\//.test(path) && !hide && scanCount < 6) {
+      scanCount++;
+      var links = document.querySelectorAll('#root a, article a');
+      for (var i = 0; i < links.length; i++) {
+        if (links[i].textContent && links[i].textContent.indexOf('گفت‌وگو در واتساپ') !== -1) { hide = true; break; }
+      }
+    }
+    if (lastHide !== hide) {
+      lastHide = hide;
+      btn.style.display = hide ? 'none' : '';
+      /* همان کارت، دکمهٔ «ارزیابی رایگان» را هم دارد؛ قرص شناور در مقاله لازم نیست */
+      var pill = document.getElementById('otrish-assess-pill');
+      if (pill) pill.style.display = hide ? 'none' : '';
+      place();
+    }
+  }
+
+  ['pushState', 'replaceState'].forEach(function (method) {
+    var original = history[method];
+    if (typeof original !== 'function') return;
+    history[method] = function () {
+      var result = original.apply(this, arguments);
+      setTimeout(refresh, 0);
+      return result;
+    };
+  });
+
+  /* روتر خود اپ ممکن است pushState را دوباره بپیچد؛ این مسیر پشتیبان
+     لینک را پس از هر جابه‌جایی داخلی تازه نگه می‌دارد. */
+  var lastUrl = location.href;
+  setInterval(function () {
+    if (location.href === lastUrl) return;
+    lastUrl = location.href;
+    refresh();
+  }, 1200);
+
+  window.addEventListener('resize', place);
+  window.addEventListener('orientationchange', place);
+  window.addEventListener('popstate', refresh);
+  window.addEventListener('pageshow', refresh);
+})();
+})();
+/* otrish-news-ticker.js */
+;(function(){
+/* نوار «رهگیر اخبار» اتریش‌نشین — بالای منوی همهٔ صفحات.
+   آخرین خبرهای سامانهٔ خبری خودکار را از API می‌گیرد و به‌صورت اسلایدری
+   از چپ به راست نشان می‌دهد؛ هر خبر به صفحهٔ خودش در /news لینک است. */
+(function () {
+  /* آدرس پایدار روی دامنهٔ خودمان؛ دامنه‌های موقتی سامانه پشتیبان هستند. */
+  var NEWS_HOSTS = ['/news-api'];
+  var NEWS_API = NEWS_HOSTS[0];
+  var NEWS_KEY = '28cdcac35353bc88d3b3d0593319dbae';
+  var LIMIT = 12;
+  var HEIGHT = 40;
+
+  if (window.__otrNewsTicker) return;
+  window.__otrNewsTicker = true;
+
+  var ICONS = {
+    top: '<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"/>',
+    immigration: '<circle cx="7.5" cy="15.5" r="4.5"/><path d="m11 12 8-8M16 4l4 4M14 6l3 3"/>',
+    economy: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+    'iran-austria': '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18"/>',
+    default: '<path d="M4 5h13v14H4z"/><path d="M17 9h3v8a2 2 0 0 1-2 2H6"/><path d="M7 9h7M7 12h7M7 15h4"/>'
+  };
+
+  function newsFetch() {
+    var index = 0;
+    function attempt() {
+      if (index >= NEWS_HOSTS.length) return Promise.reject(new Error('news_unavailable'));
+      var host = NEWS_HOSTS[index++];
+      return fetch(host + '/api/news?key=' + encodeURIComponent(NEWS_KEY) + '&limit=' + LIMIT + '&sort=new&lite=1&t=' + Math.floor(Date.now() / 300000), {
+        cache: 'default',
+        headers: { Accept: 'application/json' }
+      }).then(function (response) {
+        if (!response.ok) throw new Error('news_' + response.status);
+        NEWS_API = host; /* دامنهٔ سالم، برای آدرس تصویرها */
+        return response.json();
+      }).catch(attempt);
+    }
+    return attempt();
+  }
+
+  function esc(value) {
+    return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function svg(path, cls) {
+    return '<svg class="' + cls + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+      'stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + path + '</svg>';
+  }
+
+  function css() {
+    return '' +
+      '.otr-ticker{position:relative;z-index:60;display:flex;align-items:stretch;direction:rtl;' +
+      'background:linear-gradient(90deg,#0b2933 0%,#123742 55%,#0b2933 100%);color:#fff;' +
+      'border-bottom:1px solid rgba(255,255,255,.12);height:' + HEIGHT + 'px;overflow:hidden;' +
+      'font-family:"Vazirmatn","IRANSans",system-ui,sans-serif;}' +
+      '.otr-ticker__label{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;' +
+      'padding:0 14px 0 10px;background:#9e1b22;color:#fff;font-size:11.5px;font-weight:800;' +
+      'letter-spacing:0;white-space:nowrap;}' +
+      '.otr-ticker__label svg{width:15px;height:15px;}' +
+      '.otr-ticker__label .dot{width:6px;height:6px;border-radius:50%;background:#ffd166;' +
+      'animation:otr-ticker-pulse 1.8s ease-in-out infinite;}' +
+      '.otr-ticker__viewport{position:relative;flex:1 1 auto;overflow:hidden;direction:ltr;' +
+      'mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);' +
+      '-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);}' +
+      '.otr-ticker__track{display:flex;align-items:center;height:100%;width:max-content;direction:rtl;' +
+      'animation:otr-ticker-move 75s linear infinite;will-change:transform;}' +
+      '.otr-ticker:hover .otr-ticker__track,.otr-ticker:focus-within .otr-ticker__track{animation-play-state:paused;}' +
+      '.otr-ticker__group{display:flex;align-items:center;height:100%;}' +
+      '.otr-ticker__item{display:inline-flex;align-items:center;gap:6px;height:100%;' +
+      'color:#fff;text-decoration:none;font-size:12.5px;font-weight:600;white-space:nowrap;' +
+      'padding:0 4px;transition:color .15s;}' +
+      '.otr-ticker__item:hover{color:#ffd166;}' +
+      '.otr-ticker__item svg.cat{width:13px;height:13px;color:#ffd166;flex:0 0 auto;}' +
+      '.otr-ticker__cat{font-size:10.5px;font-weight:800;color:#ff9a9f;opacity:.95;}' +
+      '.otr-ticker__sep{width:11px;height:11px;color:rgba(255,255,255,.4);flex:0 0 auto;margin:0 8px;}' +
+      '.otr-ticker__all{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;padding:0 12px;' +
+      'background:rgba(255,255,255,.08);color:#fff;font-size:11.5px;font-weight:800;' +
+      'text-decoration:none;white-space:nowrap;border-right:1px solid rgba(255,255,255,.14);}' +
+      '.otr-ticker__all:hover{background:#9e1b22;}' +
+      '.otr-ticker__all svg{width:13px;height:13px;}' +
+      '@keyframes otr-ticker-move{from{transform:translateX(-50%)}to{transform:translateX(0)}}' +
+      '@keyframes otr-ticker-pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.75)}}' +
+      '@media (max-width:640px){' +
+      '.otr-ticker{height:36px;}' +
+      '.otr-ticker__label{font-size:10.5px;padding:0 10px 0 8px;gap:4px;}' +
+      '.otr-ticker__item{font-size:11.5px;}' +
+      '.otr-ticker__cat{display:none;}' +
+      '.otr-ticker__all{font-size:10.5px;padding:0 9px;}' +
+      '.otr-ticker__all span{display:none;}' +
+      '}' +
+      '@media (prefers-reduced-motion:reduce){.otr-ticker__track{animation-duration:220s;}}';
+  }
+
+  function injectCss() {
+    if (document.getElementById('otr-ticker-style')) return;
+    var style = document.createElement('style');
+    style.id = 'otr-ticker-style';
+    style.textContent = css();
+    document.head.appendChild(style);
+  }
+
+  function itemsHtml(articles) {
+    var sep = svg('<path d="m9 6 6 6-6 6"/>', 'otr-ticker__sep');
+    return articles.map(function (article) {
+      var icon = svg(ICONS[article.category] || ICONS.default, 'cat');
+      return '<a class="otr-ticker__item" href="/news/' + encodeURIComponent(article.slug) + '" ' +
+        'title="' + esc(article.title) + '">' + icon +
+        '<span class="otr-ticker__cat">' + esc(article.categoryLabel || 'اخبار اتریش') + '</span>' +
+        '<span>' + esc(article.title) + '</span></a>' + sep;
+    }).join('');
+  }
+
+  /* اسکلت نوار (برچسب + ریل خالی) — بی‌خبر هم ارتفاع ثابت دارد. */
+  function shell() {
+    injectCss();
+    var bar = document.createElement('div');
+    bar.className = 'otr-ticker';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', 'آخرین اخبار اتریش');
+    var fallback = '<a class="otr-ticker__item" href="/news">' + svg(ICONS.default, 'cat') +
+      '<span>آخرین اخبار اتریش</span></a>';
+    bar.innerHTML =
+      '<a class="otr-ticker__label" href="/news" aria-label="صفحهٔ اخبار اتریش">' +
+      '<span class="dot" aria-hidden="true"></span>' +
+      svg(ICONS.default, '') +
+      '<span>اخبار اتریش</span></a>' +
+      '<div class="otr-ticker__viewport"><div class="otr-ticker__track">' +
+      '<div class="otr-ticker__group">' + fallback + '</div>' +
+      '<div class="otr-ticker__group" aria-hidden="true" inert>' + fallback + '</div>' +
+      '</div></div>' +
+      '<a class="otr-ticker__all" href="/news" aria-label="همهٔ اخبار">' + svg('<path d="M19 12H5m6-6-6 6 6 6"/>', '') +
+      '<span>همهٔ اخبار</span></a>';
+    return bar;
+  }
+
+  /* نوار بیرون از #root گذاشته می‌شود تا ری‌اکت هنگام نصب آن را حذف نکند و
+     جای ۳۶/۴۰ پیکسلی‌اش از همان ابتدا در صفحه رزرو باشد (جلوگیری از CLS). */
+  function ensureBar() {
+    var bar = document.querySelector('.otr-ticker');
+    if (bar) return bar;
+    bar = shell();
+    var root = document.getElementById('root');
+    if (root && root.parentNode) root.parentNode.insertBefore(bar, root);
+    else document.body.insertBefore(bar, document.body.firstChild);
+    return bar;
+  }
+
+  function fill(bar, articles) {
+    var groups = bar.querySelectorAll('.otr-ticker__group');
+    if (groups.length !== 2) return;
+    groups[0].innerHTML = itemsHtml(articles);
+    groups[1].innerHTML = itemsHtml(articles);
+  }
+
+  function mount(articles) {
+    var bar = ensureBar();
+    fill(bar, articles);
+  }
+
+  function load() {
+    /* نوار با ارتفاع ثابت از همان ابتدا ساخته می‌شود تا وقتی خبرها رسیدند
+       چیزی به بالای صفحه اضافه نشود و محتوا جابه‌جا نشود (CLS). */
+    ensureBar();
+    newsFetch().then(function (data) {
+      var articles = (data.articles || []).filter(function (a) { return a && a.slug && a.title; });
+      if (articles.length) mount(articles);
+    }).catch(function () {
+      /* اگر سامانهٔ خبری پاسخ نداد، نوار رزروشده با لینک «آخرین اخبار» می‌ماند. */
+    });
+  }
+
+  load();
+
+  /* هر ۱۵ دقیقه نوار با تازه‌ترین خبرها به‌روز می‌شود. */
+  setInterval(function () {
+    var bar = document.querySelector('.otr-ticker');
+    if (!bar || document.visibilityState !== 'visible') return;
+    newsFetch().then(function (data) {
+      var articles = (data.articles || []).filter(function (a) { return a && a.slug && a.title; });
+      if (!articles.length) return;
+      var current = bar.querySelector('.otr-ticker__item');
+      if (current && current.getAttribute('title') === articles[0].title) return;
+      var groups = bar.querySelectorAll('.otr-ticker__group');
+      if (groups.length !== 2) return;
+      groups[0].innerHTML = itemsHtml(articles);
+      groups[1].innerHTML = itemsHtml(articles);
+    }).catch(function () {});
+  }, 900000);
+})();
+})();
+/* otrish-mobile-menu.js */
+;(function(){
+/* ============================================================
+   منوی موبایل اتریش‌نشین
+   جایگزین سبک و مستقل منوی موبایل؛ بدون وابستگی به باندل ری‌اکت.
+   ============================================================ */
+(function () {
+  'use strict';
+
+  if (window.__otrMobileMenuReady) return;
+  window.__otrMobileMenuReady = true;
+
+  const ICONS = {
+    home: '<path d="m3 10 9-7 9 7v10.2H14v-6h-4v6H3V10Z"/>',
+    flag: '<path d="M5 21V4m0 0h11l-2 4 2 4H5"/>',
+    map: '<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15"/>',
+    book: '<path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22V5.5Z"/><path d="M4 19a3 3 0 0 1 3-3h13"/>',
+    mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/>',
+    pin: '<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',
+    arrival: '<path d="m3 16 18-6-2-4-6 2-5-5-2 1 3 5-4 1.5L3 16Z"/><path d="M3 21h18"/>',
+    spark: '<path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="M19 16v4M21 18h-4"/>',
+    users: '<path d="M16 21v-1.8a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V21"/><circle cx="9.5" cy="7" r="3.5"/><path d="M17 4.2a3.5 3.5 0 0 1 0 6.6M21 21v-1.8a4 4 0 0 0-3-3.8"/>',
+    check: '<path d="M9 11.5 12 15l7-8"/><path d="M21 12a9 9 0 1 1-5.3-8.2"/>',
+    calc: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h4"/>',
+    star: '<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"/>',
+    wallet: '<path d="M4 6h15a2 2 0 0 1 2 2v10H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h13"/><path d="M16 12h5v4h-5a2 2 0 0 1 0-4Z"/>',
+    shield: '<path d="M12 3 4.5 6v5.5c0 4.5 3.2 7.8 7.5 9.5 4.3-1.7 7.5-5 7.5-9.5V6L12 3Z"/><path d="m8.8 12 2.1 2.1 4.5-4.6"/>',
+    building: '<path d="M4 21V7l8-4v18M12 10h8v11M2 21h20"/><path d="M7 9v.01M7 13v.01M7 17v.01M16 14v.01M16 18v.01"/>',
+    chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+    news: '<path d="M4 5h13v14H4z"/><path d="M17 9h3v8a2 2 0 0 1-2 2H6"/><path d="M7 9h7M7 12h7M7 15h4"/>',
+    compass: '<circle cx="12" cy="12" r="9"/><path d="m16.2 7.8-2.4 6-6 2.4 2.4-6 6-2.4Z"/>',
+    briefcase: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/>',
+    cap: '<path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/>',
+    key: '<circle cx="7.5" cy="15.5" r="4.5"/><path d="m11 12 8-8M16 4l4 4M14 6l3 3"/>',
+    close: '<path d="m6 6 12 12M18 6 6 18"/>',
+    search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>',
+    chevron: '<path d="m9 6 6 6-6 6"/>',
+    arrow: '<path d="M19 12H5m6-6-6 6 6 6"/>',
+    whatsapp: '<path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.4-4.8A8.5 8.5 0 1 1 20.5 11.6Z"/><path d="M8.5 8.2c.3-.6.6-.6 1-.6h.4c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.5l-.5.6c-.1.1-.2.3-.1.5.4.7 1.3 1.6 2.1 2 .2.1.4 0 .5-.1l.6-.7c.1-.2.3-.3.5-.2l1.7.8c.2.1.3.3.3.5v.5c0 .5-.4 1.1-1 1.3-.4.2-1 .3-1.6.1-1-.3-2.3-1-3.4-2.1-1.1-1.1-1.7-2.4-2-3.3-.2-.6-.1-1.2.1-1.6Z"/>',
+    telegram: '<path d="m21 4-3 16-5.5-4.5L9 19v-3.8L18.5 6 7.5 14.2 3 11l18-7Z"/>',
+    mail: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/>',
+    download: '<path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/>',
+    menu: '<path d="M4 5h16M4 12h16M4 19h16"/>'
+  };
+
+  const svg = (name) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ICONS.home}</svg>`;
+  const esc = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  const QUICK = [
+    { href: '/downloads', icon: 'download', title: 'دانلودها', desc: 'فرم‌های رسمی', tone: 'gold' },
+    { href: '/news', icon: 'news', title: 'اخبار', desc: 'به‌روز روزانه', tone: 'red' },
+    { href: '/immigration', icon: 'map', title: 'مسیرها', desc: 'انتخاب اقامت', tone: 'teal' },
+    { href: '/articles', icon: 'book', title: 'مقالات', desc: 'راهنمای ۲۰۲۶', tone: 'blue' }
+  ];
+
+  const GROUPS = [
+    {
+      title: 'صفحه‌های اصلی',
+      items: [
+        { href: '/', icon: 'home', title: 'خانه', desc: 'صفحه اصلی اتریش‌نشین' },
+        { href: '/about', icon: 'flag', title: 'اتریش‌نشین', desc: 'درباره ما و ارتباط مستقیم' },
+        { href: '/immigration', icon: 'map', title: 'مسیرهای اقامت', desc: 'انتخاب مسیر مناسب و مدارک' },
+        { href: '/after-arrival', icon: 'arrival', title: 'خدمات پس از ورود', desc: 'از Meldezettel تا اقامت و بیمه', accent: true, badge: 'پیشنهاد' },
+        { href: '/articles', icon: 'book', title: 'مقالات تخصصی', desc: 'آرشیو راهنماهای ۲۰۲۶' },
+        { href: '/austria', icon: 'flag', title: 'اتریش', desc: 'راهنمای جامع کشور اتریش' },
+        { href: '/news', icon: 'news', title: 'اخبار اتریش', desc: 'اخبار روز، خودکار و دسته‌بندی‌شده', badge: 'روزانه' },
+        { href: '/downloads', icon: 'download', title: 'دانلودها', desc: 'فرم‌ها و لینک‌های رسمی مهاجرت', badge: 'جدید' },
+        { href: '/needs/', icon: 'pin', title: 'نیازمندی‌ها', desc: 'دایرکتوری کسب‌وکارهای فارسی‌زبان اتریش' },
+        { href: '/podcasts', icon: 'mic', title: 'پادکست‌ها', desc: 'شنیدن تحلیل‌های صوتی' },
+        { href: '/assessment/', icon: 'spark', title: 'ارزیابی رایگان', desc: 'سنجش شانس اقامت در ۱۲ مسیر' }
+      ]
+    },
+    {
+      title: 'ایالت‌های اتریش',
+      items: [
+        { href: '/austria/wien', icon: 'flag', title: 'وین', desc: 'Wien — راهنمای ایالت' },
+        { href: '/austria/niederosterreich', icon: 'flag', title: 'اتریش سفلی', desc: 'Niederösterreich — راهنمای ایالت' },
+        { href: '/austria/oberosterreich', icon: 'flag', title: 'اتریش علیا', desc: 'Oberösterreich — راهنمای ایالت' },
+        { href: '/austria/salzburg', icon: 'flag', title: 'زالتسبورگ', desc: 'Salzburg — راهنمای ایالت' },
+        { href: '/austria/tirol', icon: 'flag', title: 'تیرول', desc: 'Tirol — راهنمای ایالت' },
+        { href: '/austria/steiermark', icon: 'flag', title: 'اشتایرمارک', desc: 'Steiermark — راهنمای ایالت' },
+        { href: '/austria/kaernten', icon: 'flag', title: 'کرنتن', desc: 'Kärnten — راهنمای ایالت' },
+        { href: '/austria/vorarlberg', icon: 'flag', title: 'فورآرلبرگ', desc: 'Vorarlberg — راهنمای ایالت' },
+        { href: '/austria/burgenland', icon: 'flag', title: 'بورگنلاند', desc: 'Burgenland — راهنمای ایالت' }
+      ]
+    },
+    {
+      title: 'قدم‌های پس از ورود',
+      items: [
+        { href: '/arrival/meldezettel', icon: 'pin', title: 'ثبت آدرس (Meldezettel)', desc: 'فرم و راهنمای سه‌روزه' },
+        { href: '/arrival/krankenversicherung-ogk', icon: 'shield', title: 'بیمهٔ ÖGK', desc: 'ثبت بیمه و کارت e-card' },
+        { href: '/arrival/bankkonto', icon: 'wallet', title: 'حساب بانکی', desc: 'افتتاح حساب و IBAN اتریشی' },
+        { href: '/arrival/aufenthaltstitel', icon: 'key', title: 'کارت اقامت', desc: 'دریافت و تمدید کارت' }
+      ]
+    },
+    {
+      title: 'ابزارها و محاسبه‌گرها',
+      items: [
+        { href: '/feature/brutto-netto', icon: 'calc', title: 'حقوق خالص', desc: 'تبدیل Brutto به Netto' },
+        { href: '/feature/rwr-points', icon: 'star', title: 'امتیاز RWR', desc: 'محاسبه امتیاز کارت اقامت' },
+        { href: '/feature/financial-means', icon: 'wallet', title: 'تمکن مالی', desc: 'برآورد موجودی بانکی' },
+        { href: '/feature/svs-calc', icon: 'shield', title: 'بیمه SVS', desc: 'مالیات و بیمه فریلنسر' },
+        { href: '/feature/ma35-branches', icon: 'building', title: 'شعب MA35', desc: 'مسیریاب ۲۳ منطقهٔ وین' },
+        { href: '/cost-of-living', icon: 'chart', title: 'هزینهٔ زندگی', desc: 'مقایسهٔ ۶ شهر اتریش' }
+      ]
+    },
+    {
+      title: 'همراهی و خدمات',
+      items: [
+        { href: '/feature/arrival-check', icon: 'check', title: 'چک‌لیست روزهای اول', desc: 'گام‌به‌گام استقرار در اتریش' },
+        { href: '/feature/persian-dir', icon: 'users', title: 'پزشکان و خدمات فارسی‌زبان', desc: 'پزشک، مترجم و خدمات' },
+        { href: '/service-finder', icon: 'pin', title: 'نقشهٔ خدمات', desc: 'خدمات فارسی‌زبان در اتریش' },
+        { href: '/guide/living', icon: 'home', title: 'مسکن و زندگی', desc: 'اجاره، محله و قرارداد' }
+      ]
+    },
+    {
+      title: 'راهنمای زندگی در اتریش',
+      items: [
+        { href: '/guide', icon: 'book', title: 'همهٔ راهنماها', desc: 'پنج راهنمای جامع ۲۰۲۶' },
+        { href: '/guide/immigration', icon: 'compass', title: 'راهنمای مهاجرت', desc: 'همهٔ مسیرها و مدارک' },
+        { href: '/guide/work', icon: 'briefcase', title: 'کار و RWR', desc: 'کارفرما، حقوق و امتیاز' },
+        { href: '/article/%D8%AA%D8%AD%D8%B5%DB%8C%D9%84_%D8%AF%D8%B1_%D8%A7%D8%AA%D8%B1%DB%8C%D8%B4_%DB%B2%DB%B0%DB%B2%DB%B6', icon: 'cap', title: 'تحصیل در اتریش', desc: 'پذیرش، ویزا و دانشگاه' },
+        { href: '/guide/residence', icon: 'key', title: 'اقامت دائم و شهروندی', desc: 'RWR Plus و پاسپورت' }
+      ]
+    }
+  ];
+
+  function linkHtml(item) {
+    return `<a class="otr-mmenu__link${item.accent ? ' is-accent' : ''}" href="${esc(item.href)}" data-otr-mmenu-link data-otr-mmenu-search="${esc(item.title + ' ' + item.desc)}">
+      <span class="otr-mmenu__ic">${svg(item.icon)}</span>
+      <span class="otr-mmenu__txt"><b>${esc(item.title)}</b><small>${esc(item.desc)}</small></span>
+      ${item.badge ? `<span class="otr-mmenu__badge">${esc(item.badge)}</span>` : ''}
+      <span class="otr-mmenu__chev">${svg('chevron')}</span>
+    </a>`;
+  }
+
+  function quickHtml(item) {
+    return `<a class="otr-mmenu__quick-item is-${esc(item.tone)}" href="${esc(item.href)}" data-otr-mmenu-link>
+      <span class="otr-mmenu__quick-ic">${svg(item.icon)}</span>
+      <span class="otr-mmenu__quick-txt"><b>${esc(item.title)}</b><small>${esc(item.desc)}</small></span>
+    </a>`;
+  }
+
+  function menuHtml() {
+    return `<div class="otr-mmenu__backdrop" data-otr-mmenu-close></div>
+      <section class="otr-mmenu__panel" id="otr-mmenu-panel" role="dialog" aria-modal="true" aria-labelledby="otr-mmenu-title">
+        <div class="otr-mmenu__head">
+          <a class="otr-mmenu__brand" href="/" data-otr-mmenu-link>
+            <span class="otr-mmenu__logo" role="img" aria-label="لوگوی اتریش‌نشین"></span>
+            <span><b id="otr-mmenu-title">اتریش‌نشین</b><small>منوی دسترسی · همراه فارسی‌زبانان اتریش</small></span>
+          </a>
+          <button class="otr-mmenu__close" type="button" data-otr-mmenu-close aria-label="بستن منو">${svg('close')}</button>
+        </div>
+        <div class="otr-mmenu__scroll">
+          <div class="otr-mmenu__search">
+            <div class="otr-mmenu__search-box">
+              ${svg('search')}
+              <input id="otr-mmenu-search" type="search" inputmode="search" placeholder="در منو جست‌وجو کنید…" aria-label="جستجو در منوی موبایل" autocomplete="off">
+              <button class="otr-mmenu__clear" type="button" aria-label="پاک کردن جستجو" hidden>${svg('close')}</button>
+            </div>
+          </div>
+          <a class="otr-mmenu__hero" href="/assessment/" data-otr-mmenu-link>
+            <span class="otr-mmenu__hero-glow" aria-hidden="true"></span>
+            <span class="otr-mmenu__hero-kicker">ارزیابی هوشمند ۲۰۲۶</span>
+            <b>شانس اقامت خود را بسنجید</b>
+            <small>۱۲ مسیر اقامت، امتیاز RWR و تمکن مالی در یک ارزیابی کوتاه</small>
+            <span class="otr-mmenu__hero-stats"><i>۱۲ مسیر</i><i>امتیاز RWR</i><i>رایگان</i></span>
+            <span class="otr-mmenu__hero-btn">شروع ارزیابی رایگان ${svg('arrow')}</span>
+          </a>
+          <div class="otr-mmenu__quick" aria-label="دسترسی سریع">
+            ${QUICK.map(quickHtml).join('')}
+          </div>
+          <nav class="otr-mmenu__nav" aria-label="منوی موبایل">
+            ${GROUPS.map((group, idx) => `<details class="otr-mmenu__group" data-otr-mmenu-group${idx === 0 ? ' open' : ''}>
+              <summary class="otr-mmenu__group-head"><h2>${esc(group.title)}</h2><span class="otr-mmenu__group-meta"><span class="otr-mmenu__group-count">${esc(String(group.items.length))}</span><span class="otr-mmenu__group-chev">${svg('chevron')}</span></span></summary>
+              <div class="otr-mmenu__links">${group.items.map(linkHtml).join('')}</div>
+            </details>`).join('')}
+          </nav>
+          <div class="otr-mmenu__nothing" hidden><b>نتیجه‌ای پیدا نشد</b>عبارت دیگری را جست‌وجو کنید.</div>
+          <div class="otr-mmenu__contact" aria-label="راه‌های تماس">
+            <a href="https://wa.me/436889763256" target="_blank" rel="noopener" data-otr-mmenu-link>${svg('whatsapp')}<b>واتساپ</b><small>+43 688 9763256</small></a>
+            <a href="https://t.me/Otrish_neshin" target="_blank" rel="noopener" data-otr-mmenu-link>${svg('telegram')}<b>تلگرام</b><small>@Otrish_neshin</small></a>
+            <a href="mailto:otrish.neshin@gmail.com" data-otr-mmenu-link>${svg('mail')}<b>ایمیل</b><small>otrish.neshin@gmail.com</small></a>
+          </div>
+          <div class="otr-mmenu__bottom"><span>اتریش‌نشین · ۲۰۲۶</span></div>
+        </div>
+      </section>`;
+  }
+
+  function init() {
+    if (document.querySelector('.otr-mmenu')) return;
+
+    const root = document.createElement('div');
+    root.className = 'otr-mmenu';
+    root.id = 'otr-mmenu';
+    root.setAttribute('aria-hidden', 'true');
+    root.innerHTML = menuHtml();
+    document.body.appendChild(root);
+
+    document.body.classList.add('otr-mmenu-ready');
+
+    const panel = root.querySelector('.otr-mmenu__panel');
+    const closeButton = root.querySelector('.otr-mmenu__close');
+    const searchInput = root.querySelector('#otr-mmenu-search');
+    const clearButton = root.querySelector('.otr-mmenu__clear');
+    const nothing = root.querySelector('.otr-mmenu__nothing');
+    const links = [...root.querySelectorAll('[data-otr-mmenu-link]')];
+    const menuLinks = [...root.querySelectorAll('.otr-mmenu__link')];
+    const groups = [...root.querySelectorAll('[data-otr-mmenu-group]')];
+    let isOpen = false;
+    let activeTrigger = null;
+    let previousFocus = null;
+
+    /* دکمهٔ منوی ری‌اکت را نگه می‌داریم؛ در صفحات استاتیک خودمان دکمه اضافه می‌کنیم. */
+    const reactTrigger = document.querySelector('header button[aria-label="باز کردن منو"], header button[aria-label="بستن منو"]');
+    const staticHeader = document.querySelector('header');
+    const staticNav = staticHeader ? staticHeader.querySelector('nav.top') : null;
+
+    if (!reactTrigger && staticHeader && staticNav) {
+      document.body.classList.add('otr-mmenu-static');
+      const trigger = document.createElement('button');
+      trigger.type = 'button';
+      trigger.className = 'otr-mmenu-trigger';
+      trigger.setAttribute('aria-label', 'باز کردن منو');
+      trigger.setAttribute('aria-expanded', 'false');
+      trigger.innerHTML = svg('menu');
+      (staticHeader.querySelector('.wrap') || staticHeader).appendChild(trigger);
+    }
+
+    /* مسیر فعال را مشخص می‌کند. */
+    const path = (location.pathname.replace(/\/+$/, '') || '/');
+    links.forEach(link => {
+      const href = link.getAttribute('href') || '';
+      if (!href || /^(https?:|mailto:|tel:|#)/.test(href)) return;
+      const clean = (href.split('#')[0].replace(/\/+$/, '') || '/');
+      if (clean === path) link.classList.add('is-current');
+    });
+
+    function setLocked(locked) {
+      document.body.classList.toggle('otr-mmenu-lock', locked);
+    }
+
+    function open(trigger) {
+      if (isOpen) return;
+      isOpen = true;
+      activeTrigger = trigger || activeTrigger;
+      previousFocus = document.activeElement;
+      root.classList.add('is-open');
+      root.setAttribute('aria-hidden', 'false');
+      setLocked(true);
+      if (activeTrigger) {
+        activeTrigger.setAttribute('aria-expanded', 'true');
+        activeTrigger.setAttribute('aria-label', 'بستن منو');
+      }
+      window.setTimeout(() => closeButton.focus({ preventScroll: true }), 70);
+    }
+
+    function close() {
+      if (!isOpen) return;
+      isOpen = false;
+      root.classList.remove('is-open');
+      root.setAttribute('aria-hidden', 'true');
+      setLocked(false);
+      if (activeTrigger) {
+        activeTrigger.setAttribute('aria-expanded', 'false');
+        activeTrigger.setAttribute('aria-label', 'باز کردن منو');
+      }
+      if (previousFocus && previousFocus !== document.body && previousFocus.focus) {
+        previousFocus.focus({ preventScroll: true });
+      }
+    }
+
+    /* کلیک روی دکمهٔ منوی هدر (ری‌اکت یا استاتیک) */
+    document.addEventListener('click', function (event) {
+      const target = event.target && event.target.closest
+        ? event.target.closest('button[aria-label="باز کردن منو"], button[aria-label="بستن منو"]')
+        : null;
+      if (!target || target.closest('.otr-mmenu') || !target.closest('header')) return;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      if (isOpen) close();
+      else open(target);
+    }, true);
+
+    root.addEventListener('click', function (event) {
+      if (event.target.closest('[data-otr-mmenu-close]')) {
+        close();
+        return;
+      }
+      if (event.target.closest('[data-otr-mmenu-link]')) {
+        close();
+      }
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (!isOpen) return;
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        close();
+        return;
+      }
+      if (event.key !== 'Tab') return;
+      const focusables = [...panel.querySelectorAll('a[href], button:not([disabled]), input:not([disabled])')]
+        .filter(el => !el.hidden && el.offsetParent !== null);
+      if (!focusables.length) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+
+    function filterMenu() {
+      const q = searchInput.value.trim().toLowerCase();
+      let visible = 0;
+      menuLinks.forEach(link => {
+        const haystack = String(link.dataset.otrMmenuSearch || link.textContent || '').toLowerCase();
+        const match = !q || haystack.includes(q);
+        link.hidden = !match;
+        if (match) visible += 1;
+      });
+      groups.forEach(group => {
+        const hasVisible = !!group.querySelector('.otr-mmenu__link:not([hidden])');
+        group.hidden = !hasVisible;
+        if (q && hasVisible && group.tagName === 'DETAILS') group.open = true;
+      });
+      nothing.hidden = visible > 0;
+      clearButton.hidden = !q;
+    }
+
+    searchInput.addEventListener('input', filterMenu);
+    clearButton.addEventListener('click', function () {
+      searchInput.value = '';
+      filterMenu();
+      searchInput.focus();
+    });
+
+    const desktop = window.matchMedia('(min-width: 1280px)');
+    const handleDesktop = () => { if (desktop.matches) close(); };
+    if (desktop.addEventListener) desktop.addEventListener('change', handleDesktop);
+    else desktop.addListener(handleDesktop);
+
+    /* در صورت رندر دوبارهٔ هدر توسط ری‌اکت، دکمهٔ استاتیک لازم نیست. */
+    window.addEventListener('pageshow', function () {
+      if (!root.classList.contains('is-open')) setLocked(false);
+    });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+})();
+/* otrish-nav-2026.js */
+;(function(){
+/* ==========================================================================
+   اتریش‌نشین — لینک پنج صفحهٔ تخصصی مهاجرت
+   صفحه‌های HTML استاتیک این لینک‌ها را داخل خودشان دارند؛ این اسکریپت همان
+   لینک‌ها را به منوی اصلی، منوی موبایل و فوتر صفحه‌های تک‌صفحه‌ای (React) اضافه
+   می‌کند. روی هر صفحه فقط یک‌بار اضافه می‌شود.
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  var LINKS = [
+    ['/immigration-glossary', 'واژه‌نامهٔ حقوقی مهاجرت'],
+    ['/tools', 'جعبه‌ابزار اتریش'],
+    ['/immigration-tools', 'میز ابزار محاسباتی ۲۰۲۶'],
+    ['/immigration-cities', 'شهرها و خدمات فارسی‌زبان'],
+    ['/immigration-calendar', 'تقویم تعطیلات ۲۰۲۶'],
+    ['/immigration-compare', 'مقایسهٔ ۱۲ مسیر مهاجرت']
+  ];
+
+  var STYLE = 'details.otr-navdd summary::-webkit-details-marker{display:none}' +
+    'details.otr-navdd[open] summary{background:#eef5f3}' +
+    'details.otr-navdd .otr-navdd__panel a:hover{background:#eef5f3}' +
+    '.otr-mmenu__group[data-otr-mm]{border-top:1px dashed rgba(255,255,255,.15);margin-top:8px;padding-top:8px}';
+
+  function addStyle() {
+    if (document.getElementById('otr-navdd-style')) return;
+    var st = document.createElement('style');
+    st.id = 'otr-navdd-style';
+    st.textContent = STYLE;
+    document.head.appendChild(st);
+  }
+
+  function dropdownHtml() {
+    var items = LINKS.map(function (l) {
+      return '<a href="' + l[0] + '" style="display:block;padding:8px 10px;border-radius:9px;' +
+        'font-size:12.5px;font-weight:700;color:#0b2933;text-decoration:none">' + l[1] + '</a>';
+    }).join('');
+    return '<details class="otr-navdd" data-otr-navdd="1" style="position:relative;display:inline-block">' +
+      '<summary style="cursor:pointer;list-style:none;white-space:nowrap;border-radius:0.75rem;' +
+      'padding:0.5rem 0.6rem;font-size:13px;font-weight:700;color:rgba(11,41,51,.8)">مهاجرت تخصصی ▾</summary>' +
+      '<div class="otr-navdd__panel" style="position:absolute;top:100%;right:0;z-index:70;min-width:17rem;' +
+      'margin-top:6px;padding:8px;border-radius:14px;border:1px solid rgba(11,41,51,.12);background:#fff;' +
+      'box-shadow:0 24px 48px -24px rgba(6,21,28,.55)">' + items + '</div></details>';
+  }
+
+  function addToHeader() {
+    if (document.querySelector('header [data-otr-navdd]')) return;
+    var nav = document.querySelector('header nav[aria-label="ناوبری اصلی"]') ||
+              document.querySelector('header nav.top') ||
+              document.querySelector('header nav');
+    if (!nav) return;
+    var anchor = nav.querySelector('a[href="/immigration"]') || nav.querySelector('a[href="/articles"]');
+    var holder = document.createElement('span');
+    holder.innerHTML = dropdownHtml();
+    var node = holder.firstChild;
+    if (anchor && anchor.parentNode === nav) nav.insertBefore(node, anchor.nextSibling);
+    else nav.appendChild(node);
+  }
+
+  /* لینک «ابزارها» به‌صورت آیتم اصلی منوی بالا (کنار سایر لینک‌ها) */
+  function addTopLink() {
+    if (document.querySelector('header [data-otr-tools-top]')) return;
+    var nav = document.querySelector('header nav[aria-label="ناوبری اصلی"]') ||
+              document.querySelector('header nav.top') ||
+              document.querySelector('header nav');
+    if (!nav) return;
+    /* صفحه‌های استاتیک و صفحهٔ اصلی (React) منوی متفاوتی دارند؛ اولین لینک موجود
+       مبنا قرار می‌گیرد تا لینک ابزارها در هر دو جا کنار بقیه بنشیند. */
+    var ref = nav.querySelector('a[href="/immigration"]') ||
+              nav.querySelector('a[href="/austria"]') ||
+              nav.querySelector('a[href="/articles"]') ||
+              nav.querySelector('a[href="/after-arrival"]') ||
+              nav.querySelector('a[href="/news"]');
+    if (!ref) return;
+    var a = document.createElement('a');
+    a.href = '/tools';
+    a.setAttribute('data-otr-tools-top', '1');
+    a.className = ref.className;
+    a.textContent = 'ابزارها';
+    var here = location.pathname === '/tools' || location.pathname.indexOf('/tools/') === 0;
+    if (here) a.className += ' bg-slate-100 text-[#0b2933]';
+    else if (a.className.indexOf('text-[#0b2933]/80') === -1) a.className += ' text-[#0b2933]/80 hover:text-[#0b2933]';
+    /* درست پیش از منوی کشویی می‌نشیند تا در همان خوشهٔ لینک‌های دیده‌شدنی
+       بماند و در صفحه‌های شلوغ بیرون از کادر نیفتد. */
+    var dd = nav.querySelector('[data-otr-navdd]');
+    var anchor = dd || ref;
+    anchor.parentNode.insertBefore(a, anchor);
+  }
+
+  function addToFooter() {
+    if (document.querySelector('footer [data-otr-nav]')) return;
+    var footer = document.querySelector('footer');
+    if (!footer) return;
+    var nav = document.createElement('nav');
+    nav.setAttribute('data-otr-nav', '1');
+    nav.setAttribute('aria-label', 'صفحه‌های تخصصی مهاجرت');
+    nav.style.cssText = 'max-width:80rem;margin:26px auto 0;padding:16px 16px 0;' +
+      'border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:8px 18px;' +
+      'font-size:12px;font-weight:700;direction:rtl';
+    nav.innerHTML = LINKS.map(function (l) {
+      return '<a href="' + l[0] + '" style="color:#ffc45c;text-decoration:none">' + l[1] + '</a>';
+    }).join('');
+    var container = footer.querySelector(':scope > .mx-auto') ||
+                    footer.querySelector(':scope > div.relative') ||
+                    footer;
+    var copy = container.lastElementChild;
+    if (copy && container.children.length > 1) container.insertBefore(nav, copy);
+    else container.appendChild(nav);
+  }
+
+  var ICONS = [
+    '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5V5.5Z"></path><path d="M8 7h7"></path>',
+    '<rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h6"></path>',
+    '<path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z"></path><circle cx="12" cy="10" r="2.6"></circle>',
+    '<rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M8 3v4M16 3v4M3 11h18"></path>',
+    '<path d="M12 3v18M7 7h7a3 3 0 0 1 0 6H7h8"></path>',
+    '<path d="M14.7 6.3a4 4 0 0 0 5 5L21 21l-3-3-4.7-4.7a4 4 0 0 1-5-5l3.4 3.4 2-2-3.4-3.4a4 4 0 0 1 5 5Z"></path>'
+  ];
+  var ITEMS = [
+    ['/tools', 'جعبه‌ابزار اتریش', '۳۸ ماشین‌حساب و ابزار زندگی در اتریش'],
+    ['/immigration-glossary', 'واژه‌نامهٔ حقوقی', '۳۰ اصطلاح کلیدی مهاجرت اتریش'],
+    ['/immigration-tools', 'میز ابزار محاسباتی', 'حقوق، امتیاز RWR، تمکن و MA35'],
+    ['/immigration-cities', 'شهرها و خدمات', '۹ شهر، اداره‌ها و خدمات فارسی‌زبان'],
+    ['/immigration-calendar', 'تقویم تعطیلات ۲۰۲۶', '۱۳ تعطیلی رسمی و فایل ICS'],
+    ['/immigration-compare', 'مقایسهٔ ۱۲ مسیر', 'شرایط، زمان و هزینهٔ هر مسیر']
+  ];
+
+  function addToDrawer() {
+    var scroll = document.querySelector('.otr-mmenu__scroll');
+    var nav = document.querySelector('.otr-mmenu__nav');
+    var host = nav || scroll || document.querySelector('.otr-mmenu__panel');
+    if (!host) return;
+    var existing = document.querySelector('.otr-mmenu [data-otr-mm]');
+    if (existing) {
+      if (nav && existing.parentNode !== nav) nav.appendChild(existing);
+      return;
+    }
+    var chev = '<span class="otr-mmenu__chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+      'stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<path d="m9 6 6 6-6 6"></path></svg></span>';
+    var links = ITEMS.map(function (it, i) {
+      return '<a class="otr-mmenu__link" href="' + it[0] + '" data-otr-mmenu-link ' +
+        'data-otr-mmenu-search="' + it[1] + ' ' + it[2] + '">' +
+        '<span class="otr-mmenu__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+        'stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+        ICONS[i] + '</svg></span>' +
+        '<span class="otr-mmenu__txt"><b>' + it[1] + '</b><small>' + it[2] + '</small></span>' +
+        chev + '</a>';
+    }).join('');
+    var sec = document.createElement('details');
+    sec.className = 'otr-mmenu__group';
+    sec.setAttribute('data-otr-mm', '1');
+    sec.setAttribute('data-otr-mmenu-group', '1');
+    sec.innerHTML = '<summary class="otr-mmenu__group-head"><h2>مهاجرت تخصصی</h2>' +
+      '<span class="otr-mmenu__group-meta"><span class="otr-mmenu__group-count">۶</span>' +
+      '<span class="otr-mmenu__group-chev">' + chev + '</span></span></summary>' +
+      '<div class="otr-mmenu__links">' + links + '</div>';
+    host.appendChild(sec);
+  }
+
+  function run() {
+    addStyle();
+    addToHeader();
+    addTopLink();
+    addToFooter();
+    addToDrawer();
+  }
+
+  /* پیش‌تر هر ۷۰۰ میلی‌ثانیه تا ۱۶۸ ثانیه run() اجرا می‌شد و هر بار چندین
+     querySelector روی کل صفحه می‌زد. حالا فقط چند بار اولیه و سپس با
+     MutationObserver (با تأخیر ۳۰۰ میلی‌ثانیه) اجرا می‌شود. */
+  var tries = 0;
+  var timer = setInterval(function () {
+    run();
+    tries++;
+    if (tries >= 3) clearInterval(timer);
+  }, 900);
+
+  if (window.MutationObserver) {
+    var pending = false;
+    new MutationObserver(function () {
+      if (pending) return;
+      pending = true;
+      setTimeout(function () { pending = false; run(); }, 300);
+    }).observe(document.documentElement, { childList: true, subtree: true });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  else run();
+  window.addEventListener('load', run);
+  var push = history.pushState;
+  history.pushState = function () { var out = push.apply(this, arguments); setTimeout(run, 120); return out; };
+  window.addEventListener('popstate', function () { setTimeout(run, 120); });
+})();
+})();
+/* otrish-conversions-2026.js */
+;(function(){
+/* ردیابی تبدیل‌های اتریش‌نشین در GA4
+ *
+ * تا امروز GA4 فقط بازدید می‌شمارد و هیچ رویدادی ندارد؛ یعنی نمی‌شود فهمید
+ * کدام کلمه به تماس یا فرم می‌رسد. این فایل دو چیز را می‌فرستد:
+ *   contact_click  — کلیک روی تلفن، واتساپ، تلگرام یا ایمیل
+ *   generate_lead  — پاسخ موفق فرم‌های سایت (تماس، پس از ورود، نیازمندی)
+ *
+ * به gtag وابسته نیست: اگر gtag نباشد، رویداد در dataLayer می‌ماند.
+ */
+(function () {
+  if (window.__otrishConversions) return;
+  window.__otrishConversions = true;
+
+  var LEAD_ENDPOINTS = {
+    '/api/contact-message': 'contact_message',
+    '/api/after-arrival': 'after_arrival',
+    '/api/needs-listing': 'needs_listing',
+    '/api/requests': 'assessment'  /* فرم ارزیابی مسیر اقامت */
+  };
+
+  function send(name, params) {
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', name, params || {});
+      } else if (Array.isArray(window.dataLayer)) {
+        var payload = { event: name };
+        for (var key in params || {}) if (Object.prototype.hasOwnProperty.call(params, key)) payload[key] = params[key];
+        window.dataLayer.push(payload);
+      }
+    } catch (error) {
+      /* ردیابی هرگز نباید تجربهٔ کاربر را خراب کند */
+    }
+  }
+
+  function pathOf(url) {
+    try {
+      return new URL(url, window.location.origin).pathname;
+    } catch (error) {
+      return '';
+    }
+  }
+
+  document.addEventListener('click', function (event) {
+    var target = event.target;
+    var anchor = target && target.closest ? target.closest('a[href]') : null;
+    if (!anchor) return;
+    var href = anchor.getAttribute('href') || '';
+    var method = '';
+    if (/^tel:/i.test(href)) method = 'phone';
+    else if (/wa\.me|whatsapp/i.test(href)) method = 'whatsapp';
+    else if (/^mailto:/i.test(href)) method = 'email';
+    else if (/^https?:\/\/(www\.)?(t\.me|telegram)/i.test(href)) method = 'telegram';
+    if (!method) return;
+    send('contact_click', { method: method, page_path: window.location.pathname, link_url: href.slice(0, 120) });
+  }, true);
+
+  if (typeof window.fetch === 'function') {
+    var originalFetch = window.fetch;
+    window.fetch = function (input) {
+      var request = originalFetch.apply(this, arguments);
+      var url = typeof input === 'string' ? input : (input && input.url) || '';
+      var form = LEAD_ENDPOINTS[pathOf(url)];
+      if (form) {
+        request.then(function (response) {
+          if (response && response.ok) send('generate_lead', { form: form, page_path: window.location.pathname });
+        }).catch(function () {});
+      }
+      return request;
+    };
+  }
+
+  document.addEventListener('submit', function (event) {
+    var form = event.target;
+    if (!form || !form.getAttribute) return;
+    var name = LEAD_ENDPOINTS[pathOf(form.getAttribute('action') || '')];
+    if (name) send('lead_form_submit', { form: name, page_path: window.location.pathname });
+  }, true);
+})();
+})();
+/* otrish-instagram-hero-2026.js */
+;(function(){
+/* دکمهٔ بزرگ اینستاگرام در کادر تصویر Hero صفحهٔ اصلی.
+ * مقصد: https://www.instagram.com/otrish__iran/
+ * دکمه کنار دکمه‌های نوار زیر تصویر می‌نشیند؛ در موبایل یک ردیف کامل می‌گیرد. */
+(function () {
+  'use strict';
+
+  var HANDLE = 'otrish__iran';
+  var URL = 'https://www.instagram.com/' + HANDLE + '/';
+  var BTN_ID = 'otr-instagram-hero';
+  var STYLE_ID = 'otr-instagram-hero-style';
+
+  if (location.pathname !== '/' && location.pathname !== '/index.html') return;
+
+  var ICON =
+    '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+    '<rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>' +
+    '<path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>' +
+    '<line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>' +
+    '</svg>';
+
+  var CSS = [
+    '#' + BTN_ID + '{display:inline-flex;align-items:center;gap:10px;flex:0 0 auto;',
+    'border-radius:18px;padding:11px 22px;color:#fff;text-decoration:none;',
+    'background:linear-gradient(45deg,#f9ce34 0%,#ee2a7b 48%,#6228d7 100%);',
+    'box-shadow:0 10px 24px -10px rgba(238,42,123,.75);font-family:inherit;line-height:1.35;',
+    'transition:transform .15s ease,box-shadow .15s ease}',
+    '#' + BTN_ID + ':hover{transform:translateY(-1px) scale(1.02);box-shadow:0 14px 30px -10px rgba(98,40,215,.8)}',
+    '#' + BTN_ID + ':focus-visible{outline:3px solid #ffc45c;outline-offset:2px}',
+    '#' + BTN_ID + ' .otr-ig-icon{display:grid;place-items:center;width:38px;height:38px;',
+    'border-radius:12px;background:rgba(255,255,255,.2);flex:0 0 auto}',
+    '#' + BTN_ID + ' .otr-ig-title{display:block;font-size:14px;font-weight:800}',
+    '#' + BTN_ID + ' .otr-ig-handle{display:block;font-size:16px;font-weight:900;letter-spacing:.02em}',
+    '@media(max-width:767px){#' + BTN_ID + '{flex:1 1 100%;justify-content:center;padding:12px 16px;border-radius:16px}',
+    '#' + BTN_ID + ' .otr-ig-title{font-size:12px}',
+    '#' + BTN_ID + ' .otr-ig-handle{font-size:15px}}'
+  ].join('');
+
+  function ensureStyle() {
+    if (document.getElementById(STYLE_ID)) return;
+    var style = document.createElement('style');
+    style.id = STYLE_ID;
+    style.textContent = CSS;
+    (document.head || document.documentElement).appendChild(style);
+  }
+
+  function build() {
+    var a = document.createElement('a');
+    a.id = BTN_ID;
+    a.href = URL;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.setAttribute('aria-label', 'اینستاگرام اتریش‌نشین — @' + HANDLE);
+    a.dataset.otrInstagram = '1';
+    a.innerHTML =
+      '<span class="otr-ig-icon">' + ICON + '</span>' +
+      '<span><span class="otr-ig-title">اینستاگرام اتریش‌نشین</span>' +
+      '<span class="otr-ig-handle" dir="ltr">@' + HANDLE + '</span></span>';
+    return a;
+  }
+
+  function inject() {
+    if (document.getElementById(BTN_ID)) return true;
+
+    var img = document.querySelector('img[src*="home-hero-2026-otrish-iran"]');
+    if (!img) return false;
+
+    var card = img.closest('div.rounded-3xl');
+    if (!card) return false;
+
+    var actions = card.lastElementChild && card.lastElementChild.lastElementChild;
+    if (!actions || !actions.querySelector('a,button')) return false;
+
+    ensureStyle();
+    actions.appendChild(build());
+    return true;
+  }
+
+  inject();
+
+  /* صفحهٔ اصلی با React ساخته می‌شود؛ تا ۲۰ ثانیه اگر دکمه پاک شد دوباره درج می‌شود. */
+  var observer = new MutationObserver(function () {
+    if (document.getElementById(BTN_ID)) return;
+    inject();
+  });
+  observer.observe(document.documentElement, { childList: true, subtree: true });
+  window.setTimeout(function () { observer.disconnect(); }, 20000);
+})();
+})();
+/* otrish-tools-mobile-2026.js */
+;(function(){
+/* در موبایل، دکمه‌های بالای هیرو (محاسبه‌گر حقوق و تمکن، پایشگر MA35 و نامه‌نگار،
+ * شروع ارزیابی هوشمند) و کارت‌های ابزار زیر آن در یک شبکهٔ دوستونهٔ پیوسته و بدون
+ * فاصله قرار می‌گیرند. صفحه‌های تکراری از کارت‌های زیر حذف شده‌اند و در نتیجه
+ * ۱۰ دکمه در ۵ ردیف بدون فاصله نمایش داده می‌شود. استایل شبکه در خود HTML
+ * صفحهٔ اصلی (index.html) تعریف شده و این اسکریپت فقط کلاس‌های لازم را به
+ * بخش‌های ساخته‌شده توسط React اضافه یا در دسکتاپ حذف می‌کند.
+ *
+ * نکتهٔ سرعت: تبدیل باید پیش از نخستین رنگ‌آمیزی همان بخش انجام شود، وگرنه
+ * کاربر یک جهش چیدمان (CLS) می‌بیند؛ برای همین از MutationObserver استفاده
+ * می‌شود که پیش از نقاشی همان فریم اجرا می‌شود. */
+(function () {
+  'use strict';
+
+  if (location.pathname !== '/' && location.pathname !== '/index.html') return;
+
+  var MOBILE = '(max-width: 767px)';
+  var FULL_LABEL = '۱۲ ابزار هوشمند — به چپ و راست بکشید';
+  var SHORT_LABEL = '۱۲ ابزار هوشمند';
+  var CLASS = 'otr-tools-stack';
+  var COLS_CLASS = 'otr-hero-cols';
+  var ACT_CLASS = 'otr-hero-actions';
+  var LABEL_CLASS = 'otr-hero-label';
+
+  function findParts() {
+    var span = null;
+    var spans = document.querySelectorAll('span');
+    for (var i = 0; i < spans.length; i++) {
+      var s = spans[i];
+      if (s.children.length) continue;
+      var t = (s.textContent || '').trim();
+      if (t === FULL_LABEL || t === SHORT_LABEL) { span = s; break; }
+    }
+    if (!span) return null;
+    var row = span.parentElement;
+    var col = row && row.parentElement;
+    var slider = col && col.querySelector(':scope > .mobile-swipe-slider');
+    if (!slider || slider.children.length < 7) return null;
+    var cols = col.parentElement;
+    var left = cols && cols.children[0];
+    var act = left && (left.querySelector(':scope > div.mt-6') || left.lastElementChild);
+    if (!act || act.tagName !== 'DIV') return null;
+    return { span: span, row: row, slider: slider, cols: cols, act: act };
+  }
+
+  function hideArrows(row) {
+    var buttons = row.querySelectorAll('button');
+    for (var i = 0; i < buttons.length; i++) {
+      if (buttons[i].style.display !== 'none') buttons[i].style.display = 'none';
+    }
+  }
+
+  function showArrows(row) {
+    var buttons = row.querySelectorAll('button');
+    for (var i = 0; i < buttons.length; i++) {
+      if (buttons[i].style.display === 'none') buttons[i].style.removeProperty('display');
+    }
+  }
+
+  var cached = null;
+
+  function apply() {
+    var parts = cached && cached.slider.isConnected ? cached : findParts();
+    if (!parts) { cached = null; return false; }
+    cached = parts;
+    var mobile = window.matchMedia(MOBILE).matches;
+
+    if (mobile) {
+      parts.cols.classList.add(COLS_CLASS);
+      parts.act.classList.add(ACT_CLASS);
+      parts.row.classList.add(LABEL_CLASS);
+      parts.slider.classList.add(CLASS);
+      if (parts.span.textContent !== SHORT_LABEL) parts.span.textContent = SHORT_LABEL;
+      hideArrows(parts.row);
+    } else {
+      parts.cols.classList.remove(COLS_CLASS);
+      parts.act.classList.remove(ACT_CLASS);
+      parts.row.classList.remove(LABEL_CLASS);
+      parts.slider.classList.remove(CLASS);
+      if (parts.span.textContent !== FULL_LABEL) parts.span.textContent = FULL_LABEL;
+      showArrows(parts.row);
+    }
+    return true;
+  }
+
+  apply();
+
+  var queued = false;
+  function schedule() {
+    if (queued) return;
+    queued = true;
+    window.requestAnimationFrame(function () {
+      queued = false;
+      apply();
+    });
+  }
+
+  if ('MutationObserver' in window) {
+    var mo = new MutationObserver(schedule);
+    mo.observe(document.documentElement, { childList: true, subtree: true });
+    setTimeout(function () { mo.disconnect(); }, 15000);
+  }
+
+  var tries = 0;
+  var timer = window.setInterval(function () {
+    if (apply() || ++tries >= 12) window.clearInterval(timer);
+  }, 1000);
+
+  var mq = window.matchMedia(MOBILE);
+  var onChange = function () { apply(); };
+  if (mq.addEventListener) mq.addEventListener('change', onChange);
+  else if (mq.addListener) mq.addListener(onChange);
+})();
+})();

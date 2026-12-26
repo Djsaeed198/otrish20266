@@ -1,0 +1,193 @@
+/* ==========================================================================
+   مینیمال‌سازی بخش «چک‌لیست ورود به اتریش و فرهنگ اصطلاحات وینی»
+   فقط روی #life-checklist اثر می‌گذارد؛ ساختار و رفتار اپ دست‌نخورده می‌ماند.
+   ========================================================================== */
+
+#life-checklist {
+  padding-block: 64px;
+}
+
+#life-checklist > div {
+  max-width: 1180px;
+}
+
+/* سرتیتر: کوچک‌تر، آرام‌تر، بدون رنگ تزئینی */
+#life-checklist > div > div:first-child > p {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #93a1a4;
+}
+
+#life-checklist > div > div:first-child > h2 {
+  margin-top: 8px;
+  font-size: clamp(21px, 2.4vw, 26px);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  color: #0f2b30;
+}
+
+/* کارت‌های تصویری: کادر نازک، بدون سایه، تصویر کم‌رنگ‌تر */
+#life-checklist article {
+  border: 1px solid #ece9e2 !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+  transition: border-color 0.2s ease;
+}
+
+#life-checklist article:hover {
+  border-color: #d8d3c9 !important;
+}
+
+#life-checklist article > div:first-child {
+  aspect-ratio: 16 / 9 !important;
+  background: #f4f2ee !important;
+}
+
+#life-checklist article img {
+  filter: saturate(0.72);
+}
+
+#life-checklist article > div:last-child {
+  padding: 15px 16px 17px !important;
+}
+
+#life-checklist article > div:last-child > p {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  color: #8b999c !important;
+}
+
+#life-checklist article > div:last-child > h3 {
+  margin-top: 6px !important;
+  font-size: 14px !important;
+  line-height: 1.65 !important;
+  font-weight: 700 !important;
+}
+
+#life-checklist article > div:last-child > p:last-child {
+  margin-top: 8px !important;
+  font-size: 11.5px !important;
+  line-height: 1.95 !important;
+  color: #75848a !important;
+}
+
+/* پنل‌های چک‌لیست و واژه‌نامه */
+#life-checklist .rounded-3xl {
+  border: 1px solid #ece9e2 !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+#life-checklist .rounded-3xl.p-6 {
+  padding: 22px 20px !important;
+}
+
+/* آیتم‌های چک‌لیست: فقط خط نازک جداکننده */
+#life-checklist button[class*="rounded-2xl"] {
+  background: transparent !important;
+  border: 0 !important;
+  border-top: 1px solid #f1eee8 !important;
+  border-radius: 0 !important;
+  padding: 13px 2px !important;
+}
+
+#life-checklist .space-y-3 > button[class*="rounded-2xl"]:first-child {
+  border-top: 0 !important;
+}
+
+#life-checklist button[class*="rounded-2xl"]:hover {
+  background: #fbfaf7 !important;
+}
+
+/* نوار پیشرفت: خط نازک */
+#life-checklist div[class*="h-2.5"] {
+  height: 3px !important;
+  border-radius: 0 !important;
+  background: #f1eee8 !important;
+}
+
+/* دکمهٔ بازنشانی: لینک ساده */
+#life-checklist button[class*="gap-1"][class*="rounded-xl"] {
+  border: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+  color: #8b999c !important;
+  font-weight: 600 !important;
+}
+
+#life-checklist button[class*="gap-1"][class*="rounded-xl"]:hover {
+  color: #0f2b30 !important;
+}
+
+/* واژه‌نامه: جستجوی زیرخطی */
+#life-checklist input {
+  border: 0 !important;
+  border-bottom: 1px solid #e7e3db !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  padding: 7px 30px 7px 0 !important;
+}
+
+/* تب‌های دسته‌بندی: متن ساده با زیرخط فعال */
+#life-checklist div[class*="rounded-xl"][class*="bg-slate-100"] {
+  background: transparent !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  gap: 18px !important;
+  border-bottom: 1px solid #f1eee8;
+}
+
+#life-checklist div[class*="rounded-xl"][class*="bg-slate-100"] > button {
+  background: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 1px 9px !important;
+  color: #8b999c !important;
+  font-weight: 600 !important;
+}
+
+#life-checklist div[class*="rounded-xl"][class*="bg-slate-100"] > button[class*="bg-white"] {
+  color: #0f2b30 !important;
+  box-shadow: inset 0 -2px 0 #0f2b30 !important;
+}
+
+/* ردیف‌های واژه‌نامه */
+#life-checklist div[class*="rounded-2xl"] {
+  border: 0 !important;
+  border-top: 1px solid #f1eee8 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  padding: 12px 0 !important;
+}
+
+#life-checklist div[class*="rounded-2xl"]:first-child {
+  border-top: 0 !important;
+}
+
+/* جعبهٔ آیکن: حذف پس‌زمینهٔ رنگی */
+#life-checklist div[class*="e6f4f8"] {
+  background: transparent !important;
+  border-radius: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  place-items: start !important;
+  color: #a6b2b5 !important;
+}
+
+/* فلش‌های اسلایدر موبایل */
+#life-checklist button[aria-label="اسلاید قبلی"],
+#life-checklist button[aria-label="اسلاید بعدی"] {
+  width: 38px !important;
+  height: 38px !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* دو ستون با ارتفاع طبیعی خودشان (بدون کشیدگی) */
+#life-checklist div[class*="lg:grid-cols-12"] {
+  align-items: start;
+}

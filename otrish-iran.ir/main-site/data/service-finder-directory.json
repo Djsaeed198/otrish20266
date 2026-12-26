@@ -1,0 +1,4805 @@
+{
+  "generatedAt": "2026-12-20T23:54:47.193Z",
+  "note": "فهرست واقعی برگرفته از دایرکتوری نیازمندی‌های اتریش‌نشین؛ فقط رکوردهای دارای شمارهٔ تماس و نشانی. پیش از مراجعه، اطلاعات را با تماس تأیید کنید.",
+  "total": 228,
+  "byCategory": {
+    "doctor": 90,
+    "service": 57,
+    "translator": 2,
+    "restaurant": 50,
+    "grocery": 29
+  },
+  "byCity": {
+    "innsbruck": 6,
+    "wien": 200,
+    "salzburg": 6,
+    "other": 8,
+    "graz": 5,
+    "klagenfurt": 1,
+    "linz": 2
+  },
+  "items": [
+    {
+      "id": "nd-1",
+      "name": "Dr. med. dent. Mehdi Salar Zadeh",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "innsbruck",
+      "cityName": "اینسبروک (Innsbruck)",
+      "address": "Maria-Theresien-Straße, Innenstadt، 6020، Innsbruck",
+      "phone": "0512583483",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 104,
+        "y": 229
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-2",
+      "name": "Schlüsseldienst Wien",
+      "specialty": "قفل و کلید",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "165 Favoritenstraße، 1100، Wien",
+      "phone": "0660 838 99 77",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 129
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-3",
+      "name": "Akademie Connecta Cultura",
+      "specialty": "انجمن",
+      "category": "service",
+      "cityId": "salzburg",
+      "cityName": "زالتسبورگ (Salzburg)",
+      "address": "16 Karschweg، 5020، Salzburg",
+      "phone": "+436645222187",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 227,
+        "y": 170
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-4",
+      "name": "Übersetzungsbüro Shahbaz Jalali",
+      "specialty": "ترجمه",
+      "category": "translator",
+      "cityId": "salzburg",
+      "cityName": "زالتسبورگ (Salzburg)",
+      "address": "16 Karschweg، 5020، Salzburg",
+      "phone": "00436645222187",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 227,
+        "y": 170
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-5",
+      "name": "BigBox Fastfood",
+      "specialty": "فست‌فود",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Heiligenstädter Straße, KG Heiligenstadt, Döbling، 1190، Wien",
+      "phone": "004366499802000",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 119
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-6",
+      "name": "Ordination Dr. Sanati",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Mahlerstraße 7/34, 1010, Wien (Privat)، 1010، Wien",
+      "phone": "+43 (0)676 400 400 2",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-7",
+      "name": "Farzad Forghani-Arani",
+      "specialty": "ترجمه",
+      "category": "translator",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "51 Neubaugasse، 1070، Wien",
+      "phone": "+4315220226",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-8",
+      "name": "Digikraft",
+      "specialty": "گرافیک و تبلیغات",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "1A Laimäckergasse، 1100، Wien",
+      "phone": "00436767404414",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 128
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-9",
+      "name": "Sahebjamei Niloofar",
+      "specialty": "بیمه",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "21 Untere Donaustraße، 1020، Wien",
+      "phone": "004366478004800",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-10",
+      "name": "Dr. Majlesi Samira",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "6-8 Burggasse، 1070، Wien",
+      "phone": "0043 1 523 2199",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-11",
+      "name": "VisionArt Optik Walizadeh Arash",
+      "specialty": "عینک‌سازی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "4 Führichgasse، 1010، Wien",
+      "phone": "00436769120052",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-12",
+      "name": "Aschiane Wien 50+",
+      "specialty": "انجمن",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "8 Stiftgasse، 1070، Wien",
+      "phone": "004369919266832",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-13",
+      "name": "mondaratelier e. U. (Ziviltechniker/in)",
+      "specialty": "ساختمان و بازسازی",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Wien und Niederösterreich، 1180، Wien",
+      "phone": "004367767705398",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 422,
+        "y": 182
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-14",
+      "name": "Aariomarkt",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "43 Hernalser Gürtel، 1170، Wien",
+      "phone": "00436767042993",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-15",
+      "name": "Dr. Mahmoud Omid",
+      "specialty": "دندان‌پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "3 Adolf-Schmidl-Gasse، 1200، Wien",
+      "phone": "004313322591",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-16",
+      "name": "Dr. Siamak Alizadeh (Smile Aesthetics)",
+      "specialty": "دندان‌پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Führichgasse 2/4, Kärntner Viertel, Innere Stadt، 1010، Wien",
+      "phone": "004315122952",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-17",
+      "name": "Niki Markt 22",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "11 Tokiostraße، 1220، Wien",
+      "phone": "004319924006",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 472,
+        "y": 120
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-18",
+      "name": "Niki Markt 20",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "14 Burghardtgasse، 1200، Wien",
+      "phone": "004319924006",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-19",
+      "name": "Dr. Ramzi Sayegh",
+      "specialty": "چشم‌پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "5-11 Lenkgasse، 1220، Wien",
+      "phone": "00436605118119",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 473,
+        "y": 120
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-20",
+      "name": "Augenzentrum Gersthof",
+      "specialty": "چشم‌پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "63 Gersthofer Straße، 1180، Wien",
+      "phone": "+43 1 47051520",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-21",
+      "name": "Baran Markt",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "42 Neubaugürtel، 1070، Wien",
+      "phone": "004368181167784",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-22",
+      "name": "Dr. Ashkan Noorian",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "7 Kurt-Tichy-Gasse، 1100، Wien",
+      "phone": "+4313940113",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 132
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-23",
+      "name": "Hami Solidaritätsverein",
+      "specialty": "انجمن",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Schmidgunstgasse، 1110، Wien",
+      "phone": "069917993344",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 475,
+        "y": 130
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-24",
+      "name": "Deutsche Sprache verfeinern",
+      "specialty": "کلاس زبان و آلمانی",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Alois-Mock-Gasse, KG Heiligenstadt, Döbling، 1190، Wien",
+      "phone": "00436505676959",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 120
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-25",
+      "name": "Termeh Wien",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "139 Grinzinger Straße، 1190، Döbling",
+      "phone": "004313777771",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 119
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-26",
+      "name": "Azita Salon",
+      "specialty": "آرایشگاه و گریم",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "72 Margaretengürtel، 1050، Wien",
+      "phone": "004369917178171",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 128
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-27",
+      "name": "Mosalanejad Farshad",
+      "specialty": "بیمه",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "33-5 Hütteldorfer Straße, Feilplatz, KG Breitensee، 1140، Penzing",
+      "phone": "004367761965004",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 463,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-28",
+      "name": "Bagheri Soheila MA",
+      "specialty": "روان‌شناسی و روان‌پزشکی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Schüttaustraße, KG Kaisermühlen, Donaustadt 68/1A، 1220، Wien",
+      "phone": "00436769682910",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 472,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-29",
+      "name": "Dr. Liwani Abdolsamad",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "salzburg",
+      "cityName": "زالتسبورگ (Salzburg)",
+      "address": "148 Münchner Bundesstraße، 5020، Salzburg",
+      "phone": "0043662433108",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 221,
+        "y": 166
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-30",
+      "name": "Dr. Talebzadeh M. Reza",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "salzburg",
+      "cityName": "زالتسبورگ (Salzburg)",
+      "address": "22 Imbergstraße، 5020، Salzburg",
+      "phone": "0043662648181",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 225,
+        "y": 170
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-31",
+      "name": "Dr. Enayati Sahba",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "other",
+      "cityName": "ولس (Wels)",
+      "address": "65 Salzburger Straße، 4600، Wels",
+      "phone": "0043650-3693692",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 295,
+        "y": 130
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-32",
+      "name": "Dr. Ghaffari Shahbaz",
+      "specialty": "جراحی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "39 Währinger Straße، 1090، Wien",
+      "phone": "004313588340",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-33",
+      "name": "Restaurant Lecker",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "198 Schönbrunner Straße، 1120، Wien",
+      "phone": "00436764585578",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-34",
+      "name": "Niarran",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "23-25 Döblinger Hauptstraße، 1190، Wien",
+      "phone": "00436641529885",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 121
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-35",
+      "name": "Shakhenabat",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "10a Jörgerstraße, KG Währing, Währing، 1180، Wien",
+      "phone": "004319226262",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-36",
+      "name": "Sahara Markt",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "7 Sachsenplatz، 1200، Wien",
+      "phone": "004313333639",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-37",
+      "name": "Nima Markt",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "135 Gumpendorfer Straße، 1060، Wien",
+      "phone": "004314304357",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-38",
+      "name": "Raman Markt",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "131-133 Lerchenfelder Straße، 1070، Wien",
+      "phone": "004366565266000",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-39",
+      "name": "Niki Markt",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "176 Gudrunstraße، 1100، Wien",
+      "phone": "004319924006",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 128
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-40",
+      "name": "Housing Austria",
+      "specialty": "خوابگاه دانشجویی",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "1 Opernring، 1010، Wien",
+      "phone": "00436648753708",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-41",
+      "name": "Parvin Etesami",
+      "specialty": "مدرسهٔ فارسی",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "68 Wiedner Gürtel، 1040، Wien",
+      "phone": "+43 699-19228410",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-42",
+      "name": "Nonahalan",
+      "specialty": "مدرسهٔ فارسی",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "7 Hintere Zollamtsstraße، 1030، Wien",
+      "phone": "0043069919520188",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-43",
+      "name": "Mandana Alavi-kia",
+      "specialty": "هنرمند",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "85-89 Lerchenfelder Straße، 1070، Wien",
+      "phone": "+43 699 19568956",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-44",
+      "name": "Nariman Hodjati",
+      "specialty": "هنرمند",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "1 Anton-von-Webern-Platz، 1030، Wien",
+      "phone": "004369919568957",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-45",
+      "name": "Dr. Ilbeygui Ramin",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "other",
+      "cityName": "فراونکیرشن (Frauenkirchen)",
+      "address": "6 Hauptstraße، 7132، Frauenkirchen",
+      "phone": "0043217221954",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 508,
+        "y": 166
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-46",
+      "name": "Dr. Ramezani Fard Roya",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Gersthofer Straße, Neu-Gersthof, KG Gersthof, Währing 63، 1180، Wien",
+      "phone": "004314705152",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 121
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-47",
+      "name": "Dr. Ghazanfari-Sawadkuhi Nosratollah",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "3/8/5, Ocwirkgasse, KG Großjedlersdorf I, Floridsdorf، 1210، Wien",
+      "phone": "+43 1 290 64 44",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 471,
+        "y": 116
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-48",
+      "name": "Dr. Haghi Bagher",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "15/1/3, Hernalser Hauptstraße, KG Hernals, Hernals، 1170، Wien",
+      "phone": "+43 1 405 33 44",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 464,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-49",
+      "name": "Dr. Mohammadi Parviz",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "145/2, Ottakringer Straße, KG Ottakring, Ottakring، 1160، Wien",
+      "phone": "+43 1 485 77 18",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 463,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-50",
+      "name": "Dr. Mojahed Mahshid",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "4/R11, Quellenplatz, Sonnwendviertel, KG Favoriten, Favoriten، 1100، Wien",
+      "phone": "+43 1 600 79 31",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-51",
+      "name": "Dr. Zahra Barzegar",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Lorystraße 52/2/6، 1110، Wien",
+      "phone": "00436608666134",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 471,
+        "y": 128
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-52",
+      "name": "Dr. Mansour Tajalli",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "15 Schwendergasse، 1150، Wien",
+      "phone": "+43 1 892 02 21",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-53",
+      "name": "Dr. Jangi Akhondi",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "214 Speisinger Straße، 1130، Wien",
+      "phone": "+43 1 8873800",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 461,
+        "y": 130
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-54",
+      "name": "Dr. Yasdan Honarwash",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "11/23 Getreidemarkt, Untere Windmühle, KG Mariahilf, Mariahilf، 1060، Wien",
+      "phone": "+43 1 58 78 300",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-55",
+      "name": "Dr. Alireza Oveisi",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "6 Hofmannsthalgasse، 1030، Wien",
+      "phone": "+43 1 799 94 60",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 470,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-56",
+      "name": "Dr. Moustafa Mohamad",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "21 Absberggasse، 1100، Wien",
+      "phone": "+43 1 6042264",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 128
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-57",
+      "name": "Dr. Kourosh Khosravi",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Wagramer Straße, KG Kagran, Donaustadt، 1220، Wien",
+      "phone": "+43 1 202 51 51",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 475,
+        "y": 117
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-58",
+      "name": "Dr. Davoudi Mehrdad",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "125B Thaliastraße، 1160، Wien",
+      "phone": "+43 1 486 24 21",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 464,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-59",
+      "name": "Dr. Ahmadzadehfar Hossein",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "62 Stadlauer Straße، 1220، Wien",
+      "phone": "+43 2162 69 032",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 474,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-60",
+      "name": "Dr. Allahyari Houchang",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "4A Beethovengang، 1190، Wien",
+      "phone": "+43 1 545 33 04",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 119
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-61",
+      "name": "Dr. Taghian-Djalilian Fatemeh",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "126 Auhofstraße، 1130، Wien",
+      "phone": "+43 677 62 08 95 12",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 461,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-62",
+      "name": "Dr. Shoghinia MSc. Elham",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "44 Murlingengasse، 1120، Wien",
+      "phone": "+43 664 3712177",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 128
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-63",
+      "name": "Dr. Maryam Rodjuei",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Neuwaldegger Straße, 2، 1170، Wien",
+      "phone": "00436503562260",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 461,
+        "y": 121
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-64",
+      "name": "Dr. Ali Saalabian Kuzbari – Zentrum",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "2-4 Seitzergasse، 1010، Wien",
+      "phone": "+43 1 4061121-551",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-65",
+      "name": "Dr. Sheriat Moharery Mohammad Jafar",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "219 Brünner Straße، 1210، Wien",
+      "phone": "+43 1 294 38 99",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 471,
+        "y": 115
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-66",
+      "name": "OA.Dr.med.univ. Alireza Arjomandi",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "54 Ottakringer Straße، 1170، Wien",
+      "phone": "004319053555",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-67",
+      "name": "Dr. Radjaby-Rasset Modjtaba",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "31/1/3 Krottenbachstraße، 1190، Wien",
+      "phone": "+43 1 3682198",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 464,
+        "y": 121
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-68",
+      "name": "Dr. Amighi Huschang",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "41 Weidmanngasse، 1170، Wien",
+      "phone": "+43 1 406 08 86",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-69",
+      "name": "Dr. Zamani Omid",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "181 Quellenstraße، 1100، Wien",
+      "phone": "00436607104441",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 128
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-70",
+      "name": "Dr. Roschan Said",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "8/1/4 Favoritenstraße, Schaumburgergrund, KG Wieden, Wieden، 1040، Wien",
+      "phone": "+43 1 5058040",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 130
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-71",
+      "name": "Dr. Zangeneh Massoud",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "15 Pelikangasse، 1090، Wien",
+      "phone": "+43 1 401807010",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-72",
+      "name": "Dr. Mehrabi Mohammad Reza",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "9 Einsiedlerplatz، 1050، Wien",
+      "phone": "+43 1 920 32 59",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-73",
+      "name": "Dr. Baghestanian Mehrdad",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "15 Pelikangasse، 1090، Wien",
+      "phone": "+43 1 40180 1550",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-74",
+      "name": "Dr. Etemad Mehrdad",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "86 Maroltingergasse، 1160، Wien",
+      "phone": "+43 650 655 50 30",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 463,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-75",
+      "name": "Dr. Etemad Mehrdad",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "other",
+      "cityName": "زیرسدورف (Ziersdorf)",
+      "address": "5/3/1 Wiener Straße, Ziersdorf، 3710، Gemeinde Ziersdorf",
+      "phone": "+43 650 655 50 30 und +43 699 1958 6655",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 436,
+        "y": 89
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-76",
+      "name": "Dr. Keschavarz Bahareh",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "102 Wagramer Straße، 1220، Wien",
+      "phone": "+43 1 202 65 00",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 473,
+        "y": 120
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-77",
+      "name": "Dr. Moradi Shabnam",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "other",
+      "cityName": "زانکت پولتن (St. Pölten)",
+      "address": "47 Kranzbichlerstraße, Teufelhof، 3100، Gemeinde St. Pölten",
+      "phone": "+43 2742 783 58",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 413,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-78",
+      "name": "Dr. Hamzavi Sasan",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "1 Alfred-Adler-Straße، 1100، Wien",
+      "phone": "004313940101",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-79",
+      "name": "Dr. Ahmadi Sassan",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "4 Friedmanngasse، 1160، Wien",
+      "phone": "004314057423",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-80",
+      "name": "Dr. Hachemian Abbas",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "other",
+      "cityName": "شوخات (Schwechat)",
+      "address": "9 Brauhausstraße، 2320، Gemeinde Schwechat",
+      "phone": "+43 1 707 12 22",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 475,
+        "y": 132
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-81",
+      "name": "Dr. Tonninger-Bahadori Katayoun",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "13-15 Schloßhofer Straße، 1210، Wien",
+      "phone": "+43 1 890 56 72",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 470,
+        "y": 119
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-82",
+      "name": "Medicum Zentrum Dr. Salehi Behrooz",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "3 Fanny-Mintz-Gasse، 1020، Wien",
+      "phone": "004312123005",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 470,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-83",
+      "name": "Dr. Haslinger-Akramian Jinus",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "89 Esslinger Hauptstraße، 1220، Wien",
+      "phone": "+43 1 47 95 380",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 479,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-84",
+      "name": "Dr. Abadi Ahmad",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "133-135 Wiedner Hauptstraße، 1050، Wien",
+      "phone": "+43 1 54 52 151",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-85",
+      "name": "Dr. Ansari Shahrezaei Siamak",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "41 Jacquingasse، 1030، Wien",
+      "phone": "+43 1 890 61 48",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-86",
+      "name": "Dr. Mastan Atousa",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "4 Siebenbürgerstraße, KG Kagran, Donaustadt، 1220، Wien",
+      "phone": "+43 1 202 58 88",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 473,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-87",
+      "name": "Dr. Kamaleyan – Schmied Naghme",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "2/1/2-3 Schenkendorfgasse، 1210، Wien",
+      "phone": "004312584124",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 471,
+        "y": 119
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-88",
+      "name": "Dr. Hosseininejad Anahita",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "31 Floridusgasse، 1210، Wien",
+      "phone": "+43 1 2707696",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 471,
+        "y": 120
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-89",
+      "name": "Dr. Nayeb-Hashem Hassan",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "107-113 Leopoldauer Straße، 1210، Wien",
+      "phone": "+43 1 259 60 88 01, +43 1 259 60 98",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 471,
+        "y": 119
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-90",
+      "name": "Dr. Messner-Taheramouz Fatemeh",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "56-60 Ruthnergasse، 1210، Wien",
+      "phone": "+43 1 292 14 08",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 471,
+        "y": 117
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-91",
+      "name": "Dr. Mehrabian Asghar",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "16-20 Forsthausgasse، 1200، Wien",
+      "phone": "+43 1 333 13 10 & +43 699 100 00 191",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 120
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-92",
+      "name": "Dr. Ehsani Naghmeh",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "16-22 Hütteldorfer Straße، 1150، Wien",
+      "phone": "+43 1 982 52 41",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-93",
+      "name": "Dr. Asadian Feridoun",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "7 Friesgasse، 1150، Wien",
+      "phone": "+43 1 8936780",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-94",
+      "name": "Dr. Schirasi-Fard Hamid",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "30-32 Simmeringer Hauptstraße، 1110، Wien",
+      "phone": "+43 1 749 09 90",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 470,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-95",
+      "name": "Dr. Manavi Ahmad",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "11 Erlachplatz، 1100، Wien",
+      "phone": "+43 1 604 24 50",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 128
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-96",
+      "name": "Dr. Nourian Noushin",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "39 Oberlaaer Straße، 1100، Wien",
+      "phone": "+43 1 6893335",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 470,
+        "y": 132
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-97",
+      "name": "Dr. Yamuti Huschang",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Eisenstadtplatz 7، 1100، Wien",
+      "phone": "+43 1 604 23 24",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 129
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-98",
+      "name": "Dr. Kraus Shole",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "67 Schottenfeldgasse، 1070، Wien",
+      "phone": "+43 1 523 79 34",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-99",
+      "name": "Dr. Rassoulian Rahman",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "221/5 Vorgartenstraße, Lassallestraße, Stuwerviertel, KG Leopoldstadt, Leopoldstadt، 1020، Wien",
+      "phone": "+43 1 7297709",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-100",
+      "name": "Dr. Mobarhan Narges",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "51/4 Ausstellungsstraße, Leopoldstadt, KG Leopoldstadt, Leopoldstadt، 1020، Wien",
+      "phone": "+43 1 729 79 86",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 470,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-101",
+      "name": "Dr. Assadi Mohammad",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "3 Lessinggasse، 1020، Wien",
+      "phone": "+43 1 216 40 38",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-102",
+      "name": "Dr. Nasirian Minoo",
+      "specialty": "پزشک",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "41 Ketzergasse، 1230، Wien",
+      "phone": "004316981101",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 464,
+        "y": 134
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-103",
+      "name": "Dr. Nasirian Minoo",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "41 Ketzergasse، 1230، Wien",
+      "phone": "004316981101",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 464,
+        "y": 134
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-104",
+      "name": "Dr. Faraydooni Niloofar",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "27 Rennbahnweg، 1220، Wien",
+      "phone": "+43 1 974 88 71",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 474,
+        "y": 119
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-105",
+      "name": "Dr. Rahimi Minoo und Dr. Al-Shakarchi OG Alaa",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "27 Rennbahnweg، 1220، Wien",
+      "phone": "+43 1 2598201",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 474,
+        "y": 119
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-106",
+      "name": "Dr. Hariri Firozeh",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "14/3/15 Siemensstraße، 1210، Wien",
+      "phone": "004312927300",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 471,
+        "y": 117
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-107",
+      "name": "Dr. Babanejad Gohar",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "6 Rosasgasse، 1120، Wien",
+      "phone": "004318131416",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-108",
+      "name": "Dr. Ghasemi Khatereh",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "10 Gellertplatz، 1100، Wien",
+      "phone": "004316024530",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 128
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-109",
+      "name": "Dr. ZARZA Jaleh",
+      "specialty": "پزشک عمومی",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "1-5 Sankt-Johann-Gasse، 1050، Wien",
+      "phone": "004315444995 und 00436645278288",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-110",
+      "name": "GIF – Gesellschaft unabhängiger Iranischer Frauen",
+      "specialty": "انجمن",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "68 Wiedner Gürtel، 1040، Wien",
+      "phone": "+43 0699 10469278",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-111",
+      "name": "Beratungs­stelle für Frauen",
+      "specialty": "انجمن",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "53 Vivenotgasse، 1120، Wien",
+      "phone": "+43 1 512 38 39",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 128
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-112",
+      "name": "Autonome Österreichische Frauenhäuser (AÖF)",
+      "specialty": "انجمن",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "10 Bacherplatz، 1050، Wien",
+      "phone": "+43 1 544 08 20",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-113",
+      "name": "Avicenna",
+      "specialty": "انجمن",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "8 Goldschlagstraße، 1150، Wien",
+      "phone": "+43 660 25 25 313",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-114",
+      "name": "Iranische Kulturgemeinde",
+      "specialty": "انجمن",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "5-9 Bindergasse، 1090، Wien",
+      "phone": "+43 1 3105461",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-115",
+      "name": "Fadak",
+      "specialty": "قنادی",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "36 Othmargasse، 1200، Wien",
+      "phone": "004319582150",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-116",
+      "name": "Apameh",
+      "specialty": "قنادی",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "3 Jörgerstraße، 1170، Wien",
+      "phone": "+43 1 4114142",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-117",
+      "name": "Favorito",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "40 Linzer Straße، 1140، Wien",
+      "phone": "+43 1 7864602, +43 6991 1093947",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 463,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-118",
+      "name": "Danube Immobilien",
+      "specialty": "املاک",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "1 Prechtlgasse، 1090، Alsergrund",
+      "phone": "004319203235",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-119",
+      "name": "Ing. Arian Ramin",
+      "specialty": "املاک",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Kagran, Siebeckstraße, KG Kagran, Donaustadt، 1220، Wien",
+      "phone": "+43 (0) 699 195 88 049",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 472,
+        "y": 121
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-120",
+      "name": "Andreas",
+      "specialty": "هتل و پانسیون",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "11 Schlösselgasse، 1080، Wien",
+      "phone": "+43 1 405 34 88",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-121",
+      "name": "Pars Financial Services",
+      "specialty": "صرافی",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "45 Seidengasse، 1070، Wien",
+      "phone": "+ 43 (1) 890 90 77",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-122",
+      "name": "Printeam",
+      "specialty": "چاپ",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "141-143 Wiedner Hauptstraße، 1050، Wien",
+      "phone": "004319200146",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-123",
+      "name": "Eurowerbung Werbeagentur",
+      "specialty": "گرافیک و تبلیغات",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "51-59 Wehlistraße، 1200، Wien",
+      "phone": "00436769176024",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 121
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-124",
+      "name": "Shahin Sahebkar",
+      "specialty": "بیمه",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "142-150/3 Simmeringer Hauptstraße، 1110، Wien",
+      "phone": "+43 (0) 699 11 71 56 73",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 472,
+        "y": 129
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-125",
+      "name": "Farda Versicherung und Finanzierung",
+      "specialty": "بیمه",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "7 Pezzlgasse، 1170، Wien",
+      "phone": "+43 (0) 699 100 60 663",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-126",
+      "name": "Diamant Schönheitssalon",
+      "specialty": "آرایشگاه و گریم",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "59-61 Gumpendorfer Straße، 1060، Wien",
+      "phone": "+43 1 58 70 118",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-127",
+      "name": "Salon Bahar",
+      "specialty": "آرایشگاه و گریم",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "5 Leitgebgasse، 1050، Wien",
+      "phone": "+43 1 5482636",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-128",
+      "name": "Sascha",
+      "specialty": "آرایشگاه و گریم",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "10 Operngasse، 1010، Wien",
+      "phone": "+43 676 9205253",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-129",
+      "name": "Vienna Hair Style",
+      "specialty": "آرایشگاه و گریم",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "18 Ennsgasse، 1020، Wien",
+      "phone": "+43 1 729 31 62",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 470,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-130",
+      "name": "Kristall-Saal",
+      "specialty": "سالن مراسم",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "18 Niedermoserstraße، 1220، Wien",
+      "phone": "+43 650 377 99 90",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 475,
+        "y": 118
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-131",
+      "name": "Goodfriends",
+      "specialty": "چاپ",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "1A Canovagasse, Kärntner Viertel, KG Innere Stadt, Innere Stadt، 1010، Wien",
+      "phone": "+43 1 3195953",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-132",
+      "name": "Safran",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "2 Canisiusgasse، 1090، Wien",
+      "phone": "004319225710",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-133",
+      "name": "Andish",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "6 Redtenbachergasse، 1160، Wien",
+      "phone": "+43 1 8908380",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 464,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-134",
+      "name": "Kardamom",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "3-4 Schwedenplatz، 1010، Wien",
+      "phone": "0699 11929658",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-135",
+      "name": "Ava",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "1 Meidlinger Hauptstraße، 1120، Wien",
+      "phone": "+43 699 111 377 23",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-136",
+      "name": "KOOK",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "74 Brunnengasse، 1160، Wien",
+      "phone": "+43 664 943 55 55",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-137",
+      "name": "Pars",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "148 Lerchenfelder Straße، 1080، Wien",
+      "phone": "+43 1 4058245",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-138",
+      "name": "Kolbe Graz",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "graz",
+      "cityName": "گراتس (Graz)",
+      "address": "102 Keplerstraße، 8020، Graz",
+      "phone": "+43 6765058636",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 398,
+        "y": 250
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-139",
+      "name": "Kolbe",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "42 Burggasse، 1070، Wien",
+      "phone": "+43 1 5263937",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-140",
+      "name": "Jas",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "8A Brückengasse، 1060، Wien",
+      "phone": "+43 1 59 55 520",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-141",
+      "name": "Cortez",
+      "specialty": "بار",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "42 Linke Wienzeile، 1060، Wien",
+      "phone": "+43 1 5850984",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-142",
+      "name": "Satchmo",
+      "specialty": "بار",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "17 Salesianergasse، 1030، Wien",
+      "phone": "+43 699 101 88 494",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-143",
+      "name": "Prego",
+      "specialty": "پیتزا",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "43 Taborstraße، 1020، Wien",
+      "phone": "+43 1 2163089",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-144",
+      "name": "Caspian",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "18 Zieglergasse، 1070، Wien",
+      "phone": "+43 1 523 82 58",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-145",
+      "name": "Nayeb",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "22 Gumpendorfer Straße، 1060، Wien",
+      "phone": "+43 1 208 70 99",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-146",
+      "name": "Hatam",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "64 Währinger Straße، 1090، Wien",
+      "phone": "004313109450",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-147",
+      "name": "Hafes",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "98 Kaiserstraße، 1070، Wien",
+      "phone": "+43 1 52 39 936",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-148",
+      "name": "Akramian – Arani",
+      "specialty": "ساختمان و بازسازی",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "30 Schulgasse، 1180، Wien",
+      "phone": "+43 1 405 82 22",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-149",
+      "name": "Ing. Malekzadeh",
+      "specialty": "ساختمان و بازسازی",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "49 Schanzstraße، 1140، Wien",
+      "phone": "+43 1 923 26 25",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 464,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-150",
+      "name": "Noei",
+      "specialty": "ساختمان و بازسازی",
+      "category": "service",
+      "cityId": "salzburg",
+      "cityName": "زالتسبورگ (Salzburg)",
+      "address": "35C Firmianstraße، 5020، Salzburg",
+      "phone": "+ 43 664 5266075",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 223,
+        "y": 171
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-151",
+      "name": "Makamhane",
+      "specialty": "کلاس زبان و آلمانی",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "1 Anton-von-Webern-Platz، 1030، Wien",
+      "phone": "+43 650 50 99 294",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-152",
+      "name": "Fallah Guitar",
+      "specialty": "آموزش موسیقی",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "8 Rennweg، 1030، Wien",
+      "phone": "+43 660 489 13 23",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-153",
+      "name": "Ardeshir Gitarrenunterricht",
+      "specialty": "آموزش موسیقی",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "8 Rennweg، 1030، Wien",
+      "phone": "+43 6991 332 557 0",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-154",
+      "name": "Dr. Engelhart",
+      "specialty": "کلاس زبان و آلمانی",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "68 Wiedner Gürtel، 1040، Wien",
+      "phone": "+43 1 720 52 85",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-155",
+      "name": "Saten-Co – Mani Tech",
+      "specialty": "کامپیوتر و اینترنت",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "4 Hasnerstraße، 1160، Wien",
+      "phone": "+4369911551122",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-156",
+      "name": "ESSI",
+      "specialty": "خودرو",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "129 Breitenfurter Straße, KG Atzgersdorf, Liesing، 1230، Wien",
+      "phone": "+431 8044489",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 463,
+        "y": 131
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-157",
+      "name": "Rekord",
+      "specialty": "خودرو",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "20 Zehenthofgasse، 1190، Wien",
+      "phone": "+43 1 3202561",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 120
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-158",
+      "name": "Alis",
+      "specialty": "خودرو",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "3 Paltramplatz، 1100، Wien",
+      "phone": "+43 699 11188923",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 129
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-159",
+      "name": "Alberto",
+      "specialty": "خودرو",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "34 Breitenfurter Straße، 1120، Wien",
+      "phone": "+43 1 8040034",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 464,
+        "y": 129
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-160",
+      "name": "Happy Car",
+      "specialty": "خودرو",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "64 Brünner Straße، 1210، Wien",
+      "phone": "+73 1 271 29 70",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 470,
+        "y": 118
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-161",
+      "name": "webdesign firma",
+      "specialty": "گرافیک و تبلیغات",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Kärntner Ring, Kärntner Viertel, Katastralgemeinde Innere Stadt, Innere Stadt، 1010، Wien",
+      "phone": "00436602020030",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-162",
+      "name": "Mousavi",
+      "specialty": "ساختمان و بازسازی",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "15 Gertrudplatz, Währinger Cottage, KG Währing, Währing، 1180، Wien",
+      "phone": "+43 660 6162179",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-163",
+      "name": "Sahara",
+      "specialty": "کافه رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "5 Babenbergerstraße، 1010، Wien",
+      "phone": "+43 676 37 43 206",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-164",
+      "name": "Mariahilf",
+      "specialty": "هتل و پانسیون",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "49 Mariahilfer Straße، 1060، Wien",
+      "phone": "+43 1 5861781",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-165",
+      "name": "Alla Lenz",
+      "specialty": "هتل و پانسیون",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "3-5 Halbgasse، 1070، Wien",
+      "phone": "+43 1 523 69 89-0",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-166",
+      "name": "Vera Pension",
+      "specialty": "هتل و پانسیون",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "18 Alser Straße، 1090، Wien",
+      "phone": "+43 1 406 25 95",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-167",
+      "name": "Haydn",
+      "specialty": "هتل و پانسیون",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "57-59 Mariahilfer Straße، 1060، Wien",
+      "phone": "+43 1 587 44 14 0",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-168",
+      "name": "Danube GmbH",
+      "specialty": "تأسیسات ساختمان",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "1 Prechtlgasse، 1090، Alsergrund",
+      "phone": "004319203235",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-169",
+      "name": "رستوران هزار و یک شب",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Jörgerstraße 50، 1170، وین",
+      "phone": "+43 676 4828769",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-170",
+      "name": "Afghan Supermarket",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "other",
+      "cityName": "زانکت پولتن (St. Pölten)",
+      "address": "Bahnhofplatz 14، 3100، زانکت پولتن",
+      "phone": "+43 660 5555999",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 413,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-171",
+      "name": "Afghanisch-Orientalische Lebensmittel",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "other",
+      "cityName": "فلدکیرش (Feldkirch)",
+      "address": "Neustadt 2، 6800، فلدکیرش",
+      "phone": "+43 660 7190526",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 30,
+        "y": 232
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-172",
+      "name": "رستوران آپادانا",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Hamburgerstraße 1، 1050، وین",
+      "phone": "+43 1 587 24 31",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-173",
+      "name": "Ali & Baba Restaurant",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Arndtstraße 24، 1120، وین",
+      "phone": "+43 1 2388900",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-174",
+      "name": "نان شیرینی آپامه",
+      "specialty": "قنادی",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Jörgerstraße 3، 1170، وین",
+      "phone": "+43 1 411 41 42",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-175",
+      "name": "Aria Persisches Restaurant",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "graz",
+      "cityName": "گراتس (Graz)",
+      "address": "Schönaugasse 3، 8010، گراتس",
+      "phone": "+43 676 7386371",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 400,
+        "y": 251
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-176",
+      "name": "Ariana Afghanisches Restaurant",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "innsbruck",
+      "cityName": "اینسبروک (Innsbruck)",
+      "address": "Andreas-Hofer-Straße 47، 6020، اینسبروک",
+      "phone": "+43 512 890495",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 104,
+        "y": 230
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-177",
+      "name": "Ario",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Hernalser Gürtel 43، 1170، وین",
+      "phone": "+43 676 7042993",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-178",
+      "name": "رستوران آوا",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Meidlinger Hauptstraße 1، 1120، وین",
+      "phone": "+43 1 81 50 540",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-179",
+      "name": "AUTO ALBERTO WERKSTATT",
+      "specialty": "تعمیرگاه خودرو",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Breitenfurterstrasse 34، 1120، وین",
+      "phone": "+43 665 653 11 160",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 464,
+        "y": 129
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-180",
+      "name": "Azadi Supermarkt",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "innsbruck",
+      "cityName": "اینسبروک (Innsbruck)",
+      "address": "Sterzingerstraße 8a، 6020، اینسبروک",
+      "phone": "+43 677 63340773",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 104,
+        "y": 229
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-181",
+      "name": "Baran Markt",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Neubaugürtel 42، 1070، وین",
+      "phone": "+43 681 81167784",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-182",
+      "name": "Café-Restaurant Shiraz",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Blindengasse 16، 1080، وین",
+      "phone": "+43 670 7008777",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-183",
+      "name": "Band Amir",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Simmeringer Hauptstraße 385، 1110، وین",
+      "phone": "+43 677 61778028",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 473,
+        "y": 131
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-184",
+      "name": "رستوران کاسپین",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Zieglergasse 18، 1070، وین",
+      "phone": "+43 1 523 82 58",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-185",
+      "name": "Fadak",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Othmargasse 36، 1200، وین",
+      "phone": "+43 1 9582150",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-186",
+      "name": "دکتر گوهر بابانژاد",
+      "specialty": "پزشک و درمان",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Rosasgasse 6، 1120، وین",
+      "phone": "+43 1 813 14 16",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-187",
+      "name": "رستوران حافظ",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Kaiserstraße 98، 1070، وین",
+      "phone": "+43 1 52 39 936",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-188",
+      "name": "Fereshteh Restaurant",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Leopoldauer Straße 164، 1210، وین",
+      "phone": "+43 1 2571399",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 472,
+        "y": 118
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-189",
+      "name": "دکتر فیروزه حریری",
+      "specialty": "پزشک و درمان",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Siemenstraße 14/3/15، 1210، وین",
+      "phone": "+43 1 292 73 00",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": null,
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-190",
+      "name": "رستوران حاتم",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Währinger Straße 64، 1090، وین",
+      "phone": "+43 1 310 9450",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-191",
+      "name": "Isstgah",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "innsbruck",
+      "cityName": "اینسبروک (Innsbruck)",
+      "address": "Leopoldstraße 42، 6020، اینسبروک",
+      "phone": "+43 664 1652442",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 104,
+        "y": 230
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-192",
+      "name": "دکتر ژاله زرزا",
+      "specialty": "پزشک و درمان",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Sankt-Johann-Gasse 1-5، 1050، وین",
+      "phone": "+43 1 54 44 995",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 127
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-193",
+      "name": "رستوران یاس",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Brückengasse 8A، 1060، وین",
+      "phone": "+43 1 59 555 20",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-194",
+      "name": "Kabul Markt",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Burggasse 122، 1070، وین",
+      "phone": "+43 660 4848233",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-195",
+      "name": "Karim Supermarkt",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "graz",
+      "cityName": "گراتس (Graz)",
+      "address": "Lendplatz 24، 8020، گراتس",
+      "phone": "+43 681 84392930",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 399,
+        "y": 250
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-196",
+      "name": "دکتر خاطره قاسمی",
+      "specialty": "پزشک و درمان",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Gellertplatz 10/3، 1100، وین",
+      "phone": "+43 1 602 45 30",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 128
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-197",
+      "name": "رستوران کلبه",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Burggasse 42، 1070، وین",
+      "phone": "+43 1 526 39 37",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-198",
+      "name": "KOOK persisches Restaurant",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Brunnengasse 74، 1160، وین",
+      "phone": "+43 1 4023236",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 465,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-199",
+      "name": "Maman Paz",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Billrothstraße 18/3، 1190، وین",
+      "phone": "+43 1 9419092",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 121
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-200",
+      "name": "مانی تکنیک",
+      "specialty": "اینترنت و مخابرات",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Hasnerstraße 4/7، 1160، وین",
+      "phone": "+43 699 1155 1122",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 464,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-201",
+      "name": "دکترمینو نصیریان",
+      "specialty": "پزشک و درمان",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Ketzergasse 41/1/2، 1230، وین",
+      "phone": "+43 1 698 11 01",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 464,
+        "y": 134
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-202",
+      "name": "دکتر مینو رحیمی",
+      "specialty": "پزشک و درمان",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Rennbahnweg 27/7/5، 1220، وین",
+      "phone": "+43 1 2598201",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": null,
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-203",
+      "name": "شرکت حمل ونقل مرادیان",
+      "specialty": "خدمات حمل‌و‌نقل",
+      "category": "service",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "وین",
+      "phone": "+43 688 601 22333",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-204",
+      "name": "دکتر نرگس مبرهن",
+      "specialty": "پزشک و درمان",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Ausstellungsstraße 51/4، 1020، وین",
+      "phone": "+43 1 729 79 86",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-205",
+      "name": "Niki Markt",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Gudrunstraße 176، 1100، وین",
+      "phone": "+43 1 9201322",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 128
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-206",
+      "name": "Niarran",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Döblinger Hauptstraße 23-25، 1190، وین",
+      "phone": "+43 664 1529885",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 121
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-207",
+      "name": "Niki Markt 20",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Burghardtgasse 14، 1200، وین",
+      "phone": "+43 1 9924006",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-208",
+      "name": "دکتر نیلوفر فریدونی",
+      "specialty": "پزشک و درمان",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Rennbahnweg 27/13/4، 1220، وین",
+      "phone": "+43 1 974 88 71",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 326,
+        "y": 142
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-209",
+      "name": "دکتر نوشین نوریان",
+      "specialty": "پزشک و درمان",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Oberlaaerstraße 39/2/3، 1100، وین",
+      "phone": "+43 1 6893335",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 132
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-210",
+      "name": "Onay Supermarkt",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "innsbruck",
+      "cityName": "اینسبروک (Innsbruck)",
+      "address": "Südtiroler Platz 1، 6020، اینسبروک",
+      "phone": "+43 512 319438",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 104,
+        "y": 229
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-211",
+      "name": "Orient Tandoor Brot",
+      "specialty": "قنادی",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Viktor-Adler-Markt Stand 14، 1100، وین",
+      "phone": "+43 660 4827208",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 468,
+        "y": 128
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-212",
+      "name": "Pamir Market",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "graz",
+      "cityName": "گراتس (Graz)",
+      "address": "Schönaugasse 11، 8010، گراتس",
+      "phone": "+43 676 4532571",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 400,
+        "y": 251
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-213",
+      "name": "رستوران پارس",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Lerchenfelder Straße 148، 1080، وین",
+      "phone": "+43 1 405 82 45",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-214",
+      "name": "رستوران پاسارگاد",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Paltaufgasse 1b، 1160، وین",
+      "phone": "+43 1 493 02 65",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 463,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-215",
+      "name": "دکتر رحمان رسولیان",
+      "specialty": "پزشک و درمان",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Vorgartenstraße 221، 1020، وین",
+      "phone": "+43 1 729 77 09",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 471,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-216",
+      "name": "Raman Markt",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Lerchenfelder Straße 131-133، 1070، وین",
+      "phone": "+43 665 65266000",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-217",
+      "name": "S.K.B Persische Restaurant",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "klagenfurt",
+      "cityName": "کلاگنفورت (Klagenfurt)",
+      "address": "St. Veiter Straße 107، 9020، کلاگنفورت",
+      "phone": "+43 664 5139149",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 317,
+        "y": 298
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-218",
+      "name": "Safran (Innsbruck)",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "innsbruck",
+      "cityName": "اینسبروک (Innsbruck)",
+      "address": "Karmelitergasse 6b، 6020، اینسبروک",
+      "phone": "+43 660 6900747",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 104,
+        "y": 229
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-219",
+      "name": "Safran Vienna",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Nußdorfer Straße 49، 1090، وین",
+      "phone": "+43 1 9225710",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 467,
+        "y": 122
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-220",
+      "name": "Santoor",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Florianigasse 20، 1080، وین",
+      "phone": "+43 660 6033333",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 124
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-221",
+      "name": "Schadzi Café",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "linz",
+      "cityName": "لینتس (Linz)",
+      "address": "Mozartstraße 19، 4020، لینتس",
+      "phone": "+43 660 4387081",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 316,
+        "y": 114
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-222",
+      "name": "Shaker Café",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "salzburg",
+      "cityName": "زالتسبورگ (Salzburg)",
+      "address": "Rainerstraße 24، 5020، زالتسبورگ",
+      "phone": "+43 664 1448890",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 224,
+        "y": 169
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-223",
+      "name": "Shakhenabat",
+      "specialty": "سوپرمارکت",
+      "category": "grocery",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Jörgerstraße 10a، 1180، وین",
+      "phone": "+43 1 9226262",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 123
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-224",
+      "name": "Shiraz Restaurant",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "other",
+      "cityName": "تسل ام زه (Zell am See)",
+      "address": "Brucker Bundesstraße 96، 5700، تسل ام زه",
+      "phone": "+43 676 5660188",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 206,
+        "y": 224
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-225",
+      "name": "دکتر شعله کراوس – بنان",
+      "specialty": "پزشک و درمان",
+      "category": "doctor",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Schottenfeldgasse 67/12، 1070، وین",
+      "phone": "+43 1 523 79 34",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 466,
+        "y": 126
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-226",
+      "name": "Toranj",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "wien",
+      "cityName": "وین (Wien)",
+      "address": "Ungargasse 6، 1030، وین",
+      "phone": "+43 1 9978097",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 469,
+        "y": 125
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-227",
+      "name": "Yosef Café & Restaurant",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "linz",
+      "cityName": "لینتس (Linz)",
+      "address": "Langgasse 6، 4020، لینتس",
+      "phone": "+43 732 777629",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 316,
+        "y": 114
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    },
+    {
+      "id": "nd-228",
+      "name": "Zimt Persisches Restaurant",
+      "specialty": "رستوران",
+      "category": "restaurant",
+      "cityId": "graz",
+      "cityName": "گراتس (Graz)",
+      "address": "Jakoministraße 19، 8010، گراتس",
+      "phone": "+43 660 4277422",
+      "insuranceOrNote": "ثبت‌شده در دایرکتوری نیازمندی‌های فارسی‌زبانان",
+      "languages": [
+        "فارسی"
+      ],
+      "hours": "برای ساعات کاری تماس بگیرید",
+      "coords": {
+        "x": 400,
+        "y": 251
+      },
+      "acceptsOnline": false,
+      "verificationBadge": "فهرست دایرکتوری؛ پیش از مراجعه تأیید کنید"
+    }
+  ]
+}

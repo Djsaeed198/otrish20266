@@ -1,0 +1,637 @@
+/* ==========================================================================
+   اتریش‌نشین — بازطراحی صفحهٔ /immigration و بخش «مقایسهٔ قوانین ۲۰۲۶»
+   همهٔ قواعد بازطراحی زیر html.otr-imm-2026 محدود شده‌اند تا صفحه‌های دیگر
+   سایت دست‌نخورده بمانند; آن کلاس را فقط اسکریپت همین صفحه اضافه می‌کند.
+   ========================================================================== */
+
+html.otr-imm-2026 {
+  --oim-ink: #0b2933;
+  --oim-ink-2: #144f62;
+  --oim-red: #b3122c;
+  --oim-gold: #c9922f;
+  --oim-paper: #f7f2e7;
+  --oim-line: rgba(11, 41, 51, 0.1);
+  scroll-behavior: smooth;
+}
+
+html.otr-imm-2026 body {
+  background: #f4efe4;
+}
+
+html.otr-imm-2026 #root .min-h-screen {
+  background:
+    radial-gradient(120% 60% at 100% 0%, rgba(201, 146, 47, 0.1) 0%, rgba(201, 146, 47, 0) 55%),
+    radial-gradient(90% 50% at 0% 12%, rgba(20, 79, 98, 0.09) 0%, rgba(20, 79, 98, 0) 60%),
+    linear-gradient(180deg, #f8f3e9 0%, #f2f5f4 46%, #f7f2e7 100%);
+  color: var(--oim-ink);
+}
+
+/* هدر شیشه‌ای گرم */
+html.otr-imm-2026 #root header.sticky {
+  background: rgba(255, 252, 246, 0.9);
+  border-bottom-color: rgba(11, 41, 51, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+html.otr-imm-2026 main {
+  padding-bottom: 4px;
+}
+
+/* کارت‌های اصلی صفحه: گوشه‌های نرم‌تر، سایهٔ گرم و عمیق‌تر */
+html.otr-imm-2026 main section {
+  border-radius: 28px;
+  border-color: var(--oim-line);
+  box-shadow: 0 34px 70px -58px rgba(6, 21, 28, 0.6);
+  background-clip: padding-box;
+}
+
+html.otr-imm-2026 main section[data-otr-sec="hero"] {
+  background:
+    radial-gradient(90% 120% at 100% 0%, rgba(201, 146, 47, 0.16) 0%, rgba(201, 146, 47, 0) 58%),
+    radial-gradient(80% 120% at 0% 100%, rgba(20, 79, 98, 0.12) 0%, rgba(20, 79, 98, 0) 60%),
+    #fffdf8;
+  border-color: rgba(11, 41, 51, 0.12);
+}
+
+/* نوار ابزار چسبیده به هدر */
+html.otr-imm-2026 main [class*="sticky"][class*="border-b"] {
+  background: rgba(255, 252, 246, 0.94);
+  border-color: rgba(11, 41, 51, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+/* تیترها */
+html.otr-imm-2026 #root h1 {
+  font-size: clamp(1.55rem, 3.4vw, 2.5rem);
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  font-weight: 900;
+  color: #08222b;
+}
+
+html.otr-imm-2026 main section h2 {
+  position: relative;
+  padding-right: 14px;
+  letter-spacing: -0.005em;
+}
+
+html.otr-imm-2026 main section h2::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0.28em;
+  bottom: 0.28em;
+  width: 4px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--oim-red), var(--oim-gold));
+}
+
+html.otr-imm-2026 main section h3 {
+  letter-spacing: -0.005em;
+}
+
+/* جدول مقایسهٔ بالای صفحه */
+html.otr-imm-2026 main section[data-otr-sec="table"] table {
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+html.otr-imm-2026 main section table thead {
+  background: linear-gradient(100deg, #08222b 0%, #144f62 100%) !important;
+}
+
+html.otr-imm-2026 main section table thead th {
+  letter-spacing: 0.01em;
+}
+
+html.otr-imm-2026 main section table tbody tr:nth-child(even) {
+  background: #faf7ef;
+}
+
+html.otr-imm-2026 main section table tbody tr {
+  transition: background-color 0.18s ease;
+}
+
+html.otr-imm-2026 main section table tbody tr:hover {
+  background: #eef5f3;
+}
+
+/* کارت‌های مسیرهای اقامت */
+html.otr-imm-2026 main [data-otr-sec="routes"] article {
+  border-radius: 26px;
+  box-shadow: 0 26px 56px -44px rgba(6, 21, 28, 0.7);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+html.otr-imm-2026 main [data-otr-sec="routes"] article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 40px 70px -46px rgba(6, 21, 28, 0.75);
+}
+
+html.otr-imm-2026 main [data-otr-sec="routes"] article img {
+  transition: transform 0.5s ease;
+}
+
+html.otr-imm-2026 main [data-otr-sec="routes"] article:hover img {
+  transform: scale(1.045);
+}
+
+/* دکمه‌های صفحه هم‌رنگ پالت تازه */
+html.otr-imm-2026 main .bg-\[\#0b2933\] {
+  background-color: #0b2933;
+}
+
+/* ==========================================================================
+   بخش تازهٔ پایین صفحه: مقایسهٔ قوانین اقامت و کار اتریش ۲۰۲۶
+   ========================================================================== */
+
+.oim26 {
+  position: relative;
+  margin-top: 28px;
+  padding: 30px 22px 34px;
+  border-radius: 30px;
+  border: 1px solid rgba(11, 41, 51, 0.12);
+  background:
+    radial-gradient(100% 80% at 0% 0%, rgba(20, 79, 98, 0.1) 0%, rgba(20, 79, 98, 0) 55%),
+    radial-gradient(100% 90% at 100% 100%, rgba(201, 146, 47, 0.16) 0%, rgba(201, 146, 47, 0) 60%),
+    linear-gradient(180deg, #fffdf8, #fbf6ec);
+  box-shadow: 0 40px 80px -60px rgba(6, 21, 28, 0.65);
+  scroll-margin-top: 90px;
+}
+
+@media (min-width: 640px) {
+  .oim26 { padding: 40px 34px 44px; }
+}
+
+.oim26__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(179, 18, 44, 0.22);
+  background: rgba(179, 18, 44, 0.06);
+  color: var(--oim-red);
+  font-size: 11.5px;
+  font-weight: 900;
+}
+
+.oim26__eyebrow::before {
+  content: "🇦🇹";
+  font-size: 13px;
+}
+
+.oim26 h2 {
+  margin: 12px 0 0;
+  font-size: clamp(1.35rem, 2.6vw, 1.95rem);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  color: #08222b;
+}
+
+.oim26__lead {
+  margin: 12px 0 0;
+  max-width: 78ch;
+  font-size: 13.5px;
+  line-height: 2.05;
+  color: #33474f;
+}
+
+.oim26__sources {
+  margin: 14px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.oim26__source {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(11, 41, 51, 0.12);
+  background: #fff;
+  color: #144f62;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.oim26__source:hover {
+  border-color: rgba(20, 79, 98, 0.4);
+  background: #eef5f3;
+}
+
+.oim26__grid {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 640px) {
+  .oim26__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1024px) {
+  .oim26__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.oim26-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 24px;
+  border: 1px solid rgba(11, 41, 51, 0.1);
+  background: #fff;
+  box-shadow: 0 22px 50px -42px rgba(6, 21, 28, 0.7);
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.oim26-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(20, 79, 98, 0.35);
+  box-shadow: 0 38px 66px -44px rgba(6, 21, 28, 0.8);
+}
+
+.oim26-card__media {
+  position: relative;
+  margin: 0;
+  height: 150px;
+  overflow: hidden;
+}
+
+.oim26-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.oim26-card:hover .oim26-card__media img {
+  transform: scale(1.06);
+}
+
+.oim26-card__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(6, 21, 28, 0.1) 0%, rgba(6, 21, 28, 0.72) 100%);
+}
+
+.oim26-card__num {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  min-width: 30px;
+  height: 30px;
+  padding: 0 8px;
+  border-radius: 9px;
+  background: rgba(255, 253, 248, 0.94);
+  color: #08222b;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.oim26-card__tag {
+  position: absolute;
+  bottom: 10px;
+  right: 12px;
+  left: 12px;
+  z-index: 2;
+  color: #ffe9bd;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.oim26-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 16px 18px;
+}
+
+.oim26-card h3 {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 900;
+  line-height: 1.7;
+  color: #08222b;
+}
+
+.oim26-card__de {
+  display: block;
+  margin-top: 2px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 10px;
+  font-weight: 600;
+  color: #7a8b93;
+  direction: ltr;
+  text-align: right;
+}
+
+.oim26-card__text {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.95;
+  color: #3b5057;
+}
+
+.oim26-card__facts {
+  margin: 2px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.oim26-card__facts li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 9px;
+  border-radius: 9px;
+  background: #f6f3ea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.oim26-card__facts b {
+  color: #144f62;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.oim26-card__facts span {
+  color: #3b5057;
+  font-weight: 700;
+  text-align: left;
+}
+
+.oim26-card__note {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px dashed rgba(179, 18, 44, 0.28);
+  background: rgba(179, 18, 44, 0.04);
+  font-size: 11px;
+  line-height: 1.85;
+  color: #6b1b2a;
+}
+
+.oim26-card__actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding-top: 6px;
+}
+
+.oim26-card__actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 10px;
+  border-radius: 9px;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  border: 1px solid rgba(11, 41, 51, 0.14);
+  color: #144f62;
+  background: #fff;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.oim26-card__actions a:hover {
+  background: #eef5f3;
+  border-color: rgba(20, 79, 98, 0.4);
+}
+
+.oim26-card__actions a.is-primary {
+  border-color: #0b2933;
+  background: #0b2933;
+  color: #fff;
+}
+
+.oim26-card__actions a.is-primary:hover {
+  background: #144f62;
+}
+
+/* جدول جمع‌بندی */
+.oim26__summary {
+  margin-top: 26px;
+  padding: 18px;
+  border-radius: 22px;
+  border: 1px solid rgba(11, 41, 51, 0.12);
+  background: #fffdf8;
+}
+
+@media (min-width: 640px) {
+  .oim26__summary { padding: 22px; }
+}
+
+.oim26__summary h3 {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 900;
+  color: #08222b;
+}
+
+.oim26__tablewrap {
+  overflow-x: auto;
+  border-radius: 16px;
+  border: 1px solid rgba(11, 41, 51, 0.1);
+}
+
+.oim26__table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  text-align: right;
+  font-size: 11.5px;
+}
+
+.oim26__table thead {
+  background: linear-gradient(100deg, #08222b 0%, #144f62 100%);
+  color: #fff;
+}
+
+.oim26__table th {
+  padding: 11px 12px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.oim26__table td {
+  padding: 10px 12px;
+  color: #3b5057;
+  font-weight: 600;
+  line-height: 1.8;
+  border-top: 1px solid rgba(11, 41, 51, 0.08);
+}
+
+.oim26__table tbody tr {
+  background: #fff;
+}
+
+.oim26__table tbody tr:nth-child(even) {
+  background: #faf7ef;
+}
+
+.oim26__table tbody tr:hover {
+  background: #eef5f3;
+}
+
+.oim26__table td:first-child {
+  color: #08222b;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.oim26__foot {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(201, 146, 47, 0.35);
+  background: rgba(201, 146, 47, 0.08);
+  font-size: 11.5px;
+  line-height: 1.95;
+  color: #5b451e;
+}
+
+.oim26__foot a {
+  color: #144f62;
+  font-weight: 900;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.oim26__more {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.oim26__more a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 13px;
+  border-radius: 11px;
+  border: 1px solid rgba(11, 41, 51, 0.14);
+  background: #fff;
+  color: #144f62;
+  font-size: 11.5px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.oim26__more a:hover {
+  background: #eef5f3;
+  border-color: rgba(20, 79, 98, 0.4);
+}
+
+/* احترام به کاربرانی که حرکت کمتر می‌خواهند */
+@media (prefers-reduced-motion: reduce) {
+  html.otr-imm-2026 main [data-otr-sec="routes"] article,
+  html.otr-imm-2026 main [data-otr-sec="routes"] article img,
+  .oim26-card,
+  .oim26-card__media img {
+    transition: none !important;
+  }
+  .oim26-card:hover,
+  html.otr-imm-2026 main [data-otr-sec="routes"] article:hover {
+    transform: none;
+  }
+}
+
+/* ==========================================================================
+   بخش‌هایی که به صفحه‌های مستقل منتقل شده‌اند: پنهان‌سازی در /immigration
+   ========================================================================== */
+.oim26-hidden { display: none !important; }
+
+.oim26-hub__grid {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 700px) {
+  .oim26-hub__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.oim26-link {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(11, 41, 51, 0.12);
+  background: #fff;
+  text-decoration: none;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+  box-shadow: 0 20px 44px -42px rgba(6, 21, 28, 0.7);
+}
+
+.oim26-link:hover {
+  transform: translateY(-3px);
+  border-color: rgba(20, 79, 98, 0.38);
+  box-shadow: 0 30px 60px -44px rgba(6, 21, 28, 0.8);
+}
+
+.oim26-link__icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #0b2933;
+  color: #ffd88a;
+  font-size: 17px;
+}
+
+.oim26-link__thumb {
+  display: grid;
+  place-items: center;
+  flex: 0 0 84px;
+  width: 84px;
+  height: 64px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #0b2933;
+  color: #ffd88a;
+  font-size: 17px;
+}
+
+.oim26-link__thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.oim26-link__body { display: flex; flex-direction: column; gap: 4px; }
+.oim26-link__body strong { font-size: 12.5px; font-weight: 900; color: #08222b; line-height: 1.7; }
+.oim26-link__body span { font-size: 11.5px; line-height: 1.9; color: #3b5057; }
+.oim26-link__arrow { margin-inline-start: auto; align-self: center; color: #144f62; font-weight: 900; }
+
+@media (prefers-reduced-motion: reduce) {
+  .oim26-link { transition: none; }
+  .oim26-link:hover { transform: none; }
+}
+
+/* وقتی کارت همسایه در یک گرید پنهان می‌شود، کارت باقی‌مانده تمام عرض را بگیرد */
+.oim26-grid-solo { display: block !important; }
+.oim26-grid-solo > section { width: 100%; }

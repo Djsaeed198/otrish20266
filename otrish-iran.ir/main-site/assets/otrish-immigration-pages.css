@@ -1,0 +1,419 @@
+/* اتریش‌نشین — استایل مشترک صفحه‌های تفکیک‌شدهٔ مهاجرت (۲۰۲۶) */
+:root {
+  --ip-ink: #0b2933;
+  --ip-ink2: #144f62;
+  --ip-red: #b3122c;
+  --ip-gold: #c9922f;
+  --ip-paper: #f7f2e7;
+  --ip-line: rgba(11, 41, 51, 0.12);
+  --ip-body: #33474f;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body.ip-page {
+  margin: 0;
+  background:
+    radial-gradient(120% 55% at 100% 0%, rgba(201, 146, 47, 0.1) 0%, rgba(201, 146, 47, 0) 55%),
+    radial-gradient(90% 45% at 0% 10%, rgba(20, 79, 98, 0.09) 0%, rgba(20, 79, 98, 0) 60%),
+    linear-gradient(180deg, #f8f3e9 0%, #f3f5f2 48%, #f7f2e7 100%);
+  color: var(--ip-ink);
+  font-family: Vazirmatn, system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.9;
+}
+
+.ip-main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 22px 16px 56px;
+}
+
+.ip-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin: 6px 0 16px;
+  font-size: 11.5px;
+  color: #6b7c83;
+}
+
+.ip-crumbs a { color: var(--ip-ink2); font-weight: 800; text-decoration: none; }
+.ip-crumbs a:hover { text-decoration: underline; }
+
+.ip-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 30px 24px 26px;
+  border-radius: 28px;
+  border: 1px solid var(--ip-line);
+  background:
+    radial-gradient(90% 120% at 100% 0%, rgba(201, 146, 47, 0.18) 0%, rgba(201, 146, 47, 0) 58%),
+    radial-gradient(80% 120% at 0% 100%, rgba(20, 79, 98, 0.12) 0%, rgba(20, 79, 98, 0) 60%),
+    #fffdf8;
+  box-shadow: 0 34px 70px -58px rgba(6, 21, 28, 0.6);
+}
+
+@media (min-width: 640px) { .ip-hero { padding: 40px 36px 34px; } }
+
+.ip-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(179, 18, 44, 0.22);
+  background: rgba(179, 18, 44, 0.06);
+  color: var(--ip-red);
+  font-size: 11.5px;
+  font-weight: 900;
+}
+
+.ip-hero h1 {
+  margin: 12px 0 0;
+  font-size: clamp(1.5rem, 3.2vw, 2.35rem);
+  line-height: 1.5;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  color: #08222b;
+}
+
+.ip-lead {
+  margin: 12px 0 0;
+  max-width: 80ch;
+  font-size: 13.5px;
+  line-height: 2.05;
+  color: var(--ip-body);
+}
+
+.ip-actions {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.ip-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: 1px solid var(--ip-line);
+  background: #fff;
+  color: var(--ip-ink2);
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.ip-btn:hover { background: #eef5f3; border-color: rgba(20, 79, 98, 0.4); }
+.ip-btn.is-primary { background: var(--ip-ink); border-color: var(--ip-ink); color: #fff; }
+.ip-btn.is-primary:hover { background: var(--ip-ink2); }
+
+.ip-sections { margin-top: 26px; display: flex; flex-direction: column; gap: 22px; }
+
+.ip-card {
+  padding: 22px 20px;
+  border-radius: 26px;
+  border: 1px solid var(--ip-line);
+  background: #fffdf9;
+  box-shadow: 0 30px 60px -56px rgba(6, 21, 28, 0.6);
+}
+
+@media (min-width: 640px) { .ip-card { padding: 28px 26px; } }
+
+/* هر کارت مقایسهٔ مسیرها پس‌زمینهٔ رنگی خودش را دارد تا کارت‌ها از هم جدا دیده شوند. */
+.ip-grid.is-3 > .ip-tool:nth-child(12n+1) { background: #eef6fb; border-color: #d6e6f2; }
+.ip-grid.is-3 > .ip-tool:nth-child(12n+2) { background: #f6f0fb; border-color: #e4d8f2; }
+.ip-grid.is-3 > .ip-tool:nth-child(12n+3) { background: #eef8f1; border-color: #d5ecd9; }
+.ip-grid.is-3 > .ip-tool:nth-child(12n+4) { background: #fdf6e7; border-color: #efe0c2; }
+.ip-grid.is-3 > .ip-tool:nth-child(12n+5) { background: #fdeff0; border-color: #f2d6d9; }
+.ip-grid.is-3 > .ip-tool:nth-child(12n+6) { background: #eef8f8; border-color: #d2eaea; }
+.ip-grid.is-3 > .ip-tool:nth-child(12n+7) { background: #f5f1e8; border-color: #e6ddc9; }
+.ip-grid.is-3 > .ip-tool:nth-child(12n+8) { background: #f0f4fd; border-color: #d9e2f5; }
+.ip-grid.is-3 > .ip-tool:nth-child(12n+9) { background: #fdf1e9; border-color: #f2ddcb; }
+.ip-grid.is-3 > .ip-tool:nth-child(12n+10) { background: #f0f8ec; border-color: #d9ebd0; }
+.ip-grid.is-3 > .ip-tool:nth-child(12n+11) { background: #fbeff6; border-color: #f0d9e6; }
+.ip-grid.is-3 > .ip-tool:nth-child(12n+12) { background: #eff3f6; border-color: #dbe3ea; }
+
+.ip-card h2 {
+  margin: 0 0 10px;
+  padding-right: 13px;
+  position: relative;
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: #08222b;
+}
+
+.ip-card h2::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0.24em;
+  bottom: 0.24em;
+  width: 4px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--ip-red), var(--ip-gold));
+}
+
+.ip-card h3 { margin: 18px 0 8px; font-size: 0.98rem; font-weight: 900; color: #0d3541; }
+
+.ip-card p { margin: 8px 0; font-size: 13px; line-height: 2.05; color: var(--ip-body); }
+
+.ip-card ul, .ip-card ol { margin: 8px 0; padding: 0 18px 0 0; }
+.ip-card li { font-size: 12.5px; line-height: 2; color: var(--ip-body); }
+
+.ip-card a { color: var(--ip-ink2); font-weight: 800; }
+
+.ip-grid { margin-top: 14px; display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 620px) { .ip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .ip-grid.is-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* واژه‌نامه */
+.ip-search {
+  margin: 4px 0 16px;
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.ip-search input {
+  flex: 1 1 260px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--ip-line);
+  background: #fff;
+  font-family: inherit;
+  font-size: 12.5px;
+  color: var(--ip-ink);
+  text-align: right;
+}
+
+.ip-search input:focus { outline: 2px solid rgba(20, 79, 98, 0.25); border-color: var(--ip-ink2); }
+
+.ip-search__count {
+  padding: 9px 12px;
+  border-radius: 11px;
+  background: #f2eee2;
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #5d5136;
+  white-space: nowrap;
+}
+
+.ip-term {
+  padding: 14px 14px 15px;
+  border-radius: 18px;
+  border: 1px solid var(--ip-line);
+  background: #fbf8f1;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.ip-term:hover { border-color: rgba(20, 79, 98, 0.35); transform: translateY(-2px); }
+
+.ip-term__de {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ip-red);
+  direction: ltr;
+  text-align: right;
+}
+
+.ip-term h3 { margin: 6px 0 4px; font-size: 13px; font-weight: 900; color: #08222b; }
+.ip-term p { margin: 0; font-size: 12px; line-height: 1.95; color: var(--ip-body); }
+.ip-term.is-hidden { display: none; }
+
+.ip-empty {
+  display: none;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px dashed rgba(179, 18, 44, 0.3);
+  background: rgba(179, 18, 44, 0.04);
+  font-size: 12px;
+  color: #6b1b2a;
+}
+.ip-empty.is-on { display: block; }
+
+/* جدول‌ها */
+.ip-tablewrap { margin-top: 14px; overflow-x: auto; border-radius: 16px; border: 1px solid var(--ip-line); }
+table.ip-table { width: 100%; min-width: 720px; border-collapse: collapse; text-align: right; font-size: 12px; }
+table.ip-table thead { background: linear-gradient(100deg, #08222b 0%, #144f62 100%); color: #fff; }
+table.ip-table th { padding: 11px 12px; font-weight: 900; white-space: nowrap; }
+table.ip-table td { padding: 10px 12px; border-top: 1px solid rgba(11, 41, 51, 0.08); color: var(--ip-body); font-weight: 600; line-height: 1.8; }
+table.ip-table tbody tr:nth-child(even) { background: #faf7ef; }
+table.ip-table tbody tr:hover { background: #eef5f3; }
+table.ip-table td:first-child { font-weight: 900; color: #08222b; }
+
+.ip-note {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(201, 146, 47, 0.35);
+  background: rgba(201, 146, 47, 0.08);
+  font-size: 11.5px;
+  line-height: 1.95;
+  color: #5b451e;
+}
+
+.ip-facts { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 5px; }
+.ip-facts li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 10px;
+  border-radius: 9px;
+  background: #f5f1e7;
+  font-size: 11.5px;
+  line-height: 1.7;
+}
+.ip-facts b { color: var(--ip-ink2); font-weight: 900; white-space: nowrap; }
+.ip-facts span { color: var(--ip-body); font-weight: 700; text-align: left; }
+
+/* کارت ابزار / شهر */
+.ip-tool, .ip-city {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 16px;
+  border-radius: 20px;
+  border: 1px solid var(--ip-line);
+  background: #fff;
+  box-shadow: 0 22px 46px -44px rgba(6, 21, 28, 0.7);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.ip-tool:hover, .ip-city:hover { transform: translateY(-3px); border-color: rgba(20, 79, 98, 0.35); }
+
+.ip-tool__icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: #0b2933;
+  color: #ffd88a;
+  font-size: 16px;
+}
+
+.ip-tool h3, .ip-city h3 { margin: 0; font-size: 13.5px; font-weight: 900; color: #08222b; }
+.ip-tool p, .ip-city p { margin: 0; font-size: 12px; line-height: 1.95; color: var(--ip-body); }
+
+.ip-tool a.ip-btn, .ip-city a.ip-btn { margin-top: auto; align-self: flex-start; }
+
+.ip-city__meta {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--ip-red);
+  letter-spacing: 0.01em;
+}
+
+.ip-map {
+  margin-top: 14px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--ip-line);
+  background: #eef1ea;
+}
+
+.ip-map iframe { display: block; width: 100%; height: 380px; border: 0; }
+
+/* تقویم */
+.ip-cal { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 16px; }
+@media (min-width: 640px) { .ip-cal { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .ip-cal { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.ip-month {
+  border-radius: 18px;
+  border: 1px solid var(--ip-line);
+  background: #fff;
+  overflow: hidden;
+}
+
+.ip-month__head {
+  padding: 10px 14px;
+  background: linear-gradient(100deg, #08222b 0%, #144f62 100%);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 900;
+}
+
+.ip-month ul { list-style: none; margin: 0; padding: 8px 12px 12px; display: flex; flex-direction: column; gap: 7px; }
+
+.ip-month li {
+  display: grid;
+  grid-template-columns: 46px 1fr;
+  gap: 9px;
+  padding: 7px 0;
+  border-bottom: 1px dashed rgba(11, 41, 51, 0.09);
+  font-size: 11.8px;
+  line-height: 1.75;
+  color: var(--ip-body);
+}
+
+.ip-month li:last-child { border-bottom: 0; }
+
+.ip-day {
+  display: grid;
+  place-items: center;
+  align-self: start;
+  padding: 5px 0;
+  border-radius: 9px;
+  background: #f4efe3;
+  color: #08222b;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  direction: ltr;
+}
+
+.ip-month b { display: block; color: #08222b; font-size: 12px; }
+.ip-month small { color: #7b8b91; font-size: 10.5px; }
+
+.ip-badge {
+  display: inline-block;
+  margin-inline-start: 6px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 9.5px;
+  font-weight: 900;
+  vertical-align: middle;
+}
+.ip-badge.is-national { background: rgba(20, 79, 98, 0.12); color: #144f62; }
+.ip-badge.is-state { background: rgba(201, 146, 47, 0.18); color: #7a5a1b; }
+
+/* لینک صفحه‌های خواهر */
+.ip-siblings {
+  margin-top: 26px;
+  padding: 18px;
+  border-radius: 20px;
+  border: 1px dashed rgba(11, 41, 51, 0.2);
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.ip-siblings h2 { margin: 0 0 10px; font-size: 13px; font-weight: 900; color: #08222b; }
+.ip-siblings__links { display: flex; flex-wrap: wrap; gap: 8px; }
+.ip-siblings__links a {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--ip-line);
+  background: #fff;
+  color: var(--ip-ink2);
+  font-size: 11.5px;
+  font-weight: 800;
+  text-decoration: none;
+}
+.ip-siblings__links a:hover { background: #eef5f3; }
+.ip-siblings__links a[aria-current="page"] { background: var(--ip-ink); color: #fff; border-color: var(--ip-ink); }
+
+.ip-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .ip-tool, .ip-city, .ip-term { transition: none; }
+}

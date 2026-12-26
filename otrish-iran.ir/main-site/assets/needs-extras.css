@@ -1,0 +1,60 @@
+/* فرم ثبت کسب‌وکار و نقشهٔ دایرکتوری نیازمندی‌ها */
+.ndx{max-width:1180px;margin:0 auto;padding:0 20px}
+.ndx-card{background:#fffdf9;border:1px solid #e3ddd3;border-radius:22px;padding:22px}
+.ndx-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:14px}
+.ndx-head h2{font-size:clamp(18px,2.4vw,23px);font-weight:800;margin:0;color:#102a2e;line-height:1.6}
+.ndx-head p{margin:6px 0 0;font-size:12.5px;color:#6b7f84;line-height:1.9;max-width:640px}
+.ndx-badge{display:inline-flex;align-items:center;gap:6px;background:#0b2933;color:#ffc45c;border-radius:99px;padding:6px 13px;font-size:11.5px;font-weight:800;white-space:nowrap}
+
+/* ---------- نقشه ---------- */
+.ndx-map-sec{margin:26px auto 0;padding:0 20px;max-width:1180px}
+.ndx-map-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.ndx-map-chip{border:1px solid #e3ddd3;background:#fff;border-radius:99px;padding:7px 13px;font:inherit;font-size:12px;font-weight:700;color:#164b57;cursor:pointer;transition:.15s}
+.ndx-map-chip:hover{border-color:#0b2933}
+.ndx-map-chip[aria-pressed="true"]{background:#0b2933;border-color:#0b2933;color:#fff}
+.ndx-map-box{position:relative;height:430px;border:1px solid #e3ddd3;border-radius:20px;overflow:hidden;background:#eef2f4}
+.ndx-map-box .leaflet-container{width:100%;height:100%;font:inherit;direction:ltr}
+.ndx-map-fallback{display:flex;align-items:center;justify-content:center;height:100%;padding:20px;text-align:center;color:#6b7f84;font-size:13px;line-height:2}
+.ndx-map-count{font-size:11.5px;color:#6b7f84;margin:8px 2px 0}
+.ndx-pop{font-family:Vazirmatn,system-ui,sans-serif;direction:rtl;min-width:170px}
+.ndx-pop b{display:block;font-size:12.5px;color:#102a2e;margin-bottom:3px}
+.ndx-pop small{display:block;font-size:11px;color:#6b7f84}
+.ndx-pop a{display:inline-block;margin-top:7px;font-size:11.5px;font-weight:800;color:#9e1b22;text-decoration:none}
+
+/* ---------- فرم ---------- */
+.ndx-form-wrap{margin:34px auto 46px;padding:0 20px;max-width:1180px}
+.ndx-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px;margin-top:16px}
+.ndx-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.ndx-field.wide{grid-column:1/-1}
+.ndx-field label{font-size:12px;font-weight:800;color:#164b57}
+.ndx-field label span{color:#9e1b22}
+.ndx-field input,.ndx-field select,.ndx-field textarea{
+  width:100%;font:inherit;font-size:13px;color:#102a2e;background:#fff;border:1px solid #e3ddd3;
+  border-radius:12px;padding:11px 12px;outline:none;transition:border-color .15s,box-shadow .15s
+}
+.ndx-field input:focus,.ndx-field select:focus,.ndx-field textarea:focus{border-color:#0b2933;box-shadow:0 0 0 3px rgba(11,41,51,.08)}
+.ndx-field textarea{min-height:96px;resize:vertical;line-height:1.9}
+.ndx-field small{font-size:10.5px;color:#8fa3a7}
+.ndx-honeypot{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.ndx-submit{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:4px;grid-column:1/-1}
+.ndx-submit button{
+  border:0;cursor:pointer;font:inherit;font-size:13.5px;font-weight:800;color:#fff;background:#9e1b22;
+  border-radius:13px;padding:13px 28px;transition:background .15s
+}
+.ndx-submit button:hover{background:#7f151c}
+.ndx-submit button[disabled]{opacity:.6;cursor:default}
+.ndx-msg{font-size:12.5px;font-weight:700;line-height:1.9}
+.ndx-msg.ok{color:#0b6b4f}
+.ndx-msg.err{color:#9e1b22}
+.ndx-note{font-size:11px;color:#8fa3a7;line-height:1.9;margin:10px 0 0;grid-column:1/-1}
+
+@media(max-width:760px){
+  .ndx-map-sec{padding:0 14px;margin-top:20px}
+  .ndx-map-box{height:320px}
+  .ndx-form-wrap{padding:0 14px;margin:26px auto 40px}
+  .ndx-card{padding:16px;border-radius:18px}
+  .ndx-form{grid-template-columns:1fr;gap:10px}
+  .ndx-field.wide,.ndx-submit,.ndx-note{grid-column:auto}
+  .ndx-submit button{width:100%}
+  .ndx-map-chip{padding:6px 11px;font-size:11.5px}
+}

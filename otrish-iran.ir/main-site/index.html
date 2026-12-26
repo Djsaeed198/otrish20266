@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <!-- جلوگیری از اسکرول افقی کارت آف‌اسکرین اشتراک‌گذاری مقاله در موبایل -->
+    <style>html{overflow-x:clip}#article-snapshot-card{position:fixed!important;left:-10000px!important;top:0!important;pointer-events:none!important}</style>
+    <!-- نسبت تصویر هیرو برابر با بنر جدید ۸:۳ (دسکتاپ) و ۱۶:۹ (موبایل) تا بدون برش و بدون حاشیه دیده شود -->
+    <style>
+      div:has(> picture > img[src*="home-hero-2026-otrish-iran"]){aspect-ratio:8/3!important}
+      @media (max-width:767px){
+        div:has(> picture > img[src*="home-hero-2026-otrish-iran"]){aspect-ratio:760/444!important}
+      }
+      /* کارت هیرو باریک‌تر؛ فقط دکمه‌ها زیر تصویر و همه در یک ردیف و هم‌اندازه */
+      div.max-w-7xl:has(img[src*="home-hero-2026-otrish-iran"]){max-width:64rem}
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) > div:last-child{
+        justify-content:center!important;padding:10px 12px!important
+      }
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) > div:last-child > div:first-child{display:none!important}
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) div.flex.flex-wrap.items-center.gap-2{
+        flex-wrap:nowrap!important;gap:6px!important;justify-content:center!important;width:100%!important
+      }
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) a.rounded-2xl,
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) button.rounded-2xl,
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) #otr-instagram-hero{
+        height:26px!important;padding:0 10px!important;font-size:11px!important;line-height:1!important;
+        border-radius:10px!important;gap:4px!important;align-items:center!important
+      }
+      /* دکمهٔ اینستاگرام هم‌اندازهٔ بقیه و در همان ردیف */
+      /* دو دکمهٔ کوچک واتساپ و تلگرام به‌جای دکمهٔ زرد otrish-iran.ir */
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) a.otr-hero-social{
+        width:26px!important;padding:0!important;justify-content:center!important
+      }
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) a.otr-hero-social svg{
+        width:14px!important;height:14px!important;display:block!important
+      }
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) a.otr-hero-social[href*="wa.me"]{background:#25D366!important}
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) a.otr-hero-social[href*="wa.me"]:hover{background:#1fae57!important}
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) a.otr-hero-social[href*="t.me"]{background:#229ED9!important}
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) a.otr-hero-social[href*="t.me"]:hover{background:#1b8fc4!important}
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) #otr-instagram-hero{
+        flex:0 0 auto!important;width:auto!important;min-width:0!important;box-shadow:none!important
+      }
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) #otr-instagram-hero .otr-ig-icon{
+        width:auto!important;height:auto!important;background:none!important;border-radius:0!important;line-height:1!important
+      }
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) #otr-instagram-hero .otr-ig-icon svg{width:12px!important;height:12px!important;display:block!important}
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) #otr-instagram-hero > span{line-height:1.5!important}
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) #otr-instagram-hero .otr-ig-title{
+        display:inline!important;font-size:11px!important;font-weight:800!important;white-space:nowrap!important;line-height:1.5!important
+      }
+      div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) #otr-instagram-hero .otr-ig-handle{display:none!important}
+      /* کارت‌های ۱۲ ابزار هوشمند: هم‌عرض، باریک و رنگی مثل نمونه */
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]){gap:10px!important;align-content:start!important}
+      @media (min-width:768px){
+        div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+        div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:last-child{grid-column:1/-1!important}
+      }
+      @media (max-width:767px){
+        /* دکمه‌های هیرو و کارت‌های ابزار در یک شبکهٔ دوستونهٔ پیوسته و بدون فاصله */
+        #top .otr-hero-cols{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important;
+          margin-top:18px!important;align-items:stretch!important;border-radius:0!important;overflow:visible!important}
+        #top .otr-hero-cols>div{display:contents!important}
+        #top .otr-hero-cols>div>p,#top .otr-hero-cols>div>h1{grid-column:1/-1!important}
+        #top .otr-hero-cols>div>p:last-of-type{margin-bottom:14px!important}
+        #top .otr-hero-actions{display:contents!important}
+        #top .otr-hero-label{display:none!important}
+        #top .otr-tools-stack{display:contents!important}
+        #top .otr-hero-cols .otr-hero-actions>a,#top .otr-hero-cols .otr-hero-actions>button{
+          display:flex!important;flex-direction:row-reverse!important;align-items:center!important;justify-content:flex-start!important;
+          position:relative!important;isolation:isolate;width:100%!important;min-width:0!important;min-height:96px!important;height:auto!important;margin:0!important;
+          padding:8px 10px!important;border-radius:16px!important;border:0!important;
+          box-shadow:0 8px 18px -10px rgba(6,28,36,.45),inset 0 0 0 1px rgba(255,255,255,.22)!important;
+          gap:8px!important;text-align:right!important;overflow:hidden!important;transform:none!important;
+          -webkit-tap-highlight-color:transparent;transition:transform .18s ease,box-shadow .18s ease,filter .18s ease!important
+        }
+        #top .otr-hero-cols .otr-hero-actions>a:hover,#top .otr-hero-cols .otr-hero-actions>button:hover{transform:translateY(-2px)!important;box-shadow:0 12px 24px -10px rgba(6,28,36,.58),inset 0 0 0 1px rgba(255,255,255,.42)!important;filter:brightness(1.04)!important}
+        #top .otr-hero-cols .otr-hero-actions>a>span:first-child,#top .otr-hero-cols .otr-hero-actions>button>span:first-child{
+          width:34px!important;height:34px!important;flex:0 0 34px!important;border-radius:11px!important
+        }
+        #top .otr-hero-cols .otr-hero-actions>a>span:first-child svg,#top .otr-hero-cols .otr-hero-actions>button>span:first-child svg{
+          width:17px!important;height:17px!important
+        }
+        #top .otr-hero-cols .otr-hero-actions>a>span:last-child,#top .otr-hero-cols .otr-hero-actions>button>span:last-child{
+          flex:1 1 auto!important;min-width:0!important;text-align:right!important
+        }
+        #top .otr-hero-cols .otr-hero-actions>a>span:last-child>span:first-child,#top .otr-hero-cols .otr-hero-actions>button>span:last-child>span:first-child{
+          font-size:11px!important;line-height:1.5!important
+        }
+        #top .otr-hero-cols .otr-hero-actions>a>span:last-child>span:last-child,#top .otr-hero-cols .otr-hero-actions>button>span:last-child>span:last-child{
+          font-size:9.5px!important;line-height:1.45!important
+        }
+        #top .otr-hero-cols .otr-tools-stack>a{
+          position:relative!important;isolation:isolate;width:100%!important;min-width:0!important;min-height:96px!important;height:auto!important;margin:0!important;
+          overflow:hidden!important;border-radius:16px!important;
+          box-shadow:0 8px 18px -10px rgba(6,28,36,.45),inset 0 0 0 1px rgba(255,255,255,.22)!important;transform:none!important;
+          padding:8px 10px 8px 52px!important;
+          -webkit-tap-highlight-color:transparent;transition:transform .18s ease,box-shadow .18s ease,filter .18s ease!important
+        }
+        #top .otr-hero-cols .otr-tools-stack>a:hover{transform:translateY(-2px)!important;box-shadow:0 12px 24px -10px rgba(6,28,36,.58),inset 0 0 0 1px rgba(255,255,255,.42)!important;filter:brightness(1.04)!important}
+        #top .otr-hero-cols .otr-tools-stack>a>div:first-child{left:8px!important}
+        #top .otr-hero-cols .otr-tools-stack>a>div:first-child>div{width:34px!important;height:34px!important;border-radius:11px!important}
+        #top .otr-hero-cols .otr-tools-stack>a h2{font-size:11.5px!important;line-height:1.5!important}
+        #top .otr-hero-cols .otr-tools-stack>a p{font-size:9.5px!important;line-height:1.5!important;display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:3!important;overflow:hidden!important}
+        /* افکت جلب توجه روی هر دکمه و کارت: درخشش ملایم پس‌زمینه، عبور نور و واکنش لمسی */
+        @keyframes otrCardShine{0%,52%{transform:skewX(-18deg) translateX(0);opacity:0}58%{opacity:1}82%{transform:skewX(-18deg) translateX(560%);opacity:1}88%,100%{transform:skewX(-18deg) translateX(560%);opacity:0}}
+        @keyframes otrCardGlow{0%,100%{opacity:.32}50%{opacity:.68}}
+        #top .otr-hero-cols .otr-hero-actions>a::before,#top .otr-hero-cols .otr-hero-actions>button::before,#top .otr-hero-cols .otr-tools-stack>a::before{
+          content:"";position:absolute;inset:-30%;z-index:-1;pointer-events:none;
+          background:radial-gradient(circle at 84% 16%,rgba(255,255,255,.46),rgba(255,255,255,0) 58%);
+          animation:otrCardGlow 3.8s ease-in-out infinite
+        }
+        #top .otr-hero-cols .otr-hero-actions>a::after,#top .otr-hero-cols .otr-hero-actions>button::after,#top .otr-hero-cols .otr-tools-stack>a::after{
+          content:"";position:absolute;top:-25%;bottom:-25%;left:-75%;width:50%;z-index:2;pointer-events:none;
+          background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.42) 50%,rgba(255,255,255,0));
+          transform:skewX(-18deg) translateX(0);opacity:0;
+          animation:otrCardShine 5.6s ease-in-out infinite
+        }
+        #top .otr-hero-cols .otr-hero-actions>a:nth-child(2)::after{animation-delay:.8s}
+        #top .otr-hero-cols .otr-hero-actions>a:nth-child(2)::before{animation-delay:-1.2s}
+        #top .otr-hero-cols .otr-hero-actions>button::after{animation-delay:1.6s}
+        #top .otr-hero-cols .otr-hero-actions>button::before{animation-delay:-2.4s}
+        #top .otr-hero-cols .otr-tools-stack>a:nth-child(1)::after{animation-delay:.35s}
+        #top .otr-hero-cols .otr-tools-stack>a:nth-child(2)::after{animation-delay:1.15s}
+        #top .otr-hero-cols .otr-tools-stack>a:nth-child(3)::after{animation-delay:1.95s}
+        #top .otr-hero-cols .otr-tools-stack>a:nth-child(4)::after{animation-delay:2.75s}
+        #top .otr-hero-cols .otr-tools-stack>a:nth-child(5)::after{animation-delay:3.55s}
+        #top .otr-hero-cols .otr-tools-stack>a:nth-child(6)::after{animation-delay:4.35s}
+        #top .otr-hero-cols .otr-tools-stack>a:nth-child(7)::after{animation-delay:5.15s}
+        #top .otr-hero-cols .otr-tools-stack>a:nth-child(odd)::before{animation-delay:-1.6s}
+        #top .otr-hero-cols .otr-hero-actions>a:active,#top .otr-hero-cols .otr-hero-actions>button:active,#top .otr-hero-cols .otr-tools-stack>a:active{transform:scale(.975)!important;filter:brightness(1.08)!important}
+        @media(prefers-reduced-motion:reduce){
+          #top .otr-hero-cols .otr-hero-actions>a::before,#top .otr-hero-cols .otr-hero-actions>button::before,#top .otr-hero-cols .otr-tools-stack>a::before{animation:none!important}
+          #top .otr-hero-cols .otr-hero-actions>a::after,#top .otr-hero-cols .otr-hero-actions>button::after,#top .otr-hero-cols .otr-tools-stack>a::after{animation:none!important;display:none!important}
+        }
+      }
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a{
+        position:relative!important;display:flex!important;flex-direction:column!important;justify-content:center!important;
+        width:auto!important;min-height:0!important;height:78px!important;
+        padding:8px 12px 8px 58px!important;border:0!important;border-radius:16px!important;color:#fff!important;
+        box-shadow:0 10px 20px -14px rgba(8,30,38,.55)!important;transition:transform .15s ease,box-shadow .15s ease
+      }
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:hover{transform:translateY(-1px)!important;box-shadow:0 14px 26px -14px rgba(8,30,38,.6)!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a > div:first-child{
+        position:absolute!important;left:10px!important;top:50%!important;transform:translateY(-50%)!important;
+        display:block!important;width:auto!important;margin:0!important;inset-inline-start:auto!important
+      }
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a > div:first-child > span{display:none!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a > div:first-child > div{
+        width:38px!important;height:38px!important;border-radius:12px!important;background:rgba(255,255,255,.17)!important;color:#fff!important
+      }
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a > div:nth-child(2){margin-top:0!important;width:100%!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a h2{
+        color:#fff!important;font-size:12.5px!important;line-height:1.7!important;font-weight:800!important
+      }
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a p{
+        color:rgba(255,255,255,.82)!important;font-size:10.5px!important;line-height:1.7!important;
+        margin-top:2px!important;-webkit-line-clamp:1!important
+      }
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a > div:last-child{display:none!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:nth-child(12n+1){background:linear-gradient(90deg,#e3a52f,#c9861b)!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:nth-child(12n+2){background:linear-gradient(90deg,#1f7a8c,#14606f)!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:nth-child(12n+3){background:linear-gradient(90deg,#6b3fbf,#4f28a0)!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:nth-child(12n+4){background:linear-gradient(90deg,#3c63c8,#284ba3)!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:nth-child(12n+5){background:linear-gradient(90deg,#2f7d5b,#1f6043)!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:nth-child(12n+6){background:linear-gradient(90deg,#2b5e73,#1c4658)!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:nth-child(12n+7){background:linear-gradient(90deg,#b64a6c,#8f3050)!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:nth-child(12n+8){background:linear-gradient(90deg,#5566b8,#3c4a95)!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:nth-child(12n+9){background:linear-gradient(90deg,#2f8a7a,#1d6a5c)!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:nth-child(12n+10){background:linear-gradient(90deg,#c2703a,#9d5326)!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:nth-child(12n+11){background:linear-gradient(90deg,#7a4fa8,#5c3685)!important}
+      div.mobile-swipe-slider:has(> a[aria-label^="باز کردن صفحه اختصاصی"]) > a:nth-child(12n+12){background:linear-gradient(90deg,#3f6f8a,#2b5468)!important}
+      @media (max-width:480px){
+        div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) a.rounded-2xl,
+        div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) button.rounded-2xl,
+        div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) #otr-instagram-hero{
+          height:24px!important;padding:0 6px!important;font-size:9.5px!important;gap:3px!important;letter-spacing:0
+        }
+        div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) #otr-instagram-hero .otr-ig-title{display:none!important}
+        div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) #otr-instagram-hero .otr-ig-icon svg{width:12px!important;height:12px!important}
+        div.rounded-3xl:has(img[src*="home-hero-2026-otrish-iran"]) div.flex.flex-wrap.items-center.gap-2{gap:4px!important}
+      }
+    </style>
+    <!-- Google tag (gtag.js) -->
+    
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <!-- Microsoft Clarity -->
+    
+    <!-- End Microsoft Clarity -->
+<meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b2933" />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+    <meta name="google-site-verification" content="3ruzDMqth4ElmMzKQfqetqI1FLNLdhlQcHtAdkYrZPM" />
+    <title>اتریش‌نشین | راهنمای مستقل زندگی و مهاجرت در اتریش + خدمات فارسی‌زبان</title>
+    <meta
+      name="description"
+      content="اتریش‌نشین، راهنمای مستقل زندگی و مهاجرت در اتریش برای فارسی‌زبانان است: مسیرهای اقامت، کار، تحصیل و هزینه‌ها، همراه خدمات و کسب‌وکارهای فارسی‌زبان در وین، گراتس و شهرهای اتریش."
+    />
+    <meta property="og:title" content="اتریش‌نشین | راهنمای مستقل زندگی و مهاجرت در اتریش + خدمات فارسی‌زبان" />
+    <meta
+      property="og:description"
+      content="اتریش‌نشین، راهنمای مستقل زندگی و مهاجرت در اتریش برای فارسی‌زبانان است: مسیرهای اقامت، کار، تحصیل و هزینه‌ها، همراه خدمات و کسب‌وکارهای فارسی‌زبان در وین، گراتس و شهرهای اتریش."
+    />
+    <meta property="og:site_name" content="اتریش‌نشین (Otrish-neshin)" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://otrish-iran.ir/" />
+    <meta property="og:image" content="https://otrish-iran.ir/assets/og/cards/42099b4af0.webp" /><meta property="twitter:image" content="https://otrish-iran.ir/assets/og/cards/42099b4af0.webp">
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="اتریش‌نشین | راهنمای مستقل زندگی و مهاجرت در اتریش + خدمات فارسی‌زبان" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="اتریش‌نشین | راهنمای مستقل زندگی و مهاجرت در اتریش + خدمات فارسی‌زبان" />
+    <meta
+      name="twitter:description"
+      content="اتریش‌نشین، راهنمای مستقل زندگی و مهاجرت در اتریش برای فارسی‌زبانان است: مسیرهای اقامت، کار، تحصیل و هزینه‌ها، همراه خدمات و کسب‌وکارهای فارسی‌زبان در وین، گراتس و شهرهای اتریش."
+    />
+    <meta name="twitter:image" content="https://otrish-iran.ir/assets/images/og-default-1200x630.webp" />
+    <link rel="canonical" href="https://otrish-iran.ir/" />
+<!-- de-hreflang:start -->
+<link rel="alternate" hreflang="de" href="https://otrish-iran.ir/de/">
+<link rel="alternate" hreflang="fa" href="https://otrish-iran.ir/">
+<link rel="alternate" hreflang="x-default" href="https://otrish-iran.ir/">
+<!-- de-hreflang:end -->
+    <link rel="ard" href="/.well-known/ard.json" />
+    <link rel="icon" type="image/webp" href="/assets/images/otrish_neshin_logo_128.webp" />
+    <link rel="apple-touch-icon" href="/assets/images/otrish_neshin_logo_128.webp" />
+<link rel="stylesheet" href="/assets/otrish-fonts-2026.css?v=b3e12ab1">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/iranyekan/iranyekan-400.woff2">
+    <!-- گزارش خطای مرورگر کاربر به سرور تا علت کارت «مشکلی در بارگذاری اطلاعات» پیدا شود. -->
+    <script>
+      (function () {
+        var sent = 0;
+        function send(payload) {
+          if (sent >= 4) return;
+          sent++;
+          try {
+            payload.url = location.href;
+            payload.ua = navigator.userAgent;
+            fetch('/api/client-error', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(payload),
+              keepalive: true
+            }).catch(function () {});
+          } catch (e) {}
+        }
+        window.addEventListener('error', function (e) {
+          send({ kind: 'window-error', message: String(e.message || (e.error && e.error.message) || ''), stack: String((e.error && e.error.stack) || ''), where: (e.filename || '') + ':' + (e.lineno || 0) + ':' + (e.colno || 0) });
+        });
+        window.addEventListener('unhandledrejection', function (e) {
+          var r = e.reason || {};
+          send({ kind: 'rejection', message: String(r.message || r), stack: String(r.stack || '') });
+        });
+        var original = console.error;
+        console.error = function () {
+          try {
+            var parts = [].slice.call(arguments).map(function (a) {
+              if (typeof a === 'string') return a;
+              if (a && a.stack) return a.stack;
+              try { return JSON.stringify(a); } catch (x) { return String(a); }
+            });
+            var joined = parts.join(' | ');
+            if (joined.indexOf('ErrorBoundary') !== -1) send({ kind: 'boundary', message: joined.slice(0, 1800) });
+          } catch (x) {}
+          return original.apply(console, arguments);
+        };
+      })();
+    </script>
+    <script>
+      /* کارت‌های فهرست مقاله‌ها: تصویر کوچک ۶۴۰ پیکسلی به‌جای کاور سنگین اصلی */
+      (function () {
+        var nativeFetch = window.fetch;
+        if (!nativeFetch) return;
+        window.fetch = function (input, init) {
+          var url = typeof input === 'string' ? input : (input && input.url) || '';
+          if (url.indexOf('articles-index.json') === -1) return nativeFetch.apply(this, arguments);
+          return nativeFetch.apply(this, arguments).then(function (res) {
+            if (!res.ok) return res;
+            return res.clone().text().then(function (text) {
+              var out = text.replace(/\/assets\/(news|articles)\//g, '/assets/thumbs-list/$1/');
+              return new Response(out, { status: res.status, statusText: res.statusText, headers: res.headers });
+            }).catch(function () { return res; });
+          });
+        };
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-20261225homeimgs.js?v=cbc1ecc6"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-a219feeb.css?v=1faebbd8">
+    <link rel="stylesheet" href="/assets/otrish-mobile-menu.css?v=11a3fae6">
+    <link rel="stylesheet" href="/assets/otrish-life-minimal.css?v=7fb41fab">
+    <link rel="stylesheet" href="/assets/otrish-metrics-light.css?v=a68f1581">
+    <link rel="stylesheet" href="/assets/otrish-home-trim.css?v=66271639">
+    <link rel="stylesheet" href="/assets/otrish-arrival-tones.css?v=015bb5c8">
+    <link rel="stylesheet" href="/assets/otrish-arrival-slider.css?v=c86010a0">
+    <link rel="stylesheet" href="/assets/otrish-podcast-slider.css?v=e500b115">
+    <link rel="stylesheet" href="/assets/otrish-news-section.css?v=4ef194e0">
+<link rel="stylesheet" href="/assets/otrish-slider-arrows-20261212.css?v=3e2a71a7">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://otrish-iran.ir/#website","url":"https://otrish-iran.ir/","name":"اتریش‌نشین","alternateName":["Otrish-neshin","otrish-iran.ir","اتریش‌نشین | اتریش‌نشین"],"inLanguage":"fa-IR","description":"راهنمای مستقل زندگی و مهاجرت در اتریش + خدمات فارسی‌زبان برای فارسی‌زبانان: اقامت، کار، تحصیل، بیمه، مسکن و ابزارهای ۲۰۲۶.","publisher":{"@id":"https://otrish-iran.ir/#organization"}},{"@type":"Organization","@id":"https://otrish-iran.ir/#organization","name":"اتریش‌نشین","alternateName":["Otrish-neshin","otrish-iran.ir","اتریش‌نشین | otrish-iran.ir"],"url":"https://otrish-iran.ir/","logo":{"@type":"ImageObject","url":"https://otrish-iran.ir/assets/images/otrish_neshin_logo_128.webp","width":128,"height":128},"description":"رسانه و راهنمای مستقل فارسی‌زبان برای مهاجرت، کار، تحصیل و زندگی در اتریش.","inLanguage":"fa-IR","image":"https://otrish-iran.ir/assets/images/otrish_neshin_header_hd.webp","address":{"@type":"PostalAddress","addressLocality":"Wien","addressCountry":"AT"},"areaServed":{"@type":"Country","name":"Austria"},"email":"otrish.neshin@gmail.com","telephone":"+436889763256","contactPoint":[{"@type":"ContactPoint","contactType":"customer support","email":"otrish.neshin@gmail.com","telephone":"+436889763256","availableLanguage":["fa","de","en"],"areaServed":"AT"},{"@type":"ContactPoint","contactType":"editorial","email":"otrish.neshin@gmail.com","availableLanguage":["fa"]}],"sameAs":["https://www.instagram.com/otrish__iran/","https://t.me/Otrish_neshin","https://t.me/OTRISH_IRAN","https://www.youtube.com/@OtrishNeshin","https://www.facebook.com/otrish.neshin","https://soundcloud.com/otrish-neshin"]}]}</script>
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="فهرست دانش برای موتورهای هوش مصنوعی" />
+<!-- Google Ads: پیکسل تبدیل AW-18607440382 از صفحهٔ اصلی برداشته شد؛
+     این config در هر بازدید خانه شلیک می‌شد و حدود ۱۵۰ms از TBT موبایل را
+     می‌گرفت، بدون اینکه بازدید خانه یک تبدیل باشد. -->
+    <link rel="stylesheet" href="/assets/otrish-contrast-20261207.css?v=335e2929" />
+<link rel="stylesheet" href="/assets/otrish-immigration-2026.css?v=9f3f8b73" media="print" onload="this.media='all'" />
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt" />
+<link rel="preload" as="image" href="/assets/images/otrish_neshin_logo_180.webp" />
+<!-- صفحهٔ خوش‌آمد: لوگو پیش از نمایش سایت دیده می‌شود و با آماده شدن صفحه محو می‌شود. -->
+<style>
+  html.otr-splashing,html.otr-splashing body{overflow:hidden}
+  #otr-splash{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:radial-gradient(120% 90% at 50% 0%,#144f62 0%,#0b2933 55%,#061822 100%);transition:opacity .18s ease,visibility .18s ease}
+  html.otr-splash-hide #otr-splash{opacity:0;visibility:hidden;pointer-events:none}
+  #otr-splash img{width:160px;height:160px;object-fit:contain;border-radius:50%;background:rgba(255,255,255,.06);box-shadow:0 0 0 1px rgba(255,196,92,.35),0 18px 44px -18px rgba(0,0,0,.8);animation:otr-splash-pulse 1.6s ease-in-out infinite}
+  #otr-splash .otr-splash-name{font-family:Vazirmatn,system-ui,sans-serif;font-size:21px;font-weight:900;color:#ffc45c;letter-spacing:.01em}
+  #otr-splash .otr-splash-bar{display:block;width:120px;height:3px;border-radius:3px;background:rgba(255,255,255,.16);overflow:hidden}
+  #otr-splash .otr-splash-bar i{display:block;width:40%;height:100%;border-radius:3px;background:linear-gradient(90deg,#ffc45c,#00a8cc);animation:otr-splash-run 1.1s ease-in-out infinite}
+  @keyframes otr-splash-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+  @keyframes otr-splash-run{0%{transform:translateX(-110%)}100%{transform:translateX(260%)}}
+  @media(max-width:480px){#otr-splash img{width:132px;height:132px}#otr-splash .otr-splash-name{font-size:19px}}
+  @media(prefers-reduced-motion:reduce){#otr-splash img,#otr-splash .otr-splash-bar i{animation:none}}
+</style>
+  <meta name="ahrefs-site-verification" content="8bb4de35e33c16084d2299e7870c2a7006056746d304ea5682ea4f9acaf58357">
+  <style>
+    #otr-lang-bar{background:#0b2933;color:#d7e5e9;font-family:Vazirmatn,system-ui,sans-serif;font-size:12.5px;padding:6px 14px;display:flex;align-items:center;justify-content:center;gap:10px;direction:rtl;position:relative;z-index:60;line-height:1.7}
+    #otr-lang-bar .otr-lang-label{opacity:.88;white-space:nowrap}
+    #otr-lang-bar a{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;text-decoration:none;font-weight:700;font-size:12.5px;line-height:1.7;transition:background .15s ease,color .15s ease}
+    #otr-lang-bar a.otr-lang-fa{color:#d7e5e9;border:1px solid rgba(255,255,255,.28)}
+    #otr-lang-bar a.otr-lang-fa:hover{background:rgba(255,255,255,.12);color:#fff}
+    #otr-lang-bar a.otr-lang-de{background:#f5a623;color:#0b2933;border:1px solid #f5a623}
+    #otr-lang-bar a.otr-lang-de:hover{background:#ffc04d}
+    @media(max-width:480px){#otr-lang-bar{font-size:11.5px;gap:8px;padding:5px 10px}#otr-lang-bar a{font-size:11.5px;padding:3px 10px}}
+  </style>
+<link rel="stylesheet" href="/assets/otrish-mega-menu-2026.css?v=90b734b7">
+
+<style id="otr-home-card-images-2026-12-25">
+/* تصاویر ویژه روی ۳ دکمهٔ بالای هیرو و ۱۶ کارت خدمات خانه (کارت‌های ابزار بدون تصویرند) */
+#top a.otr-home-btn,#top button.otr-home-btn,#top .otr-hero-cols .otr-hero-actions>a.otr-home-btn,#top .otr-hero-cols .otr-hero-actions>button.otr-home-btn{
+  position:relative!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;
+  width:100%!important;min-width:0!important;height:auto!important;min-height:0!important;padding:0 0 10px!important;gap:0!important;
+  border:0!important;border-radius:18px!important;overflow:hidden!important;text-align:right!important;transform:none!important;
+  box-shadow:0 10px 22px -14px rgba(8,30,38,.55),inset 0 0 0 1px rgba(255,255,255,.16)!important
+}
+#top a.otr-home-btn:hover,#top button.otr-home-btn:hover,#top .otr-hero-cols .otr-hero-actions>a.otr-home-btn:hover,#top .otr-hero-cols .otr-hero-actions>button.otr-home-btn:hover{transform:translateY(-2px)!important;filter:none!important}
+#top a.otr-home-btn>img,#top button.otr-home-btn>img,#top .otr-hero-cols .otr-hero-actions>a.otr-home-btn>img,#top .otr-hero-cols .otr-hero-actions>button.otr-home-btn>img{
+  display:block!important;width:100%!important;height:auto!important;aspect-ratio:1200/630!important;object-fit:cover!important;margin:0 0 9px!important;border-radius:0!important
+}
+#top a.otr-home-btn>span:first-of-type,#top button.otr-home-btn>span:first-of-type,#top .otr-hero-cols .otr-hero-actions>a.otr-home-btn>span:first-of-type,#top .otr-hero-cols .otr-hero-actions>button.otr-home-btn>span:first-of-type{
+  position:absolute!important;top:8px!important;left:8px!important;right:auto!important;z-index:2!important;
+  width:32px!important;height:32px!important;border-radius:10px!important;background:rgba(8,30,38,.55)!important;color:#fff!important;backdrop-filter:blur(4px)
+}
+#top a.otr-home-btn>span:first-of-type svg,#top button.otr-home-btn>span:first-of-type svg,#top .otr-hero-cols .otr-hero-actions>a.otr-home-btn>span:first-of-type svg,#top .otr-hero-cols .otr-hero-actions>button.otr-home-btn>span:first-of-type svg{width:16px!important;height:16px!important}
+#top a.otr-home-btn>span:last-of-type,#top button.otr-home-btn>span:last-of-type,#top .otr-hero-cols .otr-hero-actions>a.otr-home-btn>span:last-of-type,#top .otr-hero-cols .otr-hero-actions>button.otr-home-btn>span:last-of-type{display:block!important;flex:0 0 auto!important;width:auto!important;min-width:0!important;padding:0 12px!important;text-align:right!important}
+#top a.otr-home-btn>span:last-of-type>span:first-child,#top button.otr-home-btn>span:last-of-type>span:first-child,#top .otr-hero-cols .otr-hero-actions>a.otr-home-btn>span:last-of-type>span:first-child,#top .otr-hero-cols .otr-hero-actions>button.otr-home-btn>span:last-of-type>span:first-child{font-size:12px!important;line-height:1.6!important}
+#top a.otr-home-btn>span:last-of-type>span:last-child,#top button.otr-home-btn>span:last-of-type>span:last-child,#top .otr-hero-cols .otr-hero-actions>a.otr-home-btn>span:last-of-type>span:last-child,#top .otr-hero-cols .otr-hero-actions>button.otr-home-btn>span:last-of-type>span:last-child{font-size:10.5px!important;line-height:1.55!important;opacity:.9}
+@media (min-width:768px){
+  #top .otr-home-actions{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px!important;align-items:stretch!important;width:100%!important}
+  #top a.otr-home-btn>span:last-of-type,#top button.otr-home-btn>span:last-of-type{padding:0 10px!important}
+  #top a.otr-home-btn>span:last-of-type>span:first-child,#top button.otr-home-btn>span:last-of-type>span:first-child{font-size:11px!important;line-height:1.55!important}
+  #top a.otr-home-btn>span:last-of-type>span:last-child,#top button.otr-home-btn>span:last-of-type>span:last-child{font-size:9.5px!important;line-height:1.5!important}
+  #top a.otr-home-btn>span:first-of-type,#top button.otr-home-btn>span:first-of-type{width:28px!important;height:28px!important;top:6px!important;left:6px!important}
+}
+.otr-home-svc-img{
+  position:relative!important;z-index:10!important;display:block!important;width:100%!important;height:auto!important;
+  aspect-ratio:1200/630!important;object-fit:cover!important;border-radius:18px!important;margin:0 0 12px!important;
+  box-shadow:0 12px 26px -16px rgba(0,0,0,.6)!important
+}
+</style>
+</head>
+  <body class="otr-splashing">
+<div id="otr-lang-bar" role="navigation" aria-label="انتخاب زبان سایت">
+  <span class="otr-lang-label">زبان سایت / Sprache:</span>
+  <a class="otr-lang-de" href="/de/" hreflang="de" lang="de">Deutsch</a>
+  <a class="otr-lang-fa" href="/" hreflang="fa" lang="fa" aria-current="page">فارسی</a>
+</div>
+<div id="otr-splash" role="status" aria-live="polite" aria-label="در حال بارگذاری اتریش‌نشین">
+  <img src="/assets/images/otrish_neshin_logo_180.webp" width="160" height="160" alt="لوگوی اتریش‌نشین" decoding="async" />
+  <span class="otr-splash-name">اتریش‌نشین</span>
+  <span class="otr-splash-bar" aria-hidden="true"><i></i></span>
+</div>
+<noscript><style>#otr-splash{display:none}html.otr-splashing{overflow:auto}</style></noscript>
+<script>
+  (function () {
+    var splash = document.getElementById('otr-splash');
+    if (!splash) return;
+    /* صفحهٔ خوش‌آمد فقط برای صفحهٔ اصلی؛ صفحهٔ مقاله و بقیهٔ مسیرها فوراً آزاد می‌شوند. */
+    var home = location.pathname === '/' || location.pathname === '/index.html';
+    if (!home) {
+      if (splash.parentNode) splash.parentNode.removeChild(splash);
+      document.documentElement.classList.remove('otr-splashing');
+      document.body.classList.remove('otr-splashing');
+      return;
+    }
+    /* کوتاه‌ترین زمان ممکن: پرده به‌محض آماده‌شدن محتوای اصلی برداشته می‌شود.
+       زمان انتظار اجباری حذف شد؛ فقط سقف ۱٫۲ ثانیه می‌ماند تا صفحهٔ گیرکرده
+       پشت پرده نماند. */
+    var MIN = 0, MAX = 1200, start = Date.now();
+    function ready() {
+      var root = document.getElementById('root');
+      return !!(root && root.children.length > 0);
+    }
+    function hide() {
+      document.documentElement.classList.add('otr-splash-hide');
+      document.documentElement.classList.remove('otr-splashing');
+      document.body.classList.remove('otr-splashing');
+      setTimeout(function () { if (splash.parentNode) splash.parentNode.removeChild(splash); }, 500);
+    }
+    function check() {
+      var waited = Date.now() - start;
+      if ((ready() && waited >= MIN) || waited >= MAX) { hide(); return; }
+      setTimeout(check, 40);
+    }
+    document.documentElement.classList.add('otr-splashing');
+    setTimeout(check, 40);
+  })();
+</script>
+<div id="root"></div>
+<template id="otr-mega-nav-template"><nav class="mx-auto hidden items-center xl:flex otr-mega-nav" aria-label="ناوبری اصلی" data-otr-mega-nav="1" data-otr-navdd="1" data-otr-tools-top="1"><a href="/" class="otr-mega-top">خانه</a><details class="otr-mega" data-otr-mega="1"><summary class="otr-mega-top" aria-haspopup="true"><span>اخبار اتریش</span><svg class="otr-mega__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="otr-mega__panel"><div class="otr-mega__head"><span class="otr-mega__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H4z"></path><path d="M17 9h3v8a2 2 0 0 1-2 2H6"></path><path d="M7 9h7M7 12h7M7 15h4"></path></svg>اخبار اتریش</span><span class="otr-mega__hint">روزانه به‌روز می‌شود</span></div><div class="otr-mega__list"><a class="otr-mega__item is-featured" href="/news"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H4z"></path><path d="M17 9h3v8a2 2 0 0 1-2 2H6"></path><path d="M7 9h7M7 12h7M7 15h4"></path></svg></span><span class="otr-mega__txt"><b>آخرین اخبار اتریش</b><small>رویدادها، قوانین و تصمیم‌های تازه دربارهٔ اتریش</small></span></a><a class="otr-mega__item" href="/articles"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22V5.5Z"></path><path d="M4 19a3 3 0 0 1 3-3h13"></path></svg></span><span class="otr-mega__txt"><b>تحلیل و گزارش</b><small>خوانش عمیق‌تر اخبار مهاجرت و زندگی در اتریش</small></span></a><a class="otr-mega__item" href="/immigration-calendar"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M8 3v4M16 3v4M3 11h18"></path></svg></span><span class="otr-mega__txt"><b>تقویم تعطیلات ۲۰۲۶</b><small>تعطیلی‌های رسمی و اثر آن بر اداره‌ها</small></span></a></div></div></details><details class="otr-mega" data-otr-mega="1"><summary class="otr-mega-top" aria-haspopup="true"><span>دانلودها</span><svg class="otr-mega__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="otr-mega__panel otr-mega__panel--cols2"><div class="otr-mega__head"><span class="otr-mega__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 21h14"></path></svg>دانلودها</span><span class="otr-mega__hint">فرم‌ها و مدارک رسمی</span></div><div class="otr-mega__list"><a class="otr-mega__item is-featured" href="/downloads"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 21h14"></path></svg></span><span class="otr-mega__txt"><b>همهٔ فرم‌ها و مدارک</b><small>کتابخانهٔ کامل فرم‌ها و لینک‌های رسمی</small></span></a><a class="otr-mega__item" href="/downloads#dl-visa"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z"></path><path d="M14 3v4h4M9 12h6M9 16h6"></path></svg></span><span class="otr-mega__txt"><b>ویزا و اقامت</b><small>فرم درخواست، تمدید و تغییر هدف</small></span></a><a class="otr-mega__item" href="/downloads#dl-residence"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"></circle><path d="m11 12 8-8M16 4l4 4M14 6l3 3"></path></svg></span><span class="otr-mega__txt"><b>کارت اقامت</b><small>فرم‌ها و چک‌لیست اقامت</small></span></a><a class="otr-mega__item" href="/downloads#dl-bank"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h15a2 2 0 0 1 2 2v10H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h13"></path><path d="M16 12h5v4h-5a2 2 0 0 1 0-4Z"></path></svg></span><span class="otr-mega__txt"><b>حساب بانکی</b><small>فرم افتتاح حساب و اطلاعات بانکی</small></span></a><a class="otr-mega__item" href="/downloads#dl-insurance"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.5 3.2 7.8 7.5 9.5 4.3-1.7 7.5-5 7.5-9.5V6L12 3Z"></path><path d="m8.8 12 2.1 2.1 4.5-4.6"></path></svg></span><span class="otr-mega__txt"><b>بیمه</b><small>فرم‌های ÖGK و بیمهٔ درمانی</small></span></a><a class="otr-mega__item" href="/downloads#dl-tax"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h4"></path></svg></span><span class="otr-mega__txt"><b>مالیات</b><small>فرم‌ها و اظهارنامهٔ مالیاتی</small></span></a><a class="otr-mega__item" href="/downloads#dl-family"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-1.8a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V21"></path><circle cx="9.5" cy="7" r="3.5"></circle><path d="M17 4.2a3.5 3.5 0 0 1 0 6.6M21 21v-1.8a4 4 0 0 0-3-3.8"></path></svg></span><span class="otr-mega__txt"><b>الحاق خانواده</b><small>فرم‌ها و مدارک خانواده</small></span></a><a class="otr-mega__item" href="/downloads#dl-melde"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><span class="otr-mega__txt"><b>ثبت آدرس (Meldezettel)</b><small>فرم ثبت اقامت و تغییر آدرس</small></span></a></div></div></details><details class="otr-mega" data-otr-mega="1"><summary class="otr-mega-top" aria-haspopup="true"><span>مقالات</span><svg class="otr-mega__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="otr-mega__panel otr-mega__panel--cols2"><div class="otr-mega__head"><span class="otr-mega__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22V5.5Z"></path><path d="M4 19a3 3 0 0 1 3-3h13"></path></svg>مقالات</span><span class="otr-mega__hint">راهنماهای ۲۰۲۶</span></div><div class="otr-mega__list"><a class="otr-mega__item is-featured" href="/articles"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22V5.5Z"></path><path d="M4 19a3 3 0 0 1 3-3h13"></path></svg></span><span class="otr-mega__txt"><b>همهٔ مقالات و راهنماها</b><small>آرشیو کامل مقالات تخصصی ۲۰۲۶</small></span></a><a class="otr-mega__item" href="/guide/immigration"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m16.2 7.8-2.4 6-6 2.4 2.4-6 6-2.4Z"></path></svg></span><span class="otr-mega__txt"><b>راهنمای مهاجرت</b><small>همهٔ مسیرها، مدارک و مراحل</small></span></a><a class="otr-mega__item" href="/guide/work"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg></span><span class="otr-mega__txt"><b>کار و RWR</b><small>کارفرما، حقوق و کارت RWR</small></span></a><a class="otr-mega__item" href="/article/%D8%AA%D8%AD%D8%B5%DB%8C%D9%84_%D8%AF%D8%B1_%D8%A7%D8%AA%D8%B1%DB%8C%D8%B4_%DB%B2%DB%B0%DB%B2%DB%B6"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Z"></path><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"></path></svg></span><span class="otr-mega__txt"><b>تحصیل در اتریش</b><small>پذیرش دانشگاه، ویزا و هزینه‌ها</small></span></a><a class="otr-mega__item" href="/guide/residence"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"></circle><path d="m11 12 8-8M16 4l4 4M14 6l3 3"></path></svg></span><span class="otr-mega__txt"><b>اقامت دائم و شهروندی</b><small>RWR Plus تا پاسپورت اتریش</small></span></a><a class="otr-mega__item" href="/guide/living"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10.2H14v-6h-4v6H3V10Z"></path></svg></span><span class="otr-mega__txt"><b>مسکن و زندگی</b><small>اجاره، محله و قرارداد</small></span></a></div></div></details><details class="otr-mega" data-otr-mega="1"><summary class="otr-mega-top" aria-haspopup="true"><span>اتریش</span><svg class="otr-mega__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="otr-mega__panel otr-mega__panel--cols2"><div class="otr-mega__head"><span class="otr-mega__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5"></path></svg>اتریش</span><span class="otr-mega__hint">راهنمای کشور و ۹ ایالت</span></div><div class="otr-mega__list"><a class="otr-mega__item is-featured" href="/austria"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5"></path></svg></span><span class="otr-mega__txt"><b>راهنمای کشور اتریش</b><small>زندگی، کار، تحصیل و مهاجرت در اتریش ۲۰۲۶</small></span></a><a class="otr-mega__item" href="/austria/wien"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5"></path></svg></span><span class="otr-mega__txt"><b>وین (Wien)</b><small>پایتخت؛ کار، مسکن و هزینه‌ها</small></span></a><a class="otr-mega__item" href="/austria/niederosterreich"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5"></path></svg></span><span class="otr-mega__txt"><b>اتریش سفلی (Niederösterreich)</b><small>اطراف وین؛ آرام‌تر و ارزان‌تر</small></span></a><a class="otr-mega__item" href="/austria/oberosterreich"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5"></path></svg></span><span class="otr-mega__txt"><b>اتریش علیا (Oberösterreich)</b><small>لینتس؛ صنعت و دانشگاه</small></span></a><a class="otr-mega__item" href="/austria/salzburg"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5"></path></svg></span><span class="otr-mega__txt"><b>زالتسبورگ (Salzburg)</b><small>موسیقی، گردشگری و مرز آلمان</small></span></a><a class="otr-mega__item" href="/austria/tirol"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5"></path></svg></span><span class="otr-mega__txt"><b>تیرول (Tirol)</b><small>اینسبروک؛ قلب آلپ</small></span></a><a class="otr-mega__item" href="/austria/steiermark"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5"></path></svg></span><span class="otr-mega__txt"><b>اشتایرمارک (Steiermark)</b><small>گراتس؛ شهر دانشگاهی</small></span></a><a class="otr-mega__item" href="/austria/kaernten"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5"></path></svg></span><span class="otr-mega__txt"><b>کرنتن (Kärnten)</b><small>دریاچه‌ها و کلاگنفورت</small></span></a><a class="otr-mega__item" href="/austria/vorarlberg"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5"></path></svg></span><span class="otr-mega__txt"><b>فورآرلبرگ (Vorarlberg)</b><small>برگنتس؛ غرب اتریش</small></span></a><a class="otr-mega__item" href="/austria/burgenland"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5"></path></svg></span><span class="otr-mega__txt"><b>بورگنلاند (Burgenland)</b><small>شرق آرام و تاکستان‌ها</small></span></a></div></div></details><details class="otr-mega" data-otr-mega="1"><summary class="otr-mega-top" aria-haspopup="true"><span>مسیرهای اقامت</span><svg class="otr-mega__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="otr-mega__panel otr-mega__panel--cols2"><div class="otr-mega__head"><span class="otr-mega__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m16.2 7.8-2.4 6-6 2.4 2.4-6 6-2.4Z"></path></svg>مسیرهای اقامت</span><span class="otr-mega__hint">انتخاب مسیر درست</span></div><div class="otr-mega__list"><a class="otr-mega__item is-featured" href="/immigration"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m16.2 7.8-2.4 6-6 2.4 2.4-6 6-2.4Z"></path></svg></span><span class="otr-mega__txt"><b>همهٔ مسیرهای اقامت</b><small>مقایسهٔ مسیرهای قانونی اقامت در اتریش</small></span></a><a class="otr-mega__item" href="/immigration-compare"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></span><span class="otr-mega__txt"><b>مقایسهٔ ۱۲ مسیر مهاجرت</b><small>شرایط، زمان و هزینهٔ هر مسیر</small></span></a><a class="otr-mega__item" href="/assessment/"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"></path></svg></span><span class="otr-mega__txt"><b>ارزیابی رایگان شانس اقامت</b><small>سنجش شانس اقامت در چند دقیقه</small></span></a><a class="otr-mega__item" href="/guide/immigration"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22V5.5Z"></path><path d="M4 19a3 3 0 0 1 3-3h13"></path></svg></span><span class="otr-mega__txt"><b>راهنمای جامع مهاجرت</b><small>راهنمای گام‌به‌گام مهاجرت ۲۰۲۶</small></span></a><a class="otr-mega__item" href="/immigration-glossary"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0L7 7ZM17 7l-3 6a3 3 0 0 0 6 0l-3-6ZM8 21h8"></path></svg></span><span class="otr-mega__txt"><b>واژه‌نامهٔ حقوقی</b><small>۳۰ اصطلاح کلیدی مهاجرت اتریش</small></span></a><a class="otr-mega__item" href="/feature/rwr-points"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h4"></path></svg></span><span class="otr-mega__txt"><b>امتیاز کارت RWR</b><small>محاسبهٔ امتیاز و شانس دعوت</small></span></a></div></div></details><details class="otr-mega" data-otr-mega="1"><summary class="otr-mega-top" aria-haspopup="true"><span>مهاجرت تخصصی</span><svg class="otr-mega__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="otr-mega__panel otr-mega__panel--cols2"><div class="otr-mega__head"><span class="otr-mega__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"></path><path d="m3 13 9 5 9-5M3 17l9 5 9-5"></path></svg>مهاجرت تخصصی</span><span class="otr-mega__hint">ابزارها و منابع تخصصی</span></div><div class="otr-mega__list"><a class="otr-mega__item is-featured" href="/immigration-tools"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h4"></path></svg></span><span class="otr-mega__txt"><b>میز ابزار محاسباتی ۲۰۲۶</b><small>حقوق، RWR، تمکن و MA35</small></span></a><a class="otr-mega__item" href="/immigration-glossary"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0L7 7ZM17 7l-3 6a3 3 0 0 0 6 0l-3-6ZM8 21h8"></path></svg></span><span class="otr-mega__txt"><b>واژه‌نامهٔ حقوقی مهاجرت</b><small>۳۰ اصطلاح کلیدی مهاجرت اتریش</small></span></a><a class="otr-mega__item" href="/immigration-cities"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><span class="otr-mega__txt"><b>شهرها و خدمات فارسی‌زبان</b><small>۹ شهر، اداره‌ها و خدمات</small></span></a><a class="otr-mega__item" href="/immigration-calendar"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M8 3v4M16 3v4M3 11h18"></path></svg></span><span class="otr-mega__txt"><b>تقویم تعطیلات ۲۰۲۶</b><small>۱۳ تعطیلی رسمی و فایل ICS</small></span></a><a class="otr-mega__item" href="/immigration-compare"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></span><span class="otr-mega__txt"><b>مقایسهٔ ۱۲ مسیر مهاجرت</b><small>شرایط، زمان و هزینهٔ هر مسیر</small></span></a><a class="otr-mega__item" href="/tools"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h4"></path></svg></span><span class="otr-mega__txt"><b>جعبه‌ابزار اتریش</b><small>۳۸ ماشین‌حساب و ابزار زندگی</small></span></a></div></div></details><details class="otr-mega" data-otr-mega="1"><summary class="otr-mega-top" aria-haspopup="true"><span>خدمات پس از ورود</span><svg class="otr-mega__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="otr-mega__panel otr-mega__panel--cols2"><div class="otr-mega__head"><span class="otr-mega__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 16 18-6-2-4-6 2-5-5-2 1 3 5-4 1.5L3 16Z"></path><path d="M3 21h18"></path></svg>خدمات پس از ورود</span><span class="otr-mega__hint">از فرودگاه تا استقرار کامل</span></div><div class="otr-mega__list"><a class="otr-mega__item is-featured" href="/after-arrival"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 16 18-6-2-4-6 2-5-5-2 1 3 5-4 1.5L3 16Z"></path><path d="M3 21h18"></path></svg></span><span class="otr-mega__txt"><b>همهٔ خدمات پس از ورود</b><small>نقشهٔ راه روزهای اول در اتریش</small></span></a><a class="otr-mega__item" href="/arrival/meldezettel"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><span class="otr-mega__txt"><b>ثبت آدرس (Meldezettel)</b><small>فرم و راهنمای سه‌روزه</small></span></a><a class="otr-mega__item" href="/arrival/krankenversicherung-ogk"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.5 3.2 7.8 7.5 9.5 4.3-1.7 7.5-5 7.5-9.5V6L12 3Z"></path><path d="m8.8 12 2.1 2.1 4.5-4.6"></path></svg></span><span class="otr-mega__txt"><b>بیمهٔ درمانی ÖGK</b><small>ثبت بیمه و کارت e-card</small></span></a><a class="otr-mega__item" href="/arrival/bankkonto"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h15a2 2 0 0 1 2 2v10H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h13"></path><path d="M16 12h5v4h-5a2 2 0 0 1 0-4Z"></path></svg></span><span class="otr-mega__txt"><b>حساب بانکی</b><small>افتتاح حساب و IBAN اتریشی</small></span></a><a class="otr-mega__item" href="/arrival/aufenthaltstitel"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"></circle><path d="m11 12 8-8M16 4l4 4M14 6l3 3"></path></svg></span><span class="otr-mega__txt"><b>کارت اقامت</b><small>دریافت، تمدید و تغییر</small></span></a><a class="otr-mega__item" href="/arrival/mietvertrag"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10.2H14v-6h-4v6H3V10Z"></path></svg></span><span class="otr-mega__txt"><b>قرارداد اجاره</b><small>نکات حقوقی و مدارک لازم</small></span></a><a class="otr-mega__item" href="/arrival/deutschkurse"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Z"></path><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"></path></svg></span><span class="otr-mega__txt"><b>کلاس زبان آلمانی</b><small>سطح‌ها، هزینه و ثبت‌نام</small></span></a><a class="otr-mega__item" href="/arrival/schule-kindergarten"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-1.8a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V21"></path><circle cx="9.5" cy="7" r="3.5"></circle><path d="M17 4.2a3.5 3.5 0 0 1 0 6.6M21 21v-1.8a4 4 0 0 0-3-3.8"></path></svg></span><span class="otr-mega__txt"><b>مدرسه و مهدکودک</b><small>ثبت‌نام و سیستم آموزشی</small></span></a><a class="otr-mega__item" href="/arrival/rwr-plus-familiennachzug"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"></circle><path d="m11 12 8-8M16 4l4 4M14 6l3 3"></path></svg></span><span class="otr-mega__txt"><b>RWR Plus و الحاق خانواده</b><small>اقامت دائم و همراهی خانواده</small></span></a></div></div></details><details class="otr-mega" data-otr-mega="1"><summary class="otr-mega-top" aria-haspopup="true"><span>پادکست‌ها</span><svg class="otr-mega__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="otr-mega__panel"><div class="otr-mega__head"><span class="otr-mega__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"></path></svg>پادکست‌ها</span><span class="otr-mega__hint">شنیدنی‌های مهاجرت</span></div><div class="otr-mega__list"><a class="otr-mega__item is-featured" href="/podcasts"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"></path></svg></span><span class="otr-mega__txt"><b>همهٔ پادکست‌ها و اپیزودها</b><small>۶ اپیزود تخصصی با متن کامل</small></span></a><a class="otr-mega__item" href="/guide/immigration"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22V5.5Z"></path><path d="M4 19a3 3 0 0 1 3-3h13"></path></svg></span><span class="otr-mega__txt"><b>راهنمای مهاجرت</b><small>متن کامل راهنمای گام‌به‌گام</small></span></a><a class="otr-mega__item" href="/articles"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z"></path><path d="M14 3v4h4M9 12h6M9 16h6"></path></svg></span><span class="otr-mega__txt"><b>مقالات مرتبط</b><small>بیشتر بخوانید و بشنوید</small></span></a></div></div></details><details class="otr-mega" data-otr-mega="1"><summary class="otr-mega-top" aria-haspopup="true"><span>ابزارها</span><svg class="otr-mega__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="otr-mega__panel otr-mega__panel--cols2"><div class="otr-mega__head"><span class="otr-mega__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h4"></path></svg>ابزارها</span><span class="otr-mega__hint">ماشین‌حساب‌های کاربردی</span></div><div class="otr-mega__list"><a class="otr-mega__item is-featured" href="/tools"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h4"></path></svg></span><span class="otr-mega__txt"><b>جعبه‌ابزار اتریش</b><small>۳۸ ماشین‌حساب و ابزار زندگی در اتریش</small></span></a><a class="otr-mega__item" href="/feature/brutto-netto"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h15a2 2 0 0 1 2 2v10H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h13"></path><path d="M16 12h5v4h-5a2 2 0 0 1 0-4Z"></path></svg></span><span class="otr-mega__txt"><b>حقوق خالص (Brutto به Netto)</b><small>محاسبهٔ حقوق ماهانه در اتریش</small></span></a><a class="otr-mega__item" href="/feature/rwr-points"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"></path></svg></span><span class="otr-mega__txt"><b>امتیاز کارت RWR</b><small>سنجش امتیاز و شانس اقامت</small></span></a><a class="otr-mega__item" href="/feature/financial-means"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h15a2 2 0 0 1 2 2v10H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h13"></path><path d="M16 12h5v4h-5a2 2 0 0 1 0-4Z"></path></svg></span><span class="otr-mega__txt"><b>تمکن مالی</b><small>برآورد موجودی بانکی لازم</small></span></a><a class="otr-mega__item" href="/feature/ma35-branches"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V7l8-4v18M12 10h8v11M2 21h20"></path><path d="M7 9v.01M7 13v.01M7 17v.01M16 14v.01M16 18v.01"></path></svg></span><span class="otr-mega__txt"><b>شعب MA35</b><small>مسیریاب ۲۳ منطقهٔ وین</small></span></a><a class="otr-mega__item" href="/cost-of-living"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></span><span class="otr-mega__txt"><b>هزینهٔ زندگی</b><small>مقایسهٔ ۶ شهر اتریش</small></span></a><a class="otr-mega__item" href="/immigration-tools"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h4"></path></svg></span><span class="otr-mega__txt"><b>میز ابزار محاسباتی</b><small>حقوق، RWR، تمکن و MA35</small></span></a></div></div></details><details class="otr-mega" data-otr-mega="1"><summary class="otr-mega-top" aria-haspopup="true"><span>نیازمندی‌ها</span><svg class="otr-mega__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="otr-mega__panel otr-mega__panel--cols2"><div class="otr-mega__head"><span class="otr-mega__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10M3 10l2-6h14l2 6"></path><path d="M9 20v-6h6v6"></path></svg>نیازمندی‌ها</span><span class="otr-mega__hint">کسب‌وکارهای فارسی‌زبان</span></div><div class="otr-mega__list"><a class="otr-mega__item is-featured" href="/needs/"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10M3 10l2-6h14l2 6"></path><path d="M9 20v-6h6v6"></path></svg></span><span class="otr-mega__txt"><b>دایرکتوری نیازمندی‌ها</b><small>کسب‌وکارها و خدمات فارسی‌زبان اتریش</small></span></a><a class="otr-mega__item" href="/doctors"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg></span><span class="otr-mega__txt"><b>مهاجرت پزشکان و دندانپزشکان</b><small>تأیید مدرک، زبان و مجوز کار</small></span></a><a class="otr-mega__item" href="/lawyer"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0L7 7ZM17 7l-3 6a3 3 0 0 0 6 0l-3-6ZM8 21h8"></path></svg></span><span class="otr-mega__txt"><b>وکیل ایرانی در اتریش</b><small>چه زمانی و چطور وکیل بگیریم</small></span></a><a class="otr-mega__item" href="/feature/persian-dir"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-1.8a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V21"></path><circle cx="9.5" cy="7" r="3.5"></circle><path d="M17 4.2a3.5 3.5 0 0 1 0 6.6M21 21v-1.8a4 4 0 0 0-3-3.8"></path></svg></span><span class="otr-mega__txt"><b>پزشکان و خدمات فارسی‌زبان</b><small>پزشک، مترجم و خدمات</small></span></a><a class="otr-mega__item" href="/immigration-cities"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><span class="otr-mega__txt"><b>شهرها و خدمات فارسی‌زبان</b><small>۹ شهر اتریش</small></span></a></div></div></details><details class="otr-mega" data-otr-mega="1"><summary class="otr-mega-top" aria-haspopup="true"><span>دربارهٔ ما</span><svg class="otr-mega__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="otr-mega__panel otr-mega__panel--cols2"><div class="otr-mega__head"><span class="otr-mega__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5M12 8h.01"></path></svg>دربارهٔ ما</span><span class="otr-mega__hint">دربارهٔ اتریش‌نشین</span></div><div class="otr-mega__list"><a class="otr-mega__item is-featured" href="/about"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5M12 8h.01"></path></svg></span><span class="otr-mega__txt"><b>دربارهٔ اتریش‌نشین</b><small>داستان، هدف و تیم تحریریه</small></span></a><a class="otr-mega__item" href="/contact"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-1.8a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V21"></path><circle cx="9.5" cy="7" r="3.5"></circle><path d="M17 4.2a3.5 3.5 0 0 1 0 6.6M21 21v-1.8a4 4 0 0 0-3-3.8"></path></svg></span><span class="otr-mega__txt"><b>تماس با ما</b><small>راه‌های ارتباط مستقیم</small></span></a><a class="otr-mega__item" href="/editorial"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z"></path><path d="M14 3v4h4M9 12h6M9 16h6"></path></svg></span><span class="otr-mega__txt"><b>تحریریه و روش کار</b><small>منابع و روش تهیهٔ محتوا</small></span></a><a class="otr-mega__item" href="/faq"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m16.2 7.8-2.4 6-6 2.4 2.4-6 6-2.4Z"></path></svg></span><span class="otr-mega__txt"><b>پرسش‌های متداول</b><small>پاسخ پرسش‌های پرتکرار</small></span></a><a class="otr-mega__item" href="/privacy"><span class="otr-mega__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.5 3.2 7.8 7.5 9.5 4.3-1.7 7.5-5 7.5-9.5V6L12 3Z"></path><path d="m8.8 12 2.1 2.1 4.5-4.6"></path></svg></span><span class="otr-mega__txt"><b>حریم خصوصی</b><small>نحوهٔ نگهداری اطلاعات</small></span></a></div></div></details></nav></template>
+    
+    <script defer src="/assets/otrish-runtime-home.js?v=423a9fae" data-otr-tags data-ga4="G-B840VNX7Y4" data-clarity="xlsj2y7r0a" data-ahrefs="/WJQGG9Dltm74NhHWO9snA" data-delay="12000"></script>
+<script defer src="/assets/otrish-mega-menu-2026.js?v=59e3ac09"></script>
+    <script src="/assets/otrish-admin-link.js?v=770d645c" defer></script>
+    <script>if(location.pathname.replace(/\/+$/,"")==="/workspace"){var s=document.createElement("script");s.src="/assets/otrish-workspace-admin.js?v=661365af";s.defer=1;document.head.appendChild(s);}</script>
+</body>
+</html>

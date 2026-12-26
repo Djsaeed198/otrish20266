@@ -1,0 +1,2014 @@
+{
+"پارتی-تکنو-در-گرله-فورله": {
+"lat": "Techno Party at Grelle Forelle",
+"fa": "پارتی تکنو در گرله فورله"
+},
+"باله-و-اپرای-وین": {
+"lat": "Ballet & Opera Wien",
+"fa": "باله و اپرای وین"
+},
+"اوپن-جَز-وین": {
+"lat": "Open Jazz Wien",
+"fa": "اوپن جز وین"
+},
+"جَز-فست-وین": {
+"lat": "Jazz Fest Wien",
+"fa": "جز فست وین"
+},
+"فستیوال-جزیره-دانوب-وین": {
+"lat": "Festival Jazireh Donau Wien",
+"fa": "فستیوال جزیره دانوب وین"
+},
+"فرش-فروشی-وقالیشویی-كوكاس": {
+"lat": "Farsh Forushi Qalishuyi Kokas",
+"fa": "فرش فروشی وقالیشویی کوکاس"
+},
+"فرش-فروشی-نگين-مشهد": {
+"lat": "Farsh Forushi Negin Mashhad",
+"fa": "فرش فروشی نگین مشهد"
+},
+"فرش-فروشی-و-قالیشویی-زمانى": {
+"lat": "Farsh Forushi & Qalishuyi Zamani",
+"fa": "فرش فروشی و قالیشویی زمانی"
+},
+"فرش-فروشی-عباسى": {
+"lat": "Farsh Forushi Abbasi",
+"fa": "فرش فروشی عباسی"
+},
+"فرش-فروشی-اصغر-وكيل-عدلى": {
+"lat": "Farsh Forushi Asghar Vakil Adli",
+"fa": "فرش فروشی اصغر وکیل عدلی"
+},
+"فرش-فروشی-زرگريان": {
+"lat": "Farsh Forushi Zargarian",
+"fa": "فرش فروشی زرگریان"
+},
+"فرش-فروشی-پرزر": {
+"lat": "Farsh Forushi Parzar",
+"fa": "فرش فروشی پرزر"
+},
+"فرش-فروشی-كاسپين": {
+"lat": "Farsh Forushi Caspian",
+"fa": "فرش فروشی کاسپین"
+},
+"فرش-فروشی-سيامك": {
+"lat": "Farsh Forushi Siamak",
+"fa": "فرش فروشی سیامک"
+},
+"فرش-فروشی-مجيد-هوم": {
+"lat": "Farsh Forushi Majid Home",
+"fa": "فرش فروشی مجید هوم"
+},
+"قالیشویی-اطلس": {
+"lat": "Qalishuyi Atlas",
+"fa": "قالیشویی اطلس"
+},
+"کوه-اشنیبرگ-وین": {
+"lat": "Kuh Aschniberg Wien",
+"fa": "کوه اشنیبرگ وین"
+},
+"دریاچه-نوی-زیدل": {
+"lat": "Neusiedler See",
+"fa": "دریاچه نوی زیدل"
+},
+"پارك-پراتر-شهربازى": {
+"lat": "Park Prater Shahrebazi",
+"fa": "پارک پراتر ( شهربازی )"
+},
+"پارک-تورکن-شانتس": {
+"lat": "Park Turken Schanz",
+"fa": "پارک تورکن  شانتس"
+},
+"پارک-دونا": {
+"lat": "Park Donau",
+"fa": "پارک دونا"
+},
+"پارک-لاینزر-تیرگارتن": {
+"lat": "Park Lainzer Tiergarten",
+"fa": "پارک لاینزر تیرگارتن"
+},
+"باغ-بورگ-گارتن": {
+"lat": "Bagh Burg Garten",
+"fa": "باغ بورگ  گارتن"
+},
+"پارک-فولکس-گارتن": {
+"lat": "Park Volks Garten",
+"fa": "پارک فولکس گارتن"
+},
+"پارک-اشتات-پارک": {
+"lat": "Park Stadt Park",
+"fa": "پارک اشتات پارک"
+},
+"پارک-آوگار-تن": {
+"lat": "Park Augar ten",
+"fa": "پارک آوگار تن"
+},
+"قصر-هوفبورگ": {
+"lat": "Qasr Hofburg",
+"fa": "قصر هوفبورگ"
+},
+"مكمل-ورزشى": {
+"lat": "Mokammel Varzeshi",
+"fa": "مکمل ورزشی"
+},
+"قنادی-سامه": {
+"lat": "Qannadi Sameh",
+"fa": "قنادی سامه"
+},
+"قنادی-آپامه": {
+"lat": "Qannadi Apameh",
+"fa": "قنادی آپامه"
+},
+"نانوايى-تاندور": {
+"lat": "Nanvayi Tandor",
+"fa": "نانوایی تاندور"
+},
+"نانوايى-نان-تنوری-وین": {
+"lat": "Nanvayi Nan Tanuri Wien",
+"fa": "نانوایی نان تنوری وین"
+},
+"نانوايى-باقرى": {
+"lat": "Nanvayi Bagheri",
+"fa": "نانوایی باقری"
+},
+"نانوايى-کیمیا": {
+"lat": "Nanvayi Kimia",
+"fa": "نانوایی کیمیا"
+},
+"كلينيك-زيبايى-جوونيل": {
+"lat": "Clinic Zibayi Juvenil",
+"fa": "کلینیک زیبایی جوونیل"
+},
+"آرايشگاه-پرشيا": {
+"lat": "Arayeshgah Persia",
+"fa": "آرایشگاه پرشیا"
+},
+"آرايشگاه-كوپف-ورك": {
+"lat": "Arayeshgah Kopf Werk",
+"fa": "آرایشگاه کوپف ورک"
+},
+"آرايشگاه-دريا": {
+"lat": "Arayeshgah Darya",
+"fa": "آرایشگاه دریا"
+},
+"آرايشگاه-فورست": {
+"lat": "Arayeshgah Forest",
+"fa": "آرایشگاه فورست"
+},
+"آرايشگاه-مست-و-افرو": {
+"lat": "Arayeshgah Mast & Afro",
+"fa": "آرایشگاه مست و افرو"
+},
+"آرايشگاه-بهار": {
+"lat": "Arayeshgah Bahar",
+"fa": "آرایشگاه بهار"
+},
+"كلينيك-زيبايي-نوشين": {
+"lat": "Clinic Zibayi Noshin",
+"fa": "کلینیک زیبایی نوشین"
+},
+"كلينيك-زيبايى-اسكين-بار": {
+"lat": "Clinic Zibayi Skin Bar",
+"fa": "کلینیک زیبایی اسکین بار"
+},
+"سالن-ناخن-سونیل": {
+"lat": "Salon Nakhoon Sunil",
+"fa": "سالن ناخن سونیل"
+},
+"سالن-ناخن-نگین-ملکی": {
+"lat": "Salon Nakhoon Negin Maleki",
+"fa": "سالن ناخن نگین ملکی"
+},
+"بونت-هايت": {
+"lat": "Bount Height",
+"fa": "بونت هایت"
+},
+"مهشاد-استاديو": {
+"lat": "Mahshad Studio",
+"fa": "مهشاد استادیو"
+},
+"آريا-استاديو": {
+"lat": "Aria Studio",
+"fa": "آریا استادیو"
+},
+"تشريفات-تدفين-ابنر": {
+"lat": "Tashrifat Tadfin Ebner",
+"fa": "تشریفات تدفین ابنر"
+},
+"تشريفات-كريستال": {
+"lat": "Tashrifat Kristall",
+"fa": "تشریفات کریستال"
+},
+"تشريفات-شهرزاد": {
+"lat": "Tashrifat Shahrzad",
+"fa": "تشریفات شهرزاد"
+},
+"تشريفات-سفير": {
+"lat": "Tashrifat Safir",
+"fa": "تشریفات سفیر"
+},
+"بیمارستان-حوادث": {
+"lat": "Bimarestan Havades",
+"fa": "بیمارستان حوادث"
+},
+"بیمارستان-هانوش": {
+"lat": "Bimarestan Hanusch",
+"fa": "بیمارستان هانوش"
+},
+"بیمارستان-فلوریدزدورف": {
+"lat": "Bimarestan Floridsdorf",
+"fa": "بیمارستان فلوریدزدورف"
+},
+"بیمارستان-دونا-اشتات": {
+"lat": "Bimarestan Donau Stadt",
+"fa": "بیمارستان دونا اشتات"
+},
+"بیمارستان-لنداشتراسه": {
+"lat": "Bimarestan Landstrasse",
+"fa": "بیمارستان لنداشتراسه"
+},
+"بیمارستان-فاوریتن": {
+"lat": "Bimarestan Favoriten",
+"fa": "بیمارستان فاوریتن"
+},
+"بیمارستان-اوتاکرینگ": {
+"lat": "Bimarestan Ottakring",
+"fa": "بیمارستان اوتاکرینگ"
+},
+"بیمارستان-هیتزینگ": {
+"lat": "Bimarestan Hietzing",
+"fa": "بیمارستان هیتزینگ"
+},
+"بیمارستان-عمومی-آکاها": {
+"lat": "Bimarestan Omumi AKH",
+"fa": "بیمارستان عمومی آکاها"
+},
+"آرايشگاه-الهام-ثنايى": {
+"lat": "Arayeshgah Elham Sanayi",
+"fa": "آرایشگاه الهام ثنایی"
+},
+"آرایشگاه-کات-استیشن": {
+"lat": "Arayeshgah Cut Station",
+"fa": "آرایشگاه کات استیشن"
+},
+"آرایشگاه-اشکان": {
+"lat": "Arayeshgah Ashkan",
+"fa": "آرایشگاه اشکان"
+},
+"آرایشگاه-شوکا": {
+"lat": "Arayeshgah Shoka",
+"fa": "آرایشگاه شوکا"
+},
+"داروخانه-هرمينن": {
+"lat": "Darukhaneh Herminen",
+"fa": "داروخانه هرمینن"
+},
+"آرایشگاه-ابی": {
+"lat": "Arayeshgah Abi",
+"fa": "آرایشگاه ابی"
+},
+"داروخانه-دكتر-طاهری": {
+"lat": "Darukhaneh Dr. Tahri",
+"fa": "داروخانه دکتر طاهری"
+},
+"موزه-منطقه-۸-وین-یوزف-شتات": {
+"lat": "Museum Manteqe 8 Wien Josef Stadt",
+"fa": "موزه منطقه ۸ وین (یوزف شتات)"
+},
+"موزه-هرمس-ویلا-در-جنگل-وین": {
+"lat": "Museum Hermes villa at Jangal Wien",
+"fa": "موزه هرمس ویلا (در جنگل وین)"
+},
+"مرکز-معماری-وین": {
+"lat": "Markaz Memari Wien",
+"fa": "مرکز معماری وین"
+},
+"موزه-ساعت-وین": {
+"lat": "Museum Saat Wien",
+"fa": "موزه ساعت وین"
+},
+"موزه-تئاتر-اتریش": {
+"lat": "Museum Theater Osterreich",
+"fa": "موزه تئاتر اتریش"
+},
+"موزه-یهودیان-وین": {
+"lat": "Museum Yahudiyan Wien",
+"fa": "موزه یهودیان وین"
+},
+"موزه-جهان-وین": {
+"lat": "Museum Jahan Wien",
+"fa": "موزه جهان وین"
+},
+"موزه-هنر-مدرن-وین": {
+"lat": "Museum Honar Modern Wien",
+"fa": "موزه هنر مدرن وین"
+},
+"محله-موزه-های-وین": {
+"lat": "Mahalle Museum Hay Wien",
+"fa": "محله موزه های وین"
+},
+"موزه-لئوپولد": {
+"lat": "Museum Leopold",
+"fa": "موزه لئوپولد"
+},
+"موزه-زیگموند-فروید": {
+"lat": "Museum Sigmund Freud",
+"fa": "موزه زیگموند فروید"
+},
+"موزه-تاریخ-هنر-وین": {
+"lat": "Museum Tarikh Honar Wien",
+"fa": "موزه تاریخ هنر وین"
+},
+"خانه-موسیقی": {
+"lat": "Khaneh Musiqi",
+"fa": "خانه موسیقی"
+},
+"موزه-آلبرتینا": {
+"lat": "Museum Albertina",
+"fa": "موزه آلبرتینا"
+},
+"موزه-فناوری-وین": {
+"lat": "Museum Fanavari Wien",
+"fa": "موزه فناوری وین"
+},
+"موزه-سی-سی-ملکه-الیزابت": {
+"lat": "Museum Si Si Malakeh Elisabeth",
+"fa": "موزه سی سی (ملکه الیزابت)"
+},
+"صرافی-آرمانی": {
+"lat": "Sarrafi Armani",
+"fa": "صرافی آرمانی"
+},
+"گروه-مالی-آریا": {
+"lat": "Goruh Mali Aria",
+"fa": "گروه مالی آریا"
+},
+"شرکت-حسابداری-لون-آرت": {
+"lat": "Sherkat Hesabdari Lon Art",
+"fa": "شرکت حسابداری لون آرت"
+},
+"شرکت-مهاریس": {
+"lat": "Sherkat Maharis",
+"fa": "شرکت مهاریس"
+},
+"شاهين-صاحبكار-کارشناس-بیمه": {
+"lat": "Shahin Sahebkar | Karshenas Bimeh",
+"fa": "شاهین صاحبکار | کارشناس بیمه"
+},
+"بهروزى-کارشناس-بیمه": {
+"lat": "Behrouzi | Karshenas Bimeh",
+"fa": "بهروزی | کارشناس بیمه"
+},
+"فرشاد-مصلى-نژاد-کارشناس-بیمه": {
+"lat": "Farshad Mosalla Nejad | Karshenas Bimeh",
+"fa": "فرشاد مصلی نژاد | کارشناس بیمه"
+},
+"همایون-علیزاده-مترجم-رسمی": {
+"lat": "Homayoun Alizadeh | Motarjem Rasmi",
+"fa": "همایون علیزاده | مترجم رسمی"
+},
+"سارا-منافى-مترجم-رسمی": {
+"lat": "Sara Monafi | Motarjem Rasmi",
+"fa": "سارا منافی | مترجم رسمی"
+},
+"کنسرت-دوگانه-آوین-احمدی-و-سانام-معروف-خانی": {
+"lat": "Konzert Doganeh Avin Ahmadi & Sanam Mrof Khani",
+"fa": "کنسرت دوگانه آوین احمدی و سانام معروف خانی"
+},
+"فرزاد-فرقانى-مترجم-رسمی": {
+"lat": "Farzad Forghani | Motarjem Rasmi",
+"fa": "فرزاد فرقانی | مترجم رسمی"
+},
+"عاطفه-انگلهارت-مترجم-رسمی": {
+"lat": "Atefeh Engelhart | Motarjem Rasmi",
+"fa": "عاطفه انگلهارت | مترجم رسمی"
+},
+"هانوفر-ماركت-بازار-ترك": {
+"lat": "Hannover Markt Bazar Tork",
+"fa": "هانوفر مارکت ( بازار ترک )"
+},
+"مايزل-بازار-ترك": {
+"lat": "Meisel Bazar Tork",
+"fa": "مایزل ( بازار ترک )"
+},
+"نمایش-فیلم-آخرین-سفیر": {
+"lat": "Namayesh Film Akhrin Safir",
+"fa": "نمایش فیلم «آخرین سفیر»"
+},
+"موزه-تاریخ-طبیعی-وین": {
+"lat": "Museum Tarikh Tabiei Wien",
+"fa": "موزه تاریخ طبیعی وین"
+},
+"گالری-بلودر-belvedere": {
+"lat": "Galerie Belvedere Belvedere",
+"fa": "گالری بلودر (Belvedere)"
+},
+"سوپر-تهران-ماركت": {
+"lat": "Super Tehran Markt",
+"fa": "سوپر تهران مارکت"
+},
+"مايدلينگر-بازار-ترك": {
+"lat": "Meidlinger Bazar Tork",
+"fa": "مایدلینگر ( بازار ترک )"
+},
+"ويكتور-ادلر-بازار-ترك": {
+"lat": "Viktor Adler Bazar Tork",
+"fa": "ویکتور ادلر ( بازار ترک )"
+},
+"برونن-ماركت-بازار-ترك": {
+"lat": "Brunnen Markt Bazar Tork",
+"fa": "برونن مارکت( بازار ترک )"
+},
+"ایران-در-دوره-رضاشاه؛-سیاست،-فرهنگ-و-دولت-سازی": {
+"lat": "Iran at Doreh Reza Shah Siasat Farhang & Dolt Sazi",
+"fa": "ایران در دوره رضاشاه؛ سیاست، فرهنگ و دولت سازی"
+},
+"سوپرماركت-نيما": {
+"lat": "Supermarkt Nima",
+"fa": "سوپرمارکت نیما"
+},
+"سوپر-ماركت-روبين": {
+"lat": "Super Markt Rubin",
+"fa": "سوپر مارکت روبین"
+},
+"سوپر-ماركت-خراسان": {
+"lat": "Super Markt Khorasan",
+"fa": "سوپر مارکت خراسان"
+},
+"سوپر-تهران-ماركت-2": {
+"lat": "Super Tehran Markt",
+"fa": "سوپر تهران مارکت"
+},
+"سوپر-نیکی-منطقه-۲۰": {
+"lat": "Super Niki Manteqe 20",
+"fa": "سوپر نیکی منطقه ۲۰"
+},
+"سوپر-نیکی-منطقه-۲۲": {
+"lat": "Super Niki Manteqe 22",
+"fa": "سوپر نیکی منطقه ۲۲"
+},
+"سوپر-نیکی-منطقه-۱۰": {
+"lat": "Super Niki Manteqe 10",
+"fa": "سوپر نیکی منطقه ۱۰"
+},
+"دکتر-زهرا-روحانی": {
+"lat": "Dr. Zahra Rouhani",
+"fa": "دکتر زهرا روحانی"
+},
+"رستوران-افغانى-گل-ياس-وحيد-دونر": {
+"lat": "Restaurant Afghanisch Gol Yas Vahid Doner",
+"fa": "رستوران افغانی گل یاس وحید دونر"
+},
+"رستوران-افغانى-سمرقند": {
+"lat": "Restaurant Afghanisch Samarqand",
+"fa": "رستوران افغانی سمرقند"
+},
+"رستوران-افغانی-دل": {
+"lat": "Restaurant Afghanisch Del",
+"fa": "رستوران افغانی دل"
+},
+"رستوران-افغانى-آربايلو": {
+"lat": "Restaurant Afghanisch Arbaylo",
+"fa": "رستوران افغانی آربایلو"
+},
+"رستوران-افغانى-اوكى": {
+"lat": "Restaurant Afghanisch Okey",
+"fa": "رستوران افغانی اوکی"
+},
+"فست-فود-كينگ-هوس": {
+"lat": "Fast Food King House",
+"fa": "فست فود کینگ هوس"
+},
+"فست-فود-پارس-فود-وين": {
+"lat": "Fast Food Pars Food Wien",
+"fa": "فست فود پارس فود وین"
+},
+"فست-فود-بيگ-باكس": {
+"lat": "Fast Food Big Box",
+"fa": "فست فود بیگ باکس"
+},
+"كافه-آرتميس": {
+"lat": "Cafe Artemis",
+"fa": "کافه آرتمیس"
+},
+"رستوران-بيرون-بر-ان-ام": {
+"lat": "Restaurant Biron Br An & Am",
+"fa": "رستوران بیرون بر ان & ام"
+},
+"رستوران-على-و-بابا": {
+"lat": "Restaurant Ali & Baba",
+"fa": "رستوران علی و بابا"
+},
+"رستوران-شيراز": {
+"lat": "Restaurant Shiraz",
+"fa": "رستوران شیراز"
+},
+"رستوران-زعفران": {
+"lat": "Restaurant Safran",
+"fa": "رستوران زعفران"
+},
+"رستوران-ياس": {
+"lat": "Restaurant Yas",
+"fa": "رستوران یاس"
+},
+"رستوران-ترمه": {
+"lat": "Restaurant Termeh",
+"fa": "رستوران ترمه"
+},
+"رستوران-كلبه": {
+"lat": "Restaurant Kolbeh",
+"fa": "رستوران کلبه"
+},
+"رستوران-حاتم": {
+"lat": "Restaurant Hatam",
+"fa": "رستوران حاتم"
+},
+"رستوران-سنتور": {
+"lat": "Restaurant Santur",
+"fa": "رستوران سنتور"
+},
+"رستوران-هزارو-يك-شب": {
+"lat": "Restaurant Hezar-o Yek Shab",
+"fa": "رستوران هزارو یک شب"
+},
+"رستوران-حافظ": {
+"lat": "Restaurant Hafez",
+"fa": "رستوران حافظ"
+},
+"رستوران-آپادانا": {
+"lat": "Restaurant Apadana",
+"fa": "رستوران آپادانا"
+},
+"آشپزخانه-مامان-پز": {
+"lat": "Ashpazkhaneh Maman Paz",
+"fa": "آشپزخانه مامان پز"
+},
+"رستوران-کاسپین": {
+"lat": "Restaurant Caspian",
+"fa": "رستوران کاسپین"
+},
+"رستوران-پارس": {
+"lat": "Restaurant Pars",
+"fa": "رستوران پارس"
+},
+"رستوران-ترنج": {
+"lat": "Restaurant Toranj",
+"fa": "رستوران ترنج"
+},
+"رویا-رمضانی-فرد": {
+"lat": "Roya Ramazani Fard",
+"fa": "رویا رمضانی فرد"
+},
+"اليزابت-گلستانى-گروبر": {
+"lat": "Elisabeth Golestani Gruber",
+"fa": "الیزابت گلستانی گروبر"
+},
+"سهیل-یوسف-الهی": {
+"lat": "Soheil Yousef Elahi",
+"fa": "سهیل یوسف الهی"
+},
+"ژينوس-هاسلينگر-اكرميان": {
+"lat": "Zhinous Haslingr Akramian",
+"fa": "ژینوس هاسلینگر اکرمیان"
+},
+"احمد-عبدى": {
+"lat": "Ahmad Abdi",
+"fa": "احمد عبدی"
+},
+"سيامك-انصارى-شاهرضايى": {
+"lat": "Siamak Ansari Shahrzayi",
+"fa": "سیامک انصاری شاهرضایی"
+},
+"زينت-السادات-وطن-پرست": {
+"lat": "Zinat Alsadat Vatan Parast",
+"fa": "زینت السادات وطن پرست"
+},
+"كاميار-ولى-پور": {
+"lat": "Kamyar Vali Pour",
+"fa": "کامیار ولی پور"
+},
+"رضا-ولى-پور": {
+"lat": "Reza Vali Pour",
+"fa": "رضا ولی پور"
+},
+"حامد-شاهى": {
+"lat": "Hamed Shahi",
+"fa": "حامد شاهی"
+},
+"ژاله-زرزا": {
+"lat": "Zhaleh Zarza",
+"fa": "ژاله زرزا"
+},
+"يووتا-زاكريان": {
+"lat": "Jutta Zakarian",
+"fa": "یووتا زاکریان"
+},
+"حميد-تجاره": {
+"lat": "Hamid Tejareh",
+"fa": "حمید تجاره"
+},
+"شكيبا-شكرى": {
+"lat": "Shakiba Shokri",
+"fa": "شکیبا شکری"
+},
+"رگينا-شكرى": {
+"lat": "Regina Shokri",
+"fa": "رگینا شکری"
+},
+"ليلا-ظفرخان": {
+"lat": "Leila Zafarkhan",
+"fa": "لیلا ظفرخان"
+},
+"فاطمه-سلمانيان-حاجى-آقا": {
+"lat": "Fatemeh Salmanian Haji Agha",
+"fa": "فاطمه سلمانیان حاجی آقا"
+},
+"رحمان-رسوليان": {
+"lat": "Rahman Rasoulian",
+"fa": "رحمان رسولیان"
+},
+"روح-الله-راحمى": {
+"lat": "Roh Alleh Rahemi",
+"fa": "روح الله راحمی"
+},
+"مژگان-بخشنده-سلامت": {
+"lat": "Mojgan Bakhshandeh Salamat",
+"fa": "مژگان بخشنده سلامت"
+},
+"فرنوش-اوحادى": {
+"lat": "Farnoush Ohadi",
+"fa": "فرنوش اوحادی"
+},
+"كامبيز-مدرسى": {
+"lat": "Kambiz Modarresi",
+"fa": "کامبیز مدرسی"
+},
+"كيومرث-حريرى": {
+"lat": "Kiomars Hariri",
+"fa": "کیومرث حریری"
+},
+"منيژه-هامبرگر": {
+"lat": "Manijeh Hamberger",
+"fa": "منیژه هامبرگر"
+},
+"سارا-حكيمزاده": {
+"lat": "Sara Hkimzadeh",
+"fa": "سارا حکیمزاده"
+},
+"خاطره-قاسمى": {
+"lat": "Khatereh Ghasemi",
+"fa": "خاطره قاسمی"
+},
+"فريده-بكزاده-مرزبالى": {
+"lat": "Farideh Bkzadeh Marzbali",
+"fa": "فریده بکزاده مرزبالی"
+},
+"نينا-عالم": {
+"lat": "Nina Alam",
+"fa": "نینا عالم"
+},
+"آتوسا-مستان": {
+"lat": "Atousa Mastan",
+"fa": "آتوسا مستان"
+},
+"مهدى-ملك-زاده": {
+"lat": "Mehdi Malek Zadeh",
+"fa": "مهدی ملک زاده"
+},
+"سميرا-مجلسى": {
+"lat": "Samira Mjlsi",
+"fa": "سمیرا مجلسی"
+},
+"بابك-مهدوى": {
+"lat": "Babak Mahdavi",
+"fa": "بابک مهدوی"
+},
+"حسن-كارخانه": {
+"lat": "Hassan Karkhaneh",
+"fa": "حسن کارخانه"
+},
+"آناهيتا-حسين-نژاد": {
+"lat": "Anahita Hossein Nejad",
+"fa": "آناهیتا حسین نژاد"
+},
+"ليلا-ابولنين": {
+"lat": "Leila Abolnain",
+"fa": "لیلا ابولنین"
+},
+"داريوش-افشار-ابراهيمى": {
+"lat": "Dariush Afshar Ebrahimi",
+"fa": "داریوش افشار ابراهیمی"
+},
+"حميد-كاظمى-موماوندى": {
+"lat": "Hamid Kazemi Moomavandi",
+"fa": "حمید کاظمی موماوندی"
+},
+"نغمه-كماليان-اشميت": {
+"lat": "Naghmeh Kamalian Schmidt",
+"fa": "نغمه کمالیان اشمیت"
+},
+"نرگس-موبرهن": {
+"lat": "Narges Mobarehan",
+"fa": "نرگس موبرهن"
+},
+"حميد-شيرازى-فرد": {
+"lat": "Hamid Shirazi Fard",
+"fa": "حمید شیرازی فرد"
+},
+"فيروزه-حريرى": {
+"lat": "Firouzeh Hariri",
+"fa": "فیروزه حریری"
+},
+"مينو-رحيمى": {
+"lat": "Minoo Rahimi",
+"fa": "مینو رحیمی"
+},
+"نيلوفر-فريدونى": {
+"lat": "Niloofar Fereidouni",
+"fa": "نیلوفر فریدونی"
+},
+"مريم-شاتزر": {
+"lat": "Maryam Shatzr",
+"fa": "مریم شاتزر"
+},
+"نگار-فخارى": {
+"lat": "Negar Fakhari",
+"fa": "نگار فخاری"
+},
+"ارمغان-فاطمه-گمارى": {
+"lat": "Armaghan Fatemeh Gomari",
+"fa": "ارمغان فاطمه گماری"
+},
+"سعيد-روشن": {
+"lat": "Saeed Roshan",
+"fa": "سعید روشن"
+},
+"محمد-كاظم-ميرفخرايى": {
+"lat": "Mohammad Kazem Mirfakhraei",
+"fa": "محمد کاظم میرفخرایی"
+},
+"نویده-حايز-فرد": {
+"lat": "Navideh Hayez Fard",
+"fa": "نویده حایز فرد"
+},
+"مهرداد-باغستانيان": {
+"lat": "Mehrdad Baghestanian",
+"fa": "مهرداد باغستانیان"
+},
+"رضا-مهرابى": {
+"lat": "Reza Mehrabi",
+"fa": "رضا مهرابی"
+},
+"مانون-درپطروسيان": {
+"lat": "Manon Derpetrosian",
+"fa": "مانون درپطروسیان"
+},
+"آزاده-تاجمير-رياحى": {
+"lat": "Azadeh Tajmir Riahi",
+"fa": "آزاده تاجمیر ریاحی"
+},
+"شهروز-نورى": {
+"lat": "Shahrouz Nouri",
+"fa": "شهروز نوری"
+},
+"بابك-اديب": {
+"lat": "Babak Adib",
+"fa": "بابک ادیب"
+},
+"هوشنگ-الاهيارى": {
+"lat": "Houshang Allahyari",
+"fa": "هوشنگ الاهیاری"
+},
+"صبا-حراچ": {
+"lat": "Saba Harach",
+"fa": "صبا حراچ"
+},
+"وفا-دجانانپور": {
+"lat": "Vafa Djananpor",
+"fa": "وفا دجانانپور"
+},
+"بابك-صفدرى": {
+"lat": "Babak Safdari",
+"fa": "بابک صفدری"
+},
+"نادر-وحدانى": {
+"lat": "Nader Vahdani",
+"fa": "نادر وحدانی"
+},
+"آزيتا-گمارى": {
+"lat": "Azita Gomari",
+"fa": "آزیتا گماری"
+},
+"محمد-بقايى": {
+"lat": "Mohammad Baghaei",
+"fa": "محمد بقایی"
+},
+"شروين-اسدى": {
+"lat": "Shervin Asadi",
+"fa": "شروین اسدی"
+},
+"مارتين-مير-محمود": {
+"lat": "Martin Mir Mahmoud",
+"fa": "مارتین میر محمود"
+},
+"شريف-هاشمى": {
+"lat": "Sharif Hashemi",
+"fa": "شریف هاشمی"
+},
+"بهرام-مسوات": {
+"lat": "Bahram Masvat",
+"fa": "بهرام مسوات"
+},
+"عليرضا-ارجمندى": {
+"lat": "Alireza Arjomandi",
+"fa": "علیرضا ارجمندی"
+},
+"پژمان-ضيايى": {
+"lat": "Pejman Ziaei",
+"fa": "پژمان ضیایی"
+},
+"نويد-بهرامى": {
+"lat": "Navid Bahrami",
+"fa": "نوید بهرامی"
+},
+"رضا-سارى-مطلق": {
+"lat": "Reza Sari Motlagh",
+"fa": "رضا ساری مطلق"
+},
+"ميترا-شجاعی-باغینی": {
+"lat": "Mitra Shojaei Baghini",
+"fa": "میترا شجاعی باغینی"
+},
+"مهرداد-داوودى": {
+"lat": "Mehrdad Davoudi",
+"fa": "مهرداد داوودی"
+},
+"كوروش-خسروى": {
+"lat": "Kourosh Khosravi",
+"fa": "کوروش خسروی"
+},
+"آناهيتا-حريرى": {
+"lat": "Anahita Hariri",
+"fa": "آناهیتا حریری"
+},
+"سعيد-علوى": {
+"lat": "Saeed Alavi",
+"fa": "سعید علوی"
+},
+"ساسان-احمدى": {
+"lat": "Sasan Ahmadi",
+"fa": "ساسان احمدی"
+},
+"جعفر-ساسان-حمزوى": {
+"lat": "Jafar Sasan Hamzavi",
+"fa": "جعفر ساسان حمزوی"
+},
+"مينو-نصيريان": {
+"lat": "Minoo Nasirian",
+"fa": "مینو نصیریان"
+},
+"محمود-معنوى": {
+"lat": "Mahmoud Manavi",
+"fa": "محمود معنوی"
+},
+"الا-آسريانيس": {
+"lat": "Ela Asrianis",
+"fa": "الا آسریانیس"
+},
+"نيلو-پرك-هاشميان": {
+"lat": "Nilou Park Hashemian",
+"fa": "نیلو پرک هاشمیان"
+},
+"نغمه-هوفر": {
+"lat": "Naghmeh Hofer",
+"fa": "نغمه هوفر"
+},
+"کامران-قره-باغی": {
+"lat": "Kamran Ghareh Baghi",
+"fa": "کامران قره باغی"
+},
+"قصر-شون-برون": {
+"lat": "Qasr Shon Bron",
+"fa": "قصر شون برون"
+},
+"صرافی-شهریار": {
+"lat": "Sarrafi Shahriar",
+"fa": "صرافی شهریار"
+},
+"سوپرماركت-رامان": {
+"lat": "Supermarkt Raman",
+"fa": "سوپرمارکت رامان"
+},
+"آرايشكاه-اولا-لا": {
+"lat": "Arayshkaeh Aola La",
+"fa": "آرایشکاه اولا لا"
+},
+"mina-milani-piano-lessons": {
+"lat": "Mina Milani ( Piano lessons )",
+"fa": "مینا میلانی (آموزش پیانو)"
+},
+"دکتر-ليلا-مروستيان": {
+"lat": "Dr. Leila Marvastian",
+"fa": "دکتر لیلا مروستیان"
+},
+"دکتر-اعظم-گمارى": {
+"lat": "Dr. Azam Gomari",
+"fa": "دکتر اعظم گماری"
+},
+"دکتر-بهفر-بشارت": {
+"lat": "Dr. Behfar Besharat",
+"fa": "دکتر بهفر بشارت"
+},
+"دکتر-آخوندى": {
+"lat": "Dr. Akhoundi",
+"fa": "دکتر آخوندی"
+},
+"دکتر-منصور-تجلى-دندان-پزشکی": {
+"lat": "Dr. Mansour Tajalli | Zahn Pezeshki",
+"fa": "دکتر منصور تجلی | دندان پزشکی"
+},
+"دکتر-شادى-تحويلدارى": {
+"lat": "Dr. Shadi Tahvildari",
+"fa": "دکتر شادی تحویلداری"
+},
+"دکتر-بهار-پيشان": {
+"lat": "Dr. Bahar Pishan",
+"fa": "دکتر بهار پیشان"
+},
+"دکتر-آرين-هنروش": {
+"lat": "Dr. Arian Hanroush",
+"fa": "دکتر آرین هنروش"
+},
+"دکتر-رضا-همايونى": {
+"lat": "Dr. Reza Hmayoni",
+"fa": "دکتر رضا همایونی"
+},
+"دکتر-عليرضا-اويسى-دندان-پزشکی": {
+"lat": "Dr. Alireza Aoysi | Zahn Pezeshki",
+"fa": "دکتر علیرضا اویسی | دندان پزشکی"
+},
+"دکتر-انصارى": {
+"lat": "Dr. Ansari",
+"fa": "دکتر انصاری"
+},
+"دکتر-فرزاد-ضياء-قزوينى": {
+"lat": "Dr. Farzad Zia Ghzvyni",
+"fa": "دکتر فرزاد ضیاء قزوینی"
+},
+"دکتر-مهرداد-تهرانچى": {
+"lat": "Dr. Mehrdad Thranchi",
+"fa": "دکتر مهرداد تهرانچی"
+},
+"دکتر-سيامك-عليزاده": {
+"lat": "Dr. Siamak Alizadeh",
+"fa": "دکتر سیامک علیزاده"
+},
+"دکتر-داريوش-افشار-ابراهيمى-پزشک-عمومی": {
+"lat": "Dr. Dariush Afshar Ebrahimi | Pezeshk Omumi",
+"fa": "دکتر داریوش افشار ابراهیمی | پزشک عمومی"
+},
+"دکتر-حميد-كاظمى-موماوندى-پزشک-عمومی": {
+"lat": "Dr. Hamid Kazemi Moomavandi | Pezeshk Omumi",
+"fa": "دکتر حمید کاظمی موماوندی | پزشک عمومی"
+},
+"دکتر-نغمه-كماليان-اشميت-پزشک-عمومی": {
+"lat": "Dr. Naghmeh Kamalian Schmidt | Pezeshk Omumi",
+"fa": "دکتر نغمه کمالیان اشمیت | پزشک عمومی"
+},
+"دکتر-نرگس-موبرهن-پزشک-عمومی": {
+"lat": "Dr. Narges Mobarehan | Pezeshk Omumi",
+"fa": "دکتر نرگس موبرهن | پزشک عمومی"
+},
+"دکتر-حميد-شيرازى-فرد-پزشک-عمومی": {
+"lat": "Dr. Hamid Shirazi Fard | Pezeshk Omumi",
+"fa": "دکتر حمید شیرازی فرد | پزشک عمومی"
+},
+"دکتر-فيروزه-حريرى-پزشک-عمومی": {
+"lat": "Dr. Firouzeh Hariri | Pezeshk Omumi",
+"fa": "دکتر فیروزه حریری | پزشک عمومی"
+},
+"دکتر-مينو-رحيمى-پزشک-عمومی": {
+"lat": "Dr. Minoo Rahimi | Pezeshk Omumi",
+"fa": "دکتر مینو رحیمی | پزشک عمومی"
+},
+"دکتر-نيلوفر-فريدونى-پزشک-عمومی": {
+"lat": "Dr. Niloofar Fereidouni | Pezeshk Omumi",
+"fa": "دکتر نیلوفر فریدونی | پزشک عمومی"
+},
+"دکتر-فريدون-اسديان-پزشک-عمومی": {
+"lat": "Dr. Fridon Asdian | Pezeshk Omumi",
+"fa": "دکتر فریدون اسدیان | پزشک عمومی"
+},
+"دکتر-نوشين-نوريان-پزشک-عمومی": {
+"lat": "Dr. Noshin Norian | Pezeshk Omumi",
+"fa": "دکتر نوشین نوریان | پزشک عمومی"
+},
+"دکتر-سالومه-اسدى-پزشک-عمومی": {
+"lat": "Dr. Salomeh Asadi | Pezeshk Omumi",
+"fa": "دکتر سالومه اسدی | پزشک عمومی"
+},
+"دکتر-نغمه-احسانى-پزشک-عمومی": {
+"lat": "Dr. Naghmeh Ahsani | Pezeshk Omumi",
+"fa": "دکتر نغمه احسانی | پزشک عمومی"
+},
+"دکتر-گوهر-بابانژاد-پزشک-عمومی": {
+"lat": "Dr. Gohar Babanajad | Pezeshk Omumi",
+"fa": "دکتر گوهر بابانژاد | پزشک عمومی"
+},
+"دکتر-نايب-هاشم-حسن-پزشک-عمومی": {
+"lat": "Dr. Nayb Hashem Hassan | Pezeshk Omumi",
+"fa": "دکتر نایب هاشم حسن | پزشک عمومی"
+},
+"دکتر-مراد-كريمى-پزشک-عمومی": {
+"lat": "Dr. Morad Krimi | Pezeshk Omumi",
+"fa": "دکتر مراد کریمی | پزشک عمومی"
+},
+"دکتر-بهرخ-مقتدرى-پزشک-عمومی": {
+"lat": "Dr. Behrokh Mghtdri | Pezeshk Omumi",
+"fa": "دکتر بهرخ مقتدری | پزشک عمومی"
+},
+"دکتر-اصغر-محرابیان-پزشک-عمومی": {
+"lat": "Dr. Asghar Mehrabian | Pezeshk Omumi",
+"fa": "دکتر اصغر محرابیان | پزشک عمومی"
+},
+"دکتر-عباس-شريعت-مهدوی-پزشک-عمومی": {
+"lat": "Dr. Abbas Shariat Mahdavi",
+"fa": "دکتر عباس شریعت مهدوی"
+},
+"dr-med-dent-mehdi-salar-zadeh": {
+"lat": "Dr. med. dent. Mehdi Salar Zadeh",
+"fa": "دکتر مهدی سالارزاده"
+},
+"schl-sseldienst-wien": {
+"lat": "Schlüsseldienst Wien",
+"fa": "شلوسلدینست وین"
+},
+"akademie-connecta-cultura": {
+"lat": "Akademie Connecta Cultura",
+"fa": "آکادمی کانکتا کولتورا"
+},
+"bersetzungsb-ro-shahbaz-jalali": {
+"lat": "Übersetzungsbüro Shahbaz Jalali",
+"fa": "Übersetzungsbüro Shahbaz Jalali"
+},
+"bigbox-fastfood": {
+"lat": "BigBox Fastfood",
+"fa": "بیگ‌باکس فست‌فود"
+},
+"ordination-dr-sanati": {
+"lat": "Ordination Dr. Sanati",
+"fa": "مطب دکتر صنعتی"
+},
+"farzad-forghani-arani": {
+"lat": "Farzad Forghani-Arani",
+"fa": "فرزاد فرقانی‌آرانی"
+},
+"digikraft": {
+"lat": "Digikraft",
+"fa": "دیجی‌کرافت"
+},
+"sahebjamei-niloofar": {
+"lat": "Sahebjamei Niloofar",
+"fa": "نیلوفر صاحب‌جمعی"
+},
+"dr-majlesi-samira": {
+"lat": "Dr. Majlesi Samira",
+"fa": "دکتر سمیرا مجلسی"
+},
+"visionart-optik-walizadeh-arash": {
+"lat": "VisionArt Optik Walizadeh Arash",
+"fa": "ویژن‌آرت اپتیک آرش ولی‌زاده"
+},
+"aschiane-wien-50": {
+"lat": "Aschiane Wien 50+",
+"fa": "آشیانه وین ۵۰+"
+},
+"mondaratelier-e-u-ziviltechniker-in": {
+"lat": "mondaratelier e. U. (Ziviltechniker/in)",
+"fa": "موندرا آتلیه (مهندس عمران)"
+},
+"iranischer-solidarit-tsverein-peywand": {
+"lat": "Iranischer Solidaritätsverein – Peywand",
+"fa": "انجمن همبستگی ایرانیان – پیوند"
+},
+"aariomarkt": {
+"lat": "Aariomarkt",
+"fa": "آریومارکت"
+},
+"dr-mahmoud-omid": {
+"lat": "Dr. Mahmoud Omid",
+"fa": "دکتر محمود امید"
+},
+"dr-siamak-alizadeh-smile-aesthetics": {
+"lat": "Dr. Siamak Alizadeh (Smile Aesthetics)",
+"fa": "دکتر سیامک علی‌زاده (اسمایل استتیکس)"
+},
+"niki-markt-22": {
+"lat": "Niki Markt 22",
+"fa": "نیکی مارکت ۲۲"
+},
+"niki-markt-20": {
+"lat": "Niki Markt 20",
+"fa": "نیکی مارکت ۲۰"
+},
+"dr-ramzi-sayegh": {
+"lat": "Dr. Ramzi Sayegh",
+"fa": "دکتر رمزی صایغ"
+},
+"augenzentrum-gersthof": {
+"lat": "Augenzentrum Gersthof",
+"fa": "مرکز چشم‌پزشکی گرستهوف"
+},
+"baran-markt": {
+"lat": "Baran Markt",
+"fa": "باران مارکت"
+},
+"dr-ashkan-noorian": {
+"lat": "Dr. Ashkan Noorian",
+"fa": "دکتر اشکان نوریان"
+},
+"hami-solidarit-tsverein": {
+"lat": "Hami Solidaritätsverein",
+"fa": "انجمن همبستگی حامی"
+},
+"deutsche-sprache-verfeinern": {
+"lat": "Deutsche Sprache verfeinern",
+"fa": "تقویت زبان آلمانی"
+},
+"termeh-wien": {
+"lat": "Termeh Wien",
+"fa": "ترمه وین"
+},
+"azita-salon": {
+"lat": "Azita Salon",
+"fa": "سالن آزیتا"
+},
+"mosalanejad-farshad": {
+"lat": "Mosalanejad Farshad",
+"fa": "فرشاد مصلی‌نژاد"
+},
+"bagheri-soheila-ma": {
+"lat": "Bagheri Soheila MA",
+"fa": "سهیلا باقری"
+},
+"dr-liwani-abdolsamad": {
+"lat": "Dr. Liwani Abdolsamad",
+"fa": "دکتر عبدالصمد لیوانی"
+},
+"dr-talebzadeh-m-reza": {
+"lat": "Dr. Talebzadeh M. Reza",
+"fa": "دکتر محمدرضا طالبی‌زاده"
+},
+"dr-enayati-sahba": {
+"lat": "Dr. Enayati Sahba",
+"fa": "دکتر صهبا عنایتی"
+},
+"dr-ghaffari-shahbaz": {
+"lat": "Dr. Ghaffari Shahbaz",
+"fa": "دکتر شاهباز غفاری"
+},
+"restaurant-lecker": {
+"lat": "Restaurant Lecker",
+"fa": "رستوران لکر"
+},
+"niarran": {
+"lat": "Niarran",
+"fa": "نیاران"
+},
+"shakhenabat": {
+"lat": "Shakhenabat",
+"fa": "شاخه‌نبات"
+},
+"sahara-markt": {
+"lat": "Sahara Markt",
+"fa": "صحرا مارکت"
+},
+"nima-markt": {
+"lat": "Nima Markt",
+"fa": "نیما مارکت"
+},
+"raman-markt": {
+"lat": "Raman Markt",
+"fa": "رامان مارکت"
+},
+"niki-markt": {
+"lat": "Niki Markt",
+"fa": "نیکی مارکت"
+},
+"housing-austria": {
+"lat": "Housing Austria",
+"fa": "هوزینگ اتریش"
+},
+"parvin-etesami": {
+"lat": "Parvin Etesami",
+"fa": "پروین اعتصامی"
+},
+"nonahalan": {
+"lat": "Nonahalan",
+"fa": "نونهالان"
+},
+"jamshid-rahimi": {
+"lat": "Jamshid Rahimi",
+"fa": "جمشید رحیمی"
+},
+"mandana-alavi-kia": {
+"lat": "Mandana Alavi-kia",
+"fa": "ماندانا علوی‌کیا"
+},
+"simorgh-musikgruppe": {
+"lat": "Simorgh Musikgruppe",
+"fa": "گروه موسیقی سیمرغ"
+},
+"nariman-hodjati": {
+"lat": "Nariman Hodjati",
+"fa": "نریمان حجتی"
+},
+"dr-ilbeygui-ramin": {
+"lat": "Dr. Ilbeygui Ramin",
+"fa": "دکتر رامین ایلبگی"
+},
+"dr-ramezani-fard-roya": {
+"lat": "Dr. Ramezani Fard Roya",
+"fa": "دکتر رویا رمضانی‌فرد"
+},
+"dr-ghazanfari-sawadkuhi-nosratollah": {
+"lat": "Dr. Ghazanfari-Sawadkuhi Nosratollah",
+"fa": "دکتر نصرت‌الله غزنفری‌سوادکوهی"
+},
+"dr-haghi-bagher": {
+"lat": "Dr. Haghi Bagher",
+"fa": "دکتر باقر حقی"
+},
+"dr-mohammadi-parviz": {
+"lat": "Dr. Mohammadi Parviz",
+"fa": "دکتر پرویز محمدی"
+},
+"dr-mojahed-mahshid": {
+"lat": "Dr. Mojahed Mahshid",
+"fa": "دکتر مهشید مجاهد"
+},
+"dr-zahra-barzegar": {
+"lat": "Dr. Zahra Barzegar",
+"fa": "دکتر زهرا بارزگر"
+},
+"dr-mansour-tajalli": {
+"lat": "Dr. Mansour Tajalli",
+"fa": "دکتر منصور تجلی"
+},
+"dr-jangi-akhondi": {
+"lat": "Dr. Jangi Akhondi",
+"fa": "دکتر جنگی آخوندی"
+},
+"dr-yasdan-honarwash": {
+"lat": "Dr. Yasdan Honarwash",
+"fa": "دکتر یزدان هنروش"
+},
+"dr-alireza-oveisi": {
+"lat": "Dr. Alireza Oveisi",
+"fa": "دکتر علیرضا اویسی"
+},
+"dr-moustafa-mohamad": {
+"lat": "Dr. Moustafa Mohamad",
+"fa": "دکتر مصطفی محمد"
+},
+"dr-kourosh-khosravi": {
+"lat": "Dr. Kourosh Khosravi",
+"fa": "دکتر کوروش خسروی"
+},
+"dr-davoudi-mehrdad": {
+"lat": "Dr. Davoudi Mehrdad",
+"fa": "دکتر مهرداد داوودی"
+},
+"dr-ahmadzadehfar-hossein": {
+"lat": "Dr. Ahmadzadehfar Hossein",
+"fa": "دکتر حسین احمدزاده‌فر"
+},
+"dr-allahyari-houchang": {
+"lat": "Dr. Allahyari Houchang",
+"fa": "دکتر هوشنگ اللهیاری"
+},
+"dr-taghian-djalilian-fatemeh": {
+"lat": "Dr. Taghian-Djalilian Fatemeh",
+"fa": "دکتر فاطمه تقی‌ان‌دجلیلیان"
+},
+"dr-shoghinia-msc-elham": {
+"lat": "Dr. Shoghinia MSc. Elham",
+"fa": "دکتر الهام شقی‌نیا"
+},
+"dr-maryam-rodjuei": {
+"lat": "Dr. Maryam Rodjuei",
+"fa": "دکتر مریم رجویی"
+},
+"dr-ali-saalabian-kuzbari-zentrum": {
+"lat": "Dr. Ali Saalabian Kuzbari – Zentrum",
+"fa": "دکتر علی سالابیان کوزباری – مرکز"
+},
+"dr-sheriat-moharery-mohammad-jafar": {
+"lat": "Dr. Sheriat Moharery Mohammad Jafar",
+"fa": "دکتر محمدجعفر شریعت‌محرری"
+},
+"oa-dr-med-univ-alireza-arjomandi": {
+"lat": "OA.Dr.med.univ. Alireza Arjomandi",
+"fa": "دکتر علیرضا ارجمندی"
+},
+"dr-radjaby-rasset-modjtaba": {
+"lat": "Dr. Radjaby-Rasset Modjtaba",
+"fa": "دکتر مجتبی رجبی رست"
+},
+"dr-amighi-huschang": {
+"lat": "Dr. Amighi Huschang",
+"fa": "دکتر هوشنگ عمیقی"
+},
+"dr-zamani-omid": {
+"lat": "Dr. Zamani Omid",
+"fa": "دکتر امید زمانی"
+},
+"dr-roschan-said": {
+"lat": "Dr. Roschan Said",
+"fa": "دکتر سعید روشن"
+},
+"dr-zangeneh-massoud": {
+"lat": "Dr. Zangeneh Massoud",
+"fa": "دکتر مسعود زنگنه"
+},
+"dr-mehrabi-mohammad-reza": {
+"lat": "Dr. Mehrabi Mohammad Reza",
+"fa": "دکتر محمدرضا محرابی"
+},
+"dr-baghestanian-mehrdad": {
+"lat": "Dr. Baghestanian Mehrdad",
+"fa": "دکتر مهرداد باغستانیان"
+},
+"dr-etemad-mehrdad": {
+"lat": "Dr. Etemad Mehrdad",
+"fa": "دکتر مهرداد اعتماد"
+},
+"dr-etemad-mehrdad-2": {
+"lat": "Dr. Etemad Mehrdad",
+"fa": "دکتر مهرداد اعتماد"
+},
+"dr-keschavarz-bahareh": {
+"lat": "Dr. Keschavarz Bahareh",
+"fa": "دکتر بهاره کشاورز"
+},
+"dr-moradi-shabnam": {
+"lat": "Dr. Moradi Shabnam",
+"fa": "دکتر شبنم مرادی"
+},
+"dr-hamzavi-sasan": {
+"lat": "Dr. Hamzavi Sasan",
+"fa": "دکتر ساسان حمزوی"
+},
+"dr-ahmadi-sassan": {
+"lat": "Dr. Ahmadi Sassan",
+"fa": "دکتر ساسان احمدی"
+},
+"dr-hachemian-abbas": {
+"lat": "Dr. Hachemian Abbas",
+"fa": "دکتر عباس هاشمیان"
+},
+"dr-tonninger-bahadori-katayoun": {
+"lat": "Dr. Tonninger-Bahadori Katayoun",
+"fa": "دکتر کتایون تونینگر-بهادری"
+},
+"medicum-zentrum-dr-salehi-behrooz": {
+"lat": "Medicum Zentrum Dr. Salehi Behrooz",
+"fa": "مرکز مدیکوم دکتر بهروز صالحی"
+},
+"dr-haslinger-akramian-jinus": {
+"lat": "Dr. Haslinger-Akramian Jinus",
+"fa": "دکتر ژینوس هاسلینگر-اکرمیان"
+},
+"dr-abadi-ahmad": {
+"lat": "Dr. Abadi Ahmad",
+"fa": "دکتر احمد آبادی"
+},
+"dr-ansari-shahrezaei-siamak": {
+"lat": "Dr. Ansari Shahrezaei Siamak",
+"fa": "دکتر سیامک انصاری شهررضایی"
+},
+"dr-mastan-atousa": {
+"lat": "Dr. Mastan Atousa",
+"fa": "دکتر آتوسا مستان"
+},
+"dr-kamaleyan-schmied-naghme": {
+"lat": "Dr. Kamaleyan – Schmied Naghme",
+"fa": "دکتر نغمه کمالیان – اشمیت"
+},
+"dr-hosseininejad-anahita": {
+"lat": "Dr. Hosseininejad Anahita",
+"fa": "دکتر آناهیتا حسینی‌نژاد"
+},
+"dr-nayeb-hashem-hassan": {
+"lat": "Dr. Nayeb-Hashem Hassan",
+"fa": "دکتر حسن نایب‌هاشم"
+},
+"dr-messner-taheramouz-fatemeh": {
+"lat": "Dr. Messner-Taheramouz Fatemeh",
+"fa": "دکتر فاطمه مسنر-طاهرموز"
+},
+"dr-mehrabian-asghar": {
+"lat": "Dr. Mehrabian Asghar",
+"fa": "دکتر اصغر محرابیان"
+},
+"dr-ehsani-naghmeh": {
+"lat": "Dr. Ehsani Naghmeh",
+"fa": "دکتر نغمه احسانی"
+},
+"dr-asadian-feridoun": {
+"lat": "Dr. Asadian Feridoun",
+"fa": "دکتر فریدون اسدیان"
+},
+"dr-schirasi-fard-hamid": {
+"lat": "Dr. Schirasi-Fard Hamid",
+"fa": "دکتر حمید شیرازی‌فرد"
+},
+"dr-manavi-ahmad": {
+"lat": "Dr. Manavi Ahmad",
+"fa": "دکتر احمد معنوی"
+},
+"dr-nourian-noushin": {
+"lat": "Dr. Nourian Noushin",
+"fa": "دکتر نوشین نوریان"
+},
+"dr-yamuti-huschang": {
+"lat": "Dr. Yamuti Huschang",
+"fa": "دکتر هوشنگ یاموتی"
+},
+"dr-kraus-shole": {
+"lat": "Dr. Kraus Shole",
+"fa": "دکتر شعله کراوس"
+},
+"dr-rassoulian-rahman": {
+"lat": "Dr. Rassoulian Rahman",
+"fa": "دکتر رحمان رسولیان"
+},
+"dr-mobarhan-narges": {
+"lat": "Dr. Mobarhan Narges",
+"fa": "دکتر نرگس مبرهن"
+},
+"dr-assadi-mohammad": {
+"lat": "Dr. Assadi Mohammad",
+"fa": "دکتر محمد اسدی"
+},
+"dr-nasirian-minoo": {
+"lat": "Dr. Nasirian Minoo",
+"fa": "دکتر مینو نصیریان"
+},
+"dr-nasirian-minoo-2": {
+"lat": "Dr. Nasirian Minoo",
+"fa": "دکتر مینو نصیریان"
+},
+"dr-faraydooni-niloofar": {
+"lat": "Dr. Faraydooni Niloofar",
+"fa": "دکتر نیلوفر فریدونی"
+},
+"dr-rahimi-minoo-und-dr-al-shakarchi-og-alaa": {
+"lat": "Dr. Rahimi Minoo und Dr. Al-Shakarchi OG Alaa",
+"fa": "دکتر مینو رحیمی و دکتر علاء الشکرچی"
+},
+"dr-hariri-firozeh": {
+"lat": "Dr. Hariri Firozeh",
+"fa": "دکتر فیروزه حریری"
+},
+"dr-babanejad-gohar": {
+"lat": "Dr. Babanejad Gohar",
+"fa": "دکتر گوهر بابانژاد"
+},
+"dr-ghasemi-khatereh": {
+"lat": "Dr. Ghasemi Khatereh",
+"fa": "دکتر خاطره قاسمی"
+},
+"dr-zarza-jaleh": {
+"lat": "Dr. ZARZA Jaleh",
+"fa": "دکتر ژاله زرزا"
+},
+"vii-iranischer-ingenieurinnen": {
+"lat": "VII – Iranischer IngenieurInnen",
+"fa": "انجمن مهندسان ایرانی"
+},
+"gif-gesellschaft-unabh-ngiger-iranischer-frauen": {
+"lat": "GIF – Gesellschaft unabhängiger Iranischer Frauen",
+"fa": "جامعه زنان مستقل ایرانی"
+},
+"beratungs-stelle-f-r-frauen": {
+"lat": "Beratungs­stelle für Frauen",
+"fa": "مرکز مشاوره زنان"
+},
+"autonome-sterreichische-frauenh-user-a-f": {
+"lat": "Autonome Österreichische Frauenhäuser (AÖF)",
+"fa": "خانه‌های امن زنان اتریش"
+},
+"avicenna": {
+"lat": "Avicenna",
+"fa": "ابن‌سینا"
+},
+"kanun-andischeh": {
+"lat": "Kanun andischeh",
+"fa": "کانون اندیشه"
+},
+"iranische-kulturgemeinde": {
+"lat": "Iranische Kulturgemeinde",
+"fa": "انجمن فرهنگی ایرانیان"
+},
+"fadak": {
+"lat": "Fadak",
+"fa": "فدک"
+},
+"apameh": {
+"lat": "Apameh",
+"fa": "آپامه"
+},
+"favorito": {
+"lat": "Favorito",
+"fa": "فاوریتو"
+},
+"danube-immobilien": {
+"lat": "Danube Immobilien",
+"fa": "املاک دانوب"
+},
+"ing-arian-ramin": {
+"lat": "Ing. Arian Ramin",
+"fa": "مهندس رامین آرین"
+},
+"andreas": {
+"lat": "Andreas",
+"fa": "آندریاس"
+},
+"pars-financial-services": {
+"lat": "Pars Financial Services",
+"fa": "خدمات مالی پارس"
+},
+"printeam": {
+"lat": "Printeam",
+"fa": "پرینتیم"
+},
+"eurowerbung-werbeagentur": {
+"lat": "Eurowerbung Werbeagentur",
+"fa": "یورووربونگ، آژانس تبلیغات"
+},
+"shahin-sahebkar": {
+"lat": "Shahin Sahebkar",
+"fa": "شاهین صاحب‌کار"
+},
+"farda-versicherung-und-finanzierung": {
+"lat": "Farda Versicherung und Finanzierung",
+"fa": "فردا بیمه و تأمین مالی"
+},
+"diamant-sch-nheitssalon": {
+"lat": "Diamant Schönheitssalon",
+"fa": "سالن زیبایی دیامانت"
+},
+"salon-bahar": {
+"lat": "Salon Bahar",
+"fa": "سالن بهار"
+},
+"sascha": {
+"lat": "Sascha",
+"fa": "ساشا"
+},
+"vienna-hair-style": {
+"lat": "Vienna Hair Style",
+"fa": "وین هیر استایل"
+},
+"kristall-saal": {
+"lat": "Kristall-Saal",
+"fa": "کریستال زال"
+},
+"goodfriends": {
+"lat": "Goodfriends",
+"fa": "گودفرندز"
+},
+"safran": {
+"lat": "Safran",
+"fa": "زعفران"
+},
+"andish": {
+"lat": "Andish",
+"fa": "اندیش"
+},
+"kardamom": {
+"lat": "Kardamom",
+"fa": "کارداموم"
+},
+"ava": {
+"lat": "Ava",
+"fa": "آوا"
+},
+"kook": {
+"lat": "KOOK",
+"fa": "کوک"
+},
+"pars": {
+"lat": "Pars",
+"fa": "پارس"
+},
+"kolbe-graz": {
+"lat": "Kolbe Graz",
+"fa": "کولبه گراتس"
+},
+"kolbe": {
+"lat": "Kolbe",
+"fa": "کولبه"
+},
+"jas": {
+"lat": "Jas",
+"fa": "یاس"
+},
+"cortez": {
+"lat": "Cortez",
+"fa": "کورتز"
+},
+"satchmo": {
+"lat": "Satchmo",
+"fa": "ساچمو"
+},
+"prego": {
+"lat": "Prego",
+"fa": "پریگو"
+},
+"caspian": {
+"lat": "Caspian",
+"fa": "کاسپین"
+},
+"nayeb": {
+"lat": "Nayeb",
+"fa": "نایب"
+},
+"hatam": {
+"lat": "Hatam",
+"fa": "حاتم"
+},
+"hafes": {
+"lat": "Hafes",
+"fa": "حافظ"
+},
+"akramian-arani": {
+"lat": "Akramian – Arani",
+"fa": "اکرمیان – آرانی"
+},
+"ing-malekzadeh": {
+"lat": "Ing. Malekzadeh",
+"fa": "مهندس ملک‌زاده"
+},
+"noei": {
+"lat": "Noei",
+"fa": "نوعی"
+},
+"makamhane": {
+"lat": "Makamhane",
+"fa": "مقام‌خانه"
+},
+"fallah-guitar": {
+"lat": "Fallah Guitar",
+"fa": "فلاح گیتار"
+},
+"ardeshir-gitarrenunterricht": {
+"lat": "Ardeshir Gitarrenunterricht",
+"fa": "آموزش گیتار اردشیر"
+},
+"dr-engelhart": {
+"lat": "Dr. Engelhart",
+"fa": "دکتر انگلهارت"
+},
+"skype-deutsch-unterricht": {
+"lat": "Skype Deutsch Unterricht",
+"fa": "کلاس آلمانی با اسکایپ"
+},
+"saten-co-mani-tech": {
+"lat": "Saten-Co – Mani Tech",
+"fa": "ساتن‌کو – مانی تکنیک"
+},
+"essi": {
+"lat": "ESSI",
+"fa": "اسی"
+},
+"rekord": {
+"lat": "Rekord",
+"fa": "رکورد"
+},
+"alis": {
+"lat": "Alis",
+"fa": "آلیس"
+},
+"alberto": {
+"lat": "Alberto",
+"fa": "آلبرتو"
+},
+"happy-car": {
+"lat": "Happy Car",
+"fa": "هپی کار"
+},
+"webdesign-firma": {
+"lat": "webdesign firma",
+"fa": "شرکت طراحی وب"
+},
+"mousavi": {
+"lat": "Mousavi",
+"fa": "موسوی"
+},
+"sahara": {
+"lat": "Sahara",
+"fa": "صحرا"
+},
+"mariahilf": {
+"lat": "Mariahilf",
+"fa": "ماریاهیلف"
+},
+"marc-aurel-hotel": {
+"lat": "Marc Aurel Hotel",
+"fa": "هتل مارک اورل"
+},
+"alla-lenz": {
+"lat": "Alla Lenz",
+"fa": "آلا لنتس"
+},
+"vera-pension": {
+"lat": "Vera Pension",
+"fa": "پانسیون ورا"
+},
+"haydn": {
+"lat": "Haydn",
+"fa": "هایدن"
+},
+"danube-gmbh": {
+"lat": "Danube GmbH",
+"fa": "دانوب گمبها"
+},
+"رستوران-هزار-و-یک-شب": {
+"lat": "Restaurant Hezar & Yek Shab",
+"fa": "رستوران هزار و یک شب"
+},
+"afghan-supermarket": {
+"lat": "Afghan Supermarket",
+"fa": "سوپرمارکت افغان"
+},
+"afghanisch-orientalische-lebensmittel": {
+"lat": "Afghanisch-Orientalische Lebensmittel",
+"fa": "مواد غذایی افغانی و شرقی"
+},
+"afghanische-b-ckerei": {
+"lat": "Afghanische Bäckerei",
+"fa": "نانوایی افغانی"
+},
+"رستوران-آپادانا-2": {
+"lat": "Restaurant Apadana",
+"fa": "رستوران آپادانا"
+},
+"ali-baba-restaurant": {
+"lat": "Ali & Baba Restaurant",
+"fa": "رستوران علی و بابا"
+},
+"نان-شیرینی-آپامه": {
+"lat": "Nan Shirini Apameh",
+"fa": "نان شیرینی آپامه"
+},
+"aria-persisches-restaurant": {
+"lat": "Aria Persisches Restaurant",
+"fa": "رستوران ایرانی آریا"
+},
+"ariana-afghanisches-restaurant": {
+"lat": "Ariana Afghanisches Restaurant",
+"fa": "رستوران افغانی آریانا"
+},
+"ario": {
+"lat": "Ario",
+"fa": "آریو"
+},
+"رستوران-آوا": {
+"lat": "Restaurant Ava",
+"fa": "رستوران آوا"
+},
+"auto-alberto-werkstatt": {
+"lat": "AUTO ALBERTO WERKSTATT",
+"fa": "تعمیرگاه خودرو آلبرتو"
+},
+"azadi-supermarkt": {
+"lat": "Azadi Supermarkt",
+"fa": "سوپرمارکت آزادی"
+},
+"baran-markt-2": {
+"lat": "Baran Markt",
+"fa": "باران مارکت"
+},
+"caf-restaurant-shiraz": {
+"lat": "Café-Restaurant Shiraz",
+"fa": "کافه رستوران شیراز"
+},
+"band-amir": {
+"lat": "Band Amir",
+"fa": "بند امیر"
+},
+"رستوران-کاسپین-2": {
+"lat": "Restaurant Caspian",
+"fa": "رستوران کاسپین"
+},
+"emran-restaurant": {
+"lat": "Emran Restaurant",
+"fa": "رستوران عمران"
+},
+"cityshop": {
+"lat": "Cityshop",
+"fa": "سیتی‌شاپ"
+},
+"fadak-2": {
+"lat": "Fadak",
+"fa": "فدک"
+},
+"دکتر-گوهر-بابانژاد": {
+"lat": "Dr. Gohar Babanajad",
+"fa": "دکتر گوهر بابانژاد"
+},
+"رستوران-حافظ-2": {
+"lat": "Restaurant Hafez",
+"fa": "رستوران حافظ"
+},
+"fereshteh-restaurant": {
+"lat": "Fereshteh Restaurant",
+"fa": "رستوران فرشته"
+},
+"hamta-restaurant": {
+"lat": "Hamta Restaurant",
+"fa": "رستوران همتا"
+},
+"دکتر-فیروزه-حریری": {
+"lat": "Dr. Firouzeh Hariri",
+"fa": "دکتر فیروزه حریری"
+},
+"رستوران-حاتم-2": {
+"lat": "Restaurant Hatam",
+"fa": "رستوران حاتم"
+},
+"isstgah": {
+"lat": "Isstgah",
+"fa": "ایستگاه"
+},
+"دکتر-ژاله-زرزا": {
+"lat": "Dr. Zhaleh Zarza",
+"fa": "دکتر ژاله زرزا"
+},
+"رستوران-یاس": {
+"lat": "Restaurant Yas",
+"fa": "رستوران یاس"
+},
+"kabul-markt": {
+"lat": "Kabul Markt",
+"fa": "کابل مارکت"
+},
+"karim-supermarkt": {
+"lat": "Karim Supermarkt",
+"fa": "سوپرمارکت کریم"
+},
+"دکتر-خاطره-قاسمی": {
+"lat": "Dr. Khatereh Ghasemi",
+"fa": "دکتر خاطره قاسمی"
+},
+"رستوران-کلبه": {
+"lat": "Restaurant Kolbeh",
+"fa": "رستوران کلبه"
+},
+"mal-sham-damaskus-markt": {
+"lat": "Mal Sham Damaskus Markt",
+"fa": "مال شام دمشق مارکت"
+},
+"kook-persisches-restaurant": {
+"lat": "KOOK persisches Restaurant",
+"fa": "رستوران ایرانی کوک"
+},
+"maman-paz": {
+"lat": "Maman Paz",
+"fa": "مامان پز"
+},
+"مانی-تکنیک": {
+"lat": "Mani Technik",
+"fa": "مانی تکنیک"
+},
+"دکترمینو-نصیریان": {
+"lat": "Dr. Minoo Nasirian",
+"fa": "دکترمینو نصیریان"
+},
+"دکتر-مینو-رحیمی": {
+"lat": "Dr. Minoo Rahimi",
+"fa": "دکتر مینو رحیمی"
+},
+"شرکت-حمل-ونقل-مرادیان": {
+"lat": "Sherkat Haml va Naghl Moradian",
+"fa": "شرکت حمل ونقل مرادیان"
+},
+"multimarkt": {
+"lat": "Multimarkt",
+"fa": "مولتی‌مارکت"
+},
+"دکتر-نرگس-مبرهن": {
+"lat": "Dr. Narges Mobarehan",
+"fa": "دکتر نرگس مبرهن"
+},
+"niki-markt-2": {
+"lat": "Niki Markt",
+"fa": "نیکی مارکت"
+},
+"niarran-2": {
+"lat": "Niarran",
+"fa": "نیاران"
+},
+"niki-markt-20-2": {
+"lat": "Niki Markt 20",
+"fa": "نیکی مارکت ۲۰"
+},
+"دکتر-نیلوفر-فریدونی": {
+"lat": "Dr. Niloofar Fereidouni",
+"fa": "دکتر نیلوفر فریدونی"
+},
+"دکتر-نوشین-نوریان": {
+"lat": "Dr. Noshin Norian",
+"fa": "دکتر نوشین نوریان"
+},
+"onay-supermarkt": {
+"lat": "Onay Supermarkt",
+"fa": "سوپرمارکت اونای"
+},
+"orient-tandoor-brot": {
+"lat": "Orient Tandoor Brot",
+"fa": "نان تنوری شرقی"
+},
+"pamir-market": {
+"lat": "Pamir Market",
+"fa": "پامیر مارکت"
+},
+"رستوران-پارس-2": {
+"lat": "Restaurant Pars",
+"fa": "رستوران پارس"
+},
+"رستوران-پاسارگاد": {
+"lat": "Restaurant Pasargad",
+"fa": "رستوران پاسارگاد"
+},
+"دکتر-رحمان-رسولیان": {
+"lat": "Dr. Rahman Rasoulian",
+"fa": "دکتر رحمان رسولیان"
+},
+"raman-markt-2": {
+"lat": "Raman Markt",
+"fa": "رامان مارکت"
+},
+"ramses-orientalische-lebensmittel": {
+"lat": "Ramses Orientalische Lebensmittel",
+"fa": "مواد غذایی شرقی رامسس"
+},
+"s-k-b-persische-restaurant": {
+"lat": "S.K.B Persische Restaurant",
+"fa": "رستوران ایرانی اسکابی"
+},
+"safran-innsbruck": {
+"lat": "Safran (Innsbruck)",
+"fa": "زعفران (اینسبروک)"
+},
+"safran-restaurant-caf": {
+"lat": "Safran Restaurant Café",
+"fa": "رستوران کافه زعفران"
+},
+"safran-vienna": {
+"lat": "Safran Vienna",
+"fa": "زعفران وین"
+},
+"santoor": {
+"lat": "Santoor",
+"fa": "سنتور"
+},
+"schadzi-caf": {
+"lat": "Schadzi Café",
+"fa": "کافه شادزی"
+},
+"shaker-caf": {
+"lat": "Shaker Café",
+"fa": "کافه شاکر"
+},
+"shakhenabat-2": {
+"lat": "Shakhenabat",
+"fa": "شاخه‌نبات"
+},
+"shiraz-persische-spezialit-ten": {
+"lat": "Shiraz persische Spezialitäten",
+"fa": "غذاهای ایرانی شیراز"
+},
+"shiraz-restaurant": {
+"lat": "Shiraz Restaurant",
+"fa": "رستوران شیراز"
+},
+"toranj": {
+"lat": "Toranj",
+"fa": "ترنج"
+},
+"yosef-caf-restaurant": {
+"lat": "Yosef Café & Restaurant",
+"fa": "کافه رستوران یوسف"
+},
+"zimt-persisches-restaurant": {
+"lat": "Zimt Persisches Restaurant",
+"fa": "رستوران ایرانی زیمت"
+},
+"اتریش-نشین": {
+"lat": "Osterreich Neshin",
+"fa": "اتریش نشین"
+}
+}

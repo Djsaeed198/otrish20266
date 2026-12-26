@@ -1,0 +1,397 @@
+/* جعبه‌ابزار اتریش — استایل محتوای ابزارها، هم‌رنگ و هم‌قالب با صفحه‌های دیگر سایت.
+   هدر، منو و فوتر از قالب خود سایت می‌آیند (ip-page + index.css)؛ اینجا فقط
+   کارت‌ها، فرم‌ها و جدول‌های ابزار رنگ سایت را می‌گیرند. */
+:root {
+  --otr-ink: #0b2933;
+  --otr-ink2: #144f62;
+  --otr-gold: #c9922f;
+  --otr-gold-soft: #ffd88a;
+  --otr-red: #b3122c;
+  --otr-paper: #f7f2e7;
+  --otr-line: rgba(11, 41, 51, 0.12);
+  --otr-body: #33474f;
+  --otr-soft: #eef5f3;
+}
+body.ip-page { font-family: Vazirmatn, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+
+/* ---------- نوار جست‌وجو و دسته‌ها ---------- */
+.otr-cats { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 10px; }
+.otr-cat {
+  border: 1px solid var(--otr-line); background: #fff; color: var(--otr-ink2);
+  border-radius: 999px; padding: 7px 15px; font: inherit; font-size: 12.5px; font-weight: 800;
+  cursor: pointer; transition: .15s;
+}
+.otr-cat:hover { border-color: var(--otr-ink2); }
+.otr-cat[aria-pressed="true"] { background: var(--otr-ink); border-color: var(--otr-ink); color: #fff; }
+
+.otr-search { position: relative; margin: 10px 0 4px; }
+.otr-search input {
+  width: 100%; border: 1px solid var(--otr-line); background: #fff; border-radius: 14px;
+  padding: 12px 44px 12px 16px; font: inherit; font-size: 13.5px; color: var(--otr-ink);
+  text-align: right;
+}
+.otr-search input:focus { outline: 2px solid rgba(201, 146, 47, .35); outline-offset: 1px; }
+.otr-search svg { position: absolute; inset-inline-start: 14px; top: 13px; width: 18px; height: 18px; stroke: #6b7c83; }
+.otr-count { font-size: 12px; color: #6b7c83; margin: 8px 2px 12px; }
+
+/* ---------- کارت‌ها ---------- */
+.otr-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; padding-bottom: 8px; }
+.otr-groups { display: grid; gap: 4px; }
+.otr-groups > .otr-grid { padding-bottom: 14px; }
+.otr-group-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  margin: 18px 2px 8px; padding-bottom: 8px; border-bottom: 1px solid var(--otr-line);
+}
+.otr-group-head h2 { margin: 0; font-size: 15.5px; color: var(--otr-ink); }
+.otr-group-head span { font-size: 11px; color: var(--otr-ink2); background: var(--otr-soft); border-radius: 999px; padding: 2px 10px; }
+
+.otr-card {
+  display: flex; flex-direction: column; gap: 8px;
+  padding: 16px 15px 14px; min-height: 214px;
+  border-radius: 22px; border: 1px solid var(--otr-line); background: #fffdf9;
+  box-shadow: 0 22px 40px -40px rgba(6, 21, 28, .55);
+  transition: .18s;
+}
+.otr-card:hover { transform: translateY(-2px); box-shadow: 0 24px 44px -34px rgba(6, 21, 28, .5); }
+.otr-card__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.otr-chip {
+  background: var(--otr-soft); color: var(--otr-ink2); border-radius: 8px; padding: 3px 9px;
+  font-size: 10.5px; font-weight: 800; white-space: nowrap;
+}
+.otr-card__ic {
+  width: 34px; height: 34px; border-radius: 12px; background: var(--otr-ink); color: var(--otr-gold-soft);
+  display: grid; place-items: center; flex: none;
+}
+.otr-card__ic svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.otr-card h3 { margin: 0; font-size: 14.5px; line-height: 1.65; color: var(--otr-ink); font-weight: 800; }
+.otr-card p { margin: 0; font-size: 12.5px; color: var(--otr-body); line-height: 1.85; }
+/* دکمهٔ کارت‌ها سبک و کم‌تراکم است تا ۳۲ بلوک تیره کنار هم با دکمهٔ اصلی
+   سرصفحه (آبی‌سرمه‌ای) و نشان‌های قرمز تداخل بصری نسازد. */
+.otr-btn {
+  margin-top: auto; display: flex; align-items: center; justify-content: center; gap: 6px;
+  background: #fff; color: var(--otr-ink2); border: 1px solid rgba(20, 79, 98, .28);
+  border-radius: 12px; padding: 9px 12px;
+  font-size: 12.5px; font-weight: 800; cursor: pointer; text-decoration: none; transition: .16s;
+}
+.otr-btn:hover, .otr-btn:focus-visible {
+  background: var(--otr-ink2); border-color: var(--otr-ink2); color: #fff;
+}
+.otr-btn svg { opacity: .8; }
+.otr-btn svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2; }
+.otr-card__guide { text-align: center; font-size: 11px; color: #7c8b91; font-weight: 700; text-decoration: none; }
+.otr-card__guide:hover { color: var(--otr-ink2); }
+
+/* تصویر ویژهٔ ابزار ارسالی، به‌عنوان تصویر کارت */
+.otr-card__media { display: block; border-radius: 14px; overflow: hidden; aspect-ratio: 600 / 315; background: #eef5f3; }
+.otr-card__media img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s; }
+.otr-card:hover .otr-card__media img { transform: scale(1.03); }
+.hz-main .otr-card__media { border-radius: 10px; }
+.otr-more__img { display: block; width: 100%; aspect-ratio: 600 / 315; object-fit: cover; border-radius: 12px; margin-bottom: 10px; background: #eef5f3; }
+
+/* متن معرفی و پرسش‌های متداول (برای سئو) */
+.otr-prose { font-size: 13px; line-height: 2.05; color: var(--otr-body); }
+.otr-prose h3 { font-size: 14px; margin: 16px 0 4px; color: var(--otr-ink); }
+.otr-prose p { margin: 0 0 10px; }
+.otr-faq { display: grid; gap: 10px; margin-top: 8px; }
+.otr-faq details {
+  border: 1px solid var(--otr-line); border-radius: 14px; background: #fff; padding: 12px 14px;
+}
+.otr-faq summary { cursor: pointer; font-size: 13.5px; font-weight: 800; color: var(--otr-ink); }
+.otr-faq p { margin: 8px 0 0; font-size: 12.5px; line-height: 1.95; color: var(--otr-body); }
+
+/* ---------- فرم و نتیجه ---------- */
+.otr-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.otr-field { display: flex; flex-direction: column; gap: 6px; }
+.otr-field label { font-size: 12px; font-weight: 800; color: var(--otr-ink2); }
+.otr-field input, .otr-field select, .otr-field textarea {
+  border: 1px solid var(--otr-line); background: #fff; border-radius: 12px;
+  padding: 10px 12px; font: inherit; font-size: 13.5px; color: var(--otr-ink); width: 100%;
+}
+.otr-field input:focus, .otr-field select:focus, .otr-field textarea:focus {
+  outline: 2px solid rgba(201, 146, 47, .35); outline-offset: 1px;
+}
+/* فلش‌های ریز فیلد عددی در چیدمان راست‌به‌چپ کج می‌شدند و کاربردی نداشتند. */
+.otr-field input[type=number] { -moz-appearance: textfield; appearance: textfield; }
+.otr-field input[type=number]::-webkit-outer-spin-button,
+.otr-field input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.otr-field select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23144f62' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: left 10px center;
+  background-size: 16px;
+  padding-left: 34px;
+}
+.otr-out { margin-top: 16px; }
+.otr-out__head {
+  background: linear-gradient(180deg, #fdf8ee 0%, #fbf7f0 100%);
+  border: 1px solid rgba(201, 146, 47, .3); border-radius: 16px;
+  padding: 14px 16px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;
+}
+.otr-out__head b { font-size: 23px; color: var(--otr-ink); line-height: 1.45; }
+.otr-out__head span { font-size: 12.5px; color: var(--otr-body); }
+.otr-rows { margin: 12px 0 0; display: grid; gap: 2px; }
+.otr-row { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; padding: 8px 2px; border-bottom: 1px dashed var(--otr-line); }
+.otr-row b { font-weight: 800; color: var(--otr-ink2); }
+.otr-verdict { margin-top: 12px; font-size: 12.5px; font-weight: 700; padding: 10px 14px; border-radius: 12px; }
+.otr-verdict--ok { background: var(--otr-soft); color: #14543f; }
+.otr-verdict--no { background: #fdeef1; color: var(--otr-red); }
+.otr-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 12.5px; }
+.otr-table th, .otr-table td { padding: 9px 8px; border-bottom: 1px solid var(--otr-line); text-align: right; }
+.otr-table th { background: #f8f3e9; font-size: 11.5px; color: var(--otr-ink2); }
+.otr-note { margin-top: 12px; font-size: 11.5px; color: #6b7c83; background: #faf7ef; border: 1px solid var(--otr-line); border-radius: 12px; padding: 10px 14px; line-height: 1.95; }
+.otr-warn { background: #fdf6e7; border: 1px solid rgba(201, 146, 47, .35); color: #7a4f11; border-radius: 12px; padding: 10px 14px; font-size: 12px; margin-top: 10px; }
+.otr-list { margin: 10px 0 0; padding: 0; list-style: none; display: grid; gap: 7px; }
+.otr-list li { font-size: 12.5px; display: flex; gap: 8px; align-items: flex-start; color: var(--otr-body); }
+.otr-list li::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--otr-gold); margin-top: 9px; flex: none; }
+.otr-check { display: flex; gap: 9px; align-items: flex-start; font-size: 13px; padding: 7px 0; border-bottom: 1px dashed var(--otr-line); cursor: pointer; }
+.otr-check input { margin-top: 5px; width: 17px; height: 17px; accent-color: var(--otr-ink); }
+.otr-check span.done { text-decoration: line-through; color: #9aa6ab; }
+.otr-progress { height: 8px; background: #eee7dd; border-radius: 99px; overflow: hidden; margin: 10px 0 4px; }
+.otr-progress i { display: block; height: 100%; background: var(--otr-ink); width: 0; transition: width .25s; }
+.otr-copy { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.otr-copy button {
+  border: 1px solid var(--otr-ink); background: #fff; color: var(--otr-ink);
+  border-radius: 11px; padding: 8px 14px; font: inherit; font-size: 12px; font-weight: 800; cursor: pointer;
+}
+.otr-copy button:hover { background: var(--otr-soft); }
+
+/* ---------- لینک‌های مرتبط و ابزارهای مرتبط ---------- */
+.otr-lnks { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 0; }
+.otr-lnk {
+  display: inline-block; background: #fff; border: 1px solid var(--otr-line); border-radius: 999px;
+  padding: 7px 14px; font-size: 12px; font-weight: 800; color: var(--otr-ink2); text-decoration: none;
+}
+.otr-lnk:hover { border-color: var(--otr-ink2); background: var(--otr-soft); }
+.otr-more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.otr-more a {
+  display: block; background: #fffdf9; border: 1px solid var(--otr-line); border-radius: 18px;
+  padding: 14px 15px; font-size: 13px; font-weight: 800; color: var(--otr-ink); text-decoration: none;
+}
+.otr-more a:hover { border-color: var(--otr-ink2); }
+.otr-more a small { display: block; font-size: 11px; color: #6b7c83; font-weight: 600; margin-top: 2px; }
+.otr-more-head { font-size: 16px; margin: 26px 0 10px; color: var(--otr-ink); }
+
+@media (max-width: 1120px) { .otr-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 900px) {
+  .otr-grid { grid-template-columns: repeat(2, 1fr); }
+  .otr-more { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) {
+  .otr-grid { grid-template-columns: 1fr; }
+  .otr-card { min-height: 0; }
+  .ip-hero { padding: 22px 18px !important; }
+}
+
+.otr-updated{margin:12px 0 0;font-size:11.5px;color:#77868c}
+.otr-faq details+details{margin-top:6px}
+
+.otr-arts{margin:0;padding:0 18px 0 0;list-style:disc;font-size:13px;line-height:2}
+.otr-arts li{margin:0 0 8px}
+.otr-arts a{color:#0e5568;font-weight:700;text-decoration:none;border-bottom:1px dashed #b7dbe4}
+.otr-arts a:hover{border-bottom-style:solid}
+
+/* ================= صفحهٔ فهرست (hub) با قالب تازهٔ سایت ================= */
+body.ip-page { background: #f5f6f9; }
+.hz-page { max-width: 1240px; margin: 0 auto; padding: 16px 18px 46px; }
+.hz-crumbs { display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: #7a8a90; margin: 0 2px 12px; }
+.hz-crumbs a { color: #0e5568; text-decoration: none; }
+.hz-crumbs a:hover { text-decoration: underline; }
+
+.hz-hero {
+  position: relative; overflow: hidden; border-radius: 22px; padding: 24px 26px 22px; color: #fff;
+  background: linear-gradient(120deg, #14483a 0%, #1e6a50 55%, #2f8464 100%);
+}
+.hz-hero::after {
+  content: ""; position: absolute; inset-inline-start: -70px; bottom: -90px; width: 320px; height: 320px;
+  border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.16), transparent 66%);
+}
+.hz-hero__top { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.hz-eyebrow {
+  background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); color: #ffe6b8;
+  border-radius: 999px; padding: 6px 14px; font-size: 11.5px; font-weight: 800;
+}
+.hz-hero__btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.hz-btn {
+  border-radius: 10px; padding: 9px 14px; font-size: 12px; font-weight: 800; text-decoration: none;
+  border: 1px solid rgba(255,255,255,.35); color: #fff; background: rgba(255,255,255,.08);
+}
+.hz-btn:hover { background: rgba(255,255,255,.18); }
+.hz-btn--amber { background: #e4922f; border-color: #e4922f; color: #231603; }
+.hz-btn--amber:hover { background: #f0a344; }
+.hz-hero h1 { position: relative; margin: 16px 0 8px; font-size: 26px; line-height: 1.55; font-weight: 900; color: #fff; }
+.hz-lead { position: relative; margin: 0; font-size: 13.5px; line-height: 2; color: rgba(255,255,255,.87); max-width: 780px; }
+.hz-stats { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin-top: 18px; }
+.hz-stat {
+  display: flex; flex-direction: column; gap: 2px; padding: 10px 12px;
+  background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.22); border-radius: 12px;
+}
+.hz-stat b { font-size: 17px; color: #fff; }
+.hz-stat span { font-size: 11px; color: rgba(255,255,255,.78); }
+
+.hz-layout { display: grid; grid-template-columns: minmax(0,1fr) 320px; gap: 18px; margin-top: 18px; align-items: start; }
+.hz-card {
+  background: #fff; border: 1px solid #e6e9ef; border-radius: 18px; padding: 20px 22px; margin: 0 0 16px;
+  box-shadow: 0 24px 48px -46px rgba(10,30,40,.55);
+}
+.hz-card > h2 { margin: 0 0 10px; font-size: 16.5px; color: #16272e; }
+.hz-card__head { margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid #eef0f4; }
+.hz-card__head h2 { margin: 0 0 4px; font-size: 17px; color: #16272e; }
+.hz-card__head p { margin: 0; font-size: 12.5px; line-height: 1.9; color: #6a7c83; }
+.hz-prose p { margin: 0 0 10px; font-size: 13px; line-height: 2.1; color: #3d4d54; }
+.hz-prose h3 { margin: 16px 0 6px; font-size: 14px; color: #16272e; }
+
+.hz-cta { background: linear-gradient(150deg,#0b2933,#123c46); border-radius: 18px; padding: 20px; margin: 0 0 16px; color: #fff; }
+.hz-cta h2 { margin: 0 0 8px; font-size: 15.5px; color: #fff; }
+.hz-cta p { margin: 0 0 14px; font-size: 12px; line-height: 1.95; color: rgba(255,255,255,.78); }
+.hz-cta__btn { display: block; text-align: center; background: #e4922f; color: #221503; border-radius: 10px; padding: 11px; font-size: 12.5px; font-weight: 900; text-decoration: none; }
+.hz-cta__btn:hover { background: #f0a344; }
+.hz-cta__alt { display: block; margin-top: 10px; text-align: center; font-size: 11.5px; font-weight: 700; color: #ffd9a6; text-decoration: none; }
+.hz-panel { background: #fff; border: 1px solid #e6e9ef; border-radius: 18px; padding: 16px 18px; margin: 0 0 16px; }
+.hz-panel h3 { margin: 0 0 10px; font-size: 13.5px; color: #0e5568; }
+.hz-tool-list, .hz-links { list-style: none; margin: 0; padding: 0; }
+.hz-tool-list li + li, .hz-links li + li { border-top: 1px dashed #eef0f4; }
+.hz-tool-list a, .hz-links a, .hz-links .otr-lnk {
+  display: block; padding: 8px 0; font-size: 12.5px; line-height: 1.8; color: #243b42; text-decoration: none;
+}
+.hz-tool-list a:hover, .hz-links a:hover, .hz-links .otr-lnk:hover { color: #b4521c; }
+
+/* ابزارها داخل کارت اصلی: دو ستون، کارت‌های روشن و فشرده */
+.hz-main .otr-cats { margin: 0 0 10px; }
+.hz-main .otr-cat { border-radius: 9px; padding: 6px 12px; font-size: 12px; background: #fff; border: 1px solid #e6e9ef; color: #2c4149; }
+.hz-main .otr-cat[aria-pressed="true"] { background: #14483a; border-color: #14483a; color: #fff; }
+.hz-main .otr-search { margin: 6px 0 4px; }
+.hz-main .otr-search input { border-radius: 12px; background: #f7f8fa; border-color: #e6e9ef; padding: 11px 42px 11px 14px; font-size: 13px; }
+.hz-main .otr-count { font-size: 11.5px; color: #6a7c83; margin: 8px 2px 12px; }
+.hz-main .otr-group-head { margin: 14px 0 8px; padding: 0; border-bottom: 0; }
+.hz-main .otr-group-head h2 { font-size: 13.5px; color: #14483a; }
+.hz-main .otr-group-head span { background: #eef6f2; color: #1e6a50; font-size: 10.5px; padding: 2px 9px; }
+.hz-main .otr-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+.hz-main .otr-card {
+  min-height: 0; padding: 14px; gap: 6px; border-radius: 14px; background: #fff;
+  border: 1px solid #e6e9ef; box-shadow: none;
+}
+.hz-main .otr-card:hover { transform: translateY(-1px); border-color: #bcd9cd; box-shadow: 0 18px 32px -30px rgba(10,40,30,.5); }
+.hz-main .otr-chip { background: #f2f4f7; color: #5b6d75; border-radius: 6px; padding: 2px 8px; font-size: 10px; }
+.hz-main .otr-card__ic { color: #1e6a50; background: #eef6f2; border-radius: 8px; padding: 5px; line-height: 0; }
+.hz-main .otr-card h3 { font-size: 13.5px; line-height: 1.75; }
+.hz-main .otr-card p { font-size: 11.5px; line-height: 1.85; color: #5f7078; }
+.hz-main .otr-btn {
+  display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; margin-top: 2px;
+  padding: 7px 12px; border-radius: 9px; font-size: 11.5px; font-weight: 800;
+  background: #eef6f2; color: #1b5c46; border: 1px solid #cfe6db; box-shadow: none;
+}
+.hz-main .otr-btn:hover, .hz-main .otr-btn:focus-visible { background: #1b5c46; color: #fff; border-color: #1b5c46; }
+.hz-main .otr-card__guide { display: none; }
+
+/* پرسش‌های متداول به شکل ردیف‌های آکاردئونی */
+.hz-card .otr-faq details { background: #fbfcfd; border: 1px solid #eef0f4; border-radius: 12px; padding: 12px 14px; margin: 0 0 8px; }
+.hz-card .otr-faq details[open] { background: #fff; border-color: #cfe6db; }
+.hz-card .otr-faq summary { font-size: 12.5px; font-weight: 800; color: #16272e; cursor: pointer; }
+.hz-card .otr-faq summary::marker { color: #e4922f; }
+.hz-card .otr-faq p { margin: 8px 0 0; font-size: 12.5px; line-height: 2; color: #4a5c64; }
+
+@media (max-width: 1080px) {
+  .hz-layout { grid-template-columns: minmax(0,1fr); }
+  .hz-side { order: 2; }
+}
+@media (max-width: 760px) {
+  .hz-page { padding: 12px 12px 34px; }
+  .hz-hero { padding: 18px; border-radius: 18px; }
+  .hz-hero h1 { font-size: 19.5px; }
+  .hz-stats { grid-template-columns: 1fr; }
+  .hz-main .otr-grid { grid-template-columns: 1fr; }
+  .hz-card { padding: 16px; border-radius: 16px; }
+}
+
+/* ================= صفحهٔ هر ابزار: قالب دوستونی با پالت دسته ================= */
+.tp-hero { background: linear-gradient(120deg, var(--c1) 0%, var(--c2) 78%, var(--c2) 100%); }
+.tp-eyebrow { color: #fff5e3; background: rgba(255,255,255,.15); border-color: rgba(255,255,255,.32); }
+.tp-facts .hz-stat { border-color: rgba(255,255,255,.26); background: rgba(255,255,255,.1); }
+.tp-facts .hz-stat b { color: #fff; }
+
+/* عنوان هر کارت با نشان رنگی دسته */
+.tp .hz-card > h2 { position: relative; padding-inline-start: 14px; }
+.tp .hz-card > h2::before {
+  content: ""; position: absolute; inset-inline-start: 0; top: .42em;
+  width: 5px; height: 1.05em; border-radius: 4px; background: var(--c2);
+}
+.tp .hz-card__head { border-bottom-color: var(--csoft); }
+.tp .hz-card__head h2::before { display: none; }
+.tp .hz-card__head h2 { padding-inline-start: 0; }
+
+/* فرم */
+.tp .otr-field label { color: var(--c1); }
+.tp .otr-field input, .tp .otr-field select, .tp .otr-field textarea {
+  background: #f9fafb; border-color: #e6e9ef; border-radius: 11px;
+}
+.tp .otr-field input:focus, .tp .otr-field select:focus, .tp .otr-field textarea:focus {
+  outline: 2px solid var(--csoft); outline-offset: 1px; border-color: var(--c2);
+}
+.tp .otr-field select {
+  background-color: #f9fafb;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23333' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: left 10px center;
+  background-size: 16px;
+  padding-left: 34px;
+}
+
+/* نتیجه */
+.tp .otr-out__head { background: var(--csoft); border-color: var(--csoft); border-radius: 16px; }
+.tp .otr-out__head b { color: var(--c1); }
+.tp .otr-row b { color: var(--c1); }
+.tp .otr-row:last-child { border-bottom: 0; }
+.tp .otr-table th { background: var(--csoft); color: var(--c1); }
+.tp .otr-note { background: #fbfcfd; border-color: #eef0f4; }
+.tp .otr-warn { background: var(--csoft); border-color: var(--csoft); color: var(--c1); }
+.tp .otr-verdict--ok { background: var(--csoft); color: var(--c1); }
+.tp .otr-verdict--no { background: #fdeef1; color: #a01229; }
+
+/* چک‌لیست، نوار پیشرفت و دکمه‌ها */
+.tp .otr-list li::before { background: var(--c2); }
+.tp .otr-check input { accent-color: var(--c2); }
+.tp .otr-check { border-bottom-color: #f1f3f6; }
+.tp .otr-progress { background: var(--csoft); }
+.tp .otr-progress i { background: var(--c2); }
+.tp .otr-copy button { border-color: var(--c2); color: var(--c1); background: #fff; }
+.tp .otr-copy button:hover { background: var(--csoft); }
+
+/* لینک‌ها و کارت‌های مرتبط */
+.tp .otr-lnk { border-color: #e6e9ef; color: var(--c1); }
+.tp .otr-lnk:hover { background: var(--csoft); border-color: var(--c2); }
+.tp .otr-more { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.tp .otr-more a { background: #fff; border-color: #e6e9ef; border-radius: 14px; }
+.tp .otr-more a:hover { border-color: var(--c2); }
+.tp .otr-arts a { color: var(--c1); border-bottom-color: var(--csoft); }
+.tp .otr-arts a:hover { border-bottom-color: var(--c2); }
+.tp .otr-updated { color: #7c8b91; }
+.tp-lnks { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+
+@media (max-width: 760px) {
+  .tp .otr-more { grid-template-columns: 1fr; }
+  .tp-facts .hz-stat { background: rgba(255,255,255,.12); }
+}
+
+/* رنگ کارت هر دسته در فهرست ابزارها */
+.hz-main .otr-card[data-cat="اقامت و ویزا"] { box-shadow: inset 0 2px 0 0 #1f7a5c; }
+.hz-main .otr-card[data-cat="اقامت و ویزا"] .otr-chip { background: #e9f5ef; color: #0d3b30; }
+.hz-main .otr-card[data-cat="اقامت و ویزا"] .otr-card__ic { background: #e9f5ef; color: #0d3b30; }
+.hz-main .otr-card[data-cat="مالیات و حقوق"] { box-shadow: inset 0 2px 0 0 #2a4d8f; }
+.hz-main .otr-card[data-cat="مالیات و حقوق"] .otr-chip { background: #ecf1fb; color: #111f38; }
+.hz-main .otr-card[data-cat="مالیات و حقوق"] .otr-card__ic { background: #ecf1fb; color: #111f38; }
+.hz-main .otr-card[data-cat="مسکن و زندگی"] { box-shadow: inset 0 2px 0 0 #96502f; }
+.hz-main .otr-card[data-cat="مسکن و زندگی"] .otr-chip { background: #faeee6; color: #3f2013; }
+.hz-main .otr-card[data-cat="مسکن و زندگی"] .otr-card__ic { background: #faeee6; color: #3f2013; }
+.hz-main .otr-card[data-cat="کار و بیمه"] { box-shadow: inset 0 2px 0 0 #5a3a8c; }
+.hz-main .otr-card[data-cat="کار و بیمه"] .otr-chip { background: #f2ecfb; color: #291740; }
+.hz-main .otr-card[data-cat="کار و بیمه"] .otr-card__ic { background: #f2ecfb; color: #291740; }
+.hz-main .otr-card[data-cat="زبان آلمانی"] { box-shadow: inset 0 2px 0 0 #8d2a41; }
+.hz-main .otr-card[data-cat="زبان آلمانی"] .otr-chip { background: #fbebef; color: #3a1220; }
+.hz-main .otr-card[data-cat="زبان آلمانی"] .otr-card__ic { background: #fbebef; color: #3a1220; }
+.hz-main .otr-card[data-cat="حمل‌و‌نقل"] { box-shadow: inset 0 2px 0 0 #2c688c; }
+.hz-main .otr-card[data-cat="حمل‌و‌نقل"] .otr-chip { background: #e8f3fa; color: #0f2436; }
+.hz-main .otr-card[data-cat="حمل‌و‌نقل"] .otr-card__ic { background: #e8f3fa; color: #0f2436; }
+.hz-main .otr-card[data-cat="ابزارهای متنی"] { box-shadow: inset 0 2px 0 0 #46505a; }
+.hz-main .otr-card[data-cat="ابزارهای متنی"] .otr-chip { background: #eef1f3; color: #191e22; }
+.hz-main .otr-card[data-cat="ابزارهای متنی"] .otr-card__ic { background: #eef1f3; color: #191e22; }

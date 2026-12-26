@@ -1,0 +1,487 @@
+/* راهنماهای جامع: پوستهٔ روشن و کارت‌های مقاله هماهنگ با آرشیو سایت */
+.otrish-hub {
+  --g-ink: #0b2933;
+  --g-ink2: #164b57;
+  --g-paper: #f7f4ee;
+  --g-card: #fffdf9;
+  --g-line: #e3ddd3;
+  --g-gold: #b8892b;
+  --g-red: #a51d24;
+  --g-muted: #5d6b70;
+}
+
+.otrish-hub header {
+  background: rgba(255, 253, 249, .97);
+  color: var(--g-ink);
+  border-bottom: 1px solid var(--g-line);
+  box-shadow: 0 1px 0 rgba(11, 41, 51, .03);
+  padding: 10px 0;
+  backdrop-filter: blur(12px);
+}
+
+.otrish-hub header .wrap {
+  max-width: 1120px;
+  gap: 22px;
+  justify-content: space-between;
+}
+
+.otrish-hub .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--g-ink);
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.otrish-hub .brand img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #e8ddca;
+  background: #fff;
+  flex: 0 0 auto;
+}
+
+.otrish-hub .brand span {
+  color: var(--g-gold);
+}
+
+.otrish-hub nav.top {
+  gap: 15px;
+  font-size: 13.5px;
+}
+
+.otrish-hub nav.top a {
+  color: #40565d;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 4px 0;
+}
+
+.otrish-hub nav.top a:hover,
+.otrish-hub nav.top a[aria-current="page"] {
+  color: var(--g-red);
+  text-decoration: none;
+}
+
+.otrish-hub .hero {
+  padding: 42px 0 28px;
+}
+
+.otrish-hub .crumb {
+  margin-bottom: 14px;
+}
+
+.otrish-hub .badge {
+  background: #f4e8cd;
+  color: #765318;
+  border: 1px solid #ead8b4;
+  padding: 3px 13px;
+}
+
+.otrish-hub h1 {
+  max-width: 900px;
+  margin-bottom: 16px;
+}
+
+.otrish-hub .lead {
+  max-width: 78ch;
+  color: #334a51;
+  line-height: 2;
+}
+
+.otrish-hub .meta {
+  gap: 8px 18px;
+  margin-top: 16px;
+}
+
+.otrish-hub .toc {
+  background: #eef5f4;
+  border-color: #d4e4e1;
+  margin: 20px 0 24px;
+}
+
+.otrish-hub main > .wrap {
+  max-width: 980px;
+}
+
+/* فهرست مقالات: کارت‌های تصویری، سه‌ستونه و قابل باز کردن */
+.otrish-hub .guide-intro {
+  margin: 4px 0 18px;
+  color: #52666c;
+  font-size: 14px;
+}
+
+.otrish-hub .article-group {
+  margin: 28px 0 0;
+}
+
+.otrish-hub .article-group > h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 14px;
+  padding: 0 0 10px;
+  border-bottom: 1px solid var(--g-line);
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.otrish-hub .article-group > h3 .count {
+  flex: 0 0 auto;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #8b7b68;
+  background: #f3ecdf;
+  border-radius: 99px;
+  padding: 2px 10px;
+}
+
+.g-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+.g-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--g-line);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(11, 41, 51, .035);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+.g-card:hover {
+  transform: translateY(-3px);
+  border-color: #c9baa2;
+  box-shadow: 0 14px 30px rgba(11, 41, 51, .09);
+}
+
+.g-card__media {
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #ece5da;
+}
+
+.g-card__media img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+
+.g-card:hover .g-card__media img {
+  transform: scale(1.035);
+}
+
+.g-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 15px 15px;
+}
+
+.g-card__cat {
+  align-self: flex-start;
+  background: #fbf1da;
+  color: #8a641d;
+  border-radius: 99px;
+  padding: 2px 9px;
+  font-size: 10.5px;
+  line-height: 1.8;
+  font-weight: 700;
+}
+
+.g-card h4 {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.75;
+  font-weight: 800;
+}
+
+.g-card h4 a {
+  color: var(--g-ink);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.g-card h4 a:hover {
+  color: var(--g-red);
+  text-decoration: none;
+}
+
+.g-card p {
+  margin: 0;
+  color: #5d6b70;
+  font-size: 12.5px;
+  line-height: 1.9;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.g-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin-top: auto;
+  padding-top: 4px;
+  color: #93826d;
+  font-size: 10.5px;
+  line-height: 1.7;
+}
+
+.g-more {
+  margin-top: 14px;
+}
+
+.g-more summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  color: #0f5c6b;
+  font-size: 12.5px;
+  font-weight: 700;
+  list-style: none;
+  padding: 6px 0;
+}
+
+.g-more summary::-webkit-details-marker {
+  display: none;
+}
+
+.g-more summary::before {
+  content: "+";
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #eef5f4;
+  color: #0f5c6b;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.g-more[open] summary::before {
+  content: "−";
+}
+
+.g-more .g-grid {
+  margin-top: 12px;
+}
+
+/* صفحهٔ فهرست راهنماها */
+.hub-hero {
+  padding-bottom: 22px;
+}
+
+.hub-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-top: 18px;
+}
+
+.hub-stat {
+  background: #fff;
+  border: 1px solid var(--g-line);
+  border-radius: 12px;
+  padding: 7px 12px;
+  color: #52666c;
+  font-size: 12px;
+}
+
+.hub-stat b {
+  color: var(--g-ink);
+  font-size: 15px;
+}
+
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 8px 0 30px;
+}
+
+.hub-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--g-card);
+  border: 1px solid var(--g-line);
+  border-radius: 20px;
+  box-shadow: 0 10px 28px rgba(11, 41, 51, .045);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+.hub-card:hover {
+  transform: translateY(-3px);
+  border-color: #c9baa2;
+  box-shadow: 0 16px 34px rgba(11, 41, 51, .1);
+}
+
+.hub-card__media {
+  display: block;
+  aspect-ratio: 16 / 7;
+  overflow: hidden;
+  background: #e8dfd0;
+}
+
+.hub-card__media img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+
+.hub-card:hover .hub-card__media img {
+  transform: scale(1.03);
+}
+
+.hub-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 20px 19px;
+}
+
+.hub-card__eyebrow {
+  color: var(--g-gold);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.hub-card h2 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.55;
+}
+
+.hub-card h2 a {
+  color: var(--g-ink);
+  text-decoration: none;
+}
+
+.hub-card h2 a:hover {
+  color: var(--g-red);
+  text-decoration: none;
+}
+
+.hub-card p {
+  margin: 0;
+  color: #52666c;
+  font-size: 13px;
+  line-height: 1.95;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hub-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+  margin-top: auto;
+  padding-top: 7px;
+  color: #8f7e69;
+  font-size: 11px;
+}
+
+.hub-card__cta {
+  color: #0f5c6b;
+  font-size: 12.5px;
+  font-weight: 800;
+  text-decoration: none;
+  margin-top: 3px;
+}
+
+.hub-card__cta:hover {
+  text-decoration: underline;
+}
+
+.hub-note {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 0 0 30px;
+  padding: 16px 18px;
+  border: 1px solid #e5d8c2;
+  border-radius: 16px;
+  background: #fbf5e8;
+  color: #5d4a2d;
+  font-size: 13px;
+}
+
+.hub-note a {
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .otrish-hub header .wrap {
+    max-width: none;
+  }
+
+  .otrish-hub .brand {
+    font-size: 18px;
+  }
+
+  .g-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .otrish-hub header {
+    padding: 8px 0;
+  }
+
+  .otrish-hub .brand img {
+    width: 34px;
+    height: 34px;
+  }
+
+  .otrish-hub .hero {
+    padding: 30px 0 20px;
+  }
+
+  .otrish-hub .article-group > h3 {
+    font-size: 17px;
+  }
+
+  .g-grid,
+  .hub-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hub-card h2 {
+    font-size: 20px;
+  }
+
+  .g-card__media {
+    aspect-ratio: 16 / 8;
+  }
+}

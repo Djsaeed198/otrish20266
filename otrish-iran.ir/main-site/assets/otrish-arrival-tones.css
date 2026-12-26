@@ -1,0 +1,31 @@
+/* ==========================================================================
+   رنگ‌بندی متفاوت کارت‌های بخش «اقدامات ضروری ۸گانه پس از ورود به اتریش»
+   رنگ هر کارت با متغیرهایی که اسکریپت otrish-arrival-tones.js روی همان کارت
+   می‌گذارد تعیین می‌شود؛ بقیهٔ بخش‌ها و کارت‌های دیگر سایت دست‌نخورده‌اند.
+   ========================================================================== */
+
+[data-otr-tones="1"] .mobile-swipe-slider > div {
+  background-color: var(--otr-card-bg);
+  border-color: var(--otr-card-border);
+  cursor: pointer;
+}
+
+[data-otr-tones="1"] .mobile-swipe-slider > div:focus-visible {
+  outline: 3px solid var(--otr-card-hover);
+  outline-offset: 2px;
+}
+
+[data-otr-tones="1"] .mobile-swipe-slider > div:hover {
+  background-color: #ffffff;
+  border-color: var(--otr-card-hover);
+}
+
+[data-otr-tones="1"] .mobile-swipe-slider > div > div:first-child {
+  background-color: var(--otr-icon-bg);
+  color: var(--otr-icon-fg);
+}
+
+[data-otr-tones="1"] .mobile-swipe-slider > div:hover > div:first-child {
+  background-color: var(--otr-icon-fg);
+  color: #ffffff;
+}

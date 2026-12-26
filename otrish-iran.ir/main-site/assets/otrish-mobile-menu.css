@@ -1,0 +1,1215 @@
+/* ============================================================
+   منوی موبایل اتریش‌نشین — مستقل از باندل اصلی
+   ============================================================ */
+.otr-mmenu,
+.otr-mmenu *,
+.otr-mmenu-trigger {
+  box-sizing: border-box;
+}
+
+.otr-mmenu {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: none;
+  direction: rtl;
+  text-align: right;
+  color: #0b2933;
+  font-family: Vazirmatn, Tahoma, system-ui, sans-serif;
+}
+
+.otr-mmenu.is-open {
+  display: block;
+}
+
+.otr-mmenu__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(4, 20, 27, .62);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  animation: otr-mmenu-fade .22s ease-out both;
+}
+
+.otr-mmenu__panel {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  width: min(382px, calc(100vw - 18px));
+  max-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #f7f4ee;
+  box-shadow: -24px 0 70px rgba(4, 20, 27, .28);
+  transform: translateX(102%);
+  transition: transform .28s cubic-bezier(.22, .8, .25, 1);
+  outline: none;
+}
+
+.otr-mmenu.is-open .otr-mmenu__panel {
+  transform: translateX(0);
+}
+
+.otr-mmenu__head {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 15px;
+  background: #0b2933;
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, .1);
+}
+
+.otr-mmenu__brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.otr-mmenu__brand img,
+.otr-mmenu__brand .otr-mmenu__logo {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  object-fit: contain;
+  background-color: #fff;
+  background-image: url('/assets/otrish_neshin_logo-128-G-gnIFA3.webp');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: inline-block;
+}
+
+.otr-mmenu__brand b {
+  display: block;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.4;
+  color: #fff;
+}
+
+.otr-mmenu__brand small {
+  display: block;
+  margin-top: 1px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #a9c4ca;
+}
+
+.otr-mmenu__close {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, .2);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .06);
+  color: #fff;
+  cursor: pointer;
+}
+
+.otr-mmenu__close:hover {
+  background: rgba(255, 255, 255, .14);
+}
+
+.otr-mmenu svg {
+  display: block;
+}
+
+.otr-mmenu__close svg {
+  width: 19px;
+  height: 19px;
+}
+
+.otr-mmenu__scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 12px 13px 22px;
+  scrollbar-width: thin;
+  scrollbar-color: #c5b9a6 transparent;
+}
+
+.otr-mmenu__scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.otr-mmenu__scroll::-webkit-scrollbar-thumb {
+  background: #c5b9a6;
+  border-radius: 99px;
+}
+
+.otr-mmenu__search {
+  position: sticky;
+  top: -12px;
+  z-index: 3;
+  padding: 2px 0 10px;
+  background: #f7f4ee;
+}
+
+.otr-mmenu__search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 11px;
+  border: 1px solid #ddd3c2;
+  border-radius: 13px;
+  background: #fff;
+  color: #758488;
+  box-shadow: 0 2px 8px rgba(11, 41, 51, .03);
+}
+
+.otr-mmenu__search-box:focus-within {
+  border-color: #b8892b;
+  box-shadow: 0 0 0 3px rgba(184, 137, 43, .12);
+}
+
+.otr-mmenu__search-box svg {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
+}
+
+.otr-mmenu__search-box input {
+  flex: 1 1 auto;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #0b2933;
+  font: inherit;
+  font-size: 12.5px;
+}
+
+.otr-mmenu__search-box input::placeholder {
+  color: #8d9a9c;
+}
+
+.otr-mmenu__clear {
+  width: 26px;
+  height: 26px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 8px;
+  background: #f2ece1;
+  color: #6d7b7e;
+  cursor: pointer;
+}
+
+.otr-mmenu__clear[hidden] {
+  display: none;
+}
+
+.otr-mmenu__clear svg {
+  width: 13px;
+  height: 13px;
+}
+
+.otr-mmenu__hero {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  padding: 14px;
+  border-radius: 17px;
+  background: linear-gradient(135deg, #0b2933 0%, #164f5c 100%);
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 12px 26px rgba(11, 41, 51, .16);
+}
+
+.otr-mmenu__hero::after {
+  content: "";
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  left: -40px;
+  top: -55px;
+  border-radius: 50%;
+  background: rgba(245, 166, 35, .16);
+}
+
+.otr-mmenu__hero-kicker {
+  position: relative;
+  z-index: 1;
+  display: block;
+  color: #f5a623;
+  font-size: 10.5px;
+  font-weight: 800;
+}
+
+.otr-mmenu__hero b {
+  position: relative;
+  z-index: 1;
+  display: block;
+  margin-top: 3px;
+  font-size: 14.5px;
+  font-weight: 800;
+  line-height: 1.6;
+}
+
+.otr-mmenu__hero small {
+  position: relative;
+  z-index: 1;
+  display: block;
+  margin-top: 3px;
+  color: #c5d9dc;
+  font-size: 10.5px;
+  line-height: 1.8;
+}
+
+.otr-mmenu__hero-btn {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 9px 10px;
+  border-radius: 11px;
+  background: #fff;
+  color: #0b2933;
+  font-size: 11.5px;
+  font-weight: 800;
+}
+
+.otr-mmenu__hero-btn svg {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+}
+
+.otr-mmenu__group {
+  margin-top: 17px;
+}
+
+.otr-mmenu__group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 7px;
+  padding: 0 3px;
+}
+
+.otr-mmenu__group-head h2 {
+  margin: 0;
+  color: #6f7d80;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .1px;
+}
+
+.otr-mmenu__group-head span {
+  color: #9aa5a6;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.otr-mmenu__links {
+  display: grid;
+  gap: 6px;
+}
+
+.otr-mmenu__link {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 52px;
+  padding: 8px 9px;
+  border: 1px solid #e6ded1;
+  border-radius: 13px;
+  background: #fff;
+  color: #0b2933;
+  text-decoration: none;
+  transition: border-color .16s, background .16s, transform .16s;
+}
+
+.otr-mmenu__link:hover,
+.otr-mmenu__link:focus-visible {
+  border-color: #cdbb9b;
+  background: #fffdf8;
+}
+
+.otr-mmenu__link:active {
+  transform: scale(.995);
+}
+
+.otr-mmenu__link.is-current {
+  border-color: #d9b46b;
+  background: #fff8e8;
+}
+
+.otr-mmenu__link.is-accent {
+  border-color: #e5c48b;
+  background: linear-gradient(180deg, #fffdf8, #fff7e6);
+}
+
+.otr-mmenu__ic {
+  width: 35px;
+  height: 35px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #eef7fa;
+  color: #144f62;
+}
+
+.otr-mmenu__ic svg {
+  width: 17px;
+  height: 17px;
+}
+
+.otr-mmenu__link.is-accent .otr-mmenu__ic {
+  background: #fdf0d6;
+  color: #8a5a08;
+}
+
+.otr-mmenu__txt {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.otr-mmenu__txt b {
+  display: block;
+  overflow: hidden;
+  color: #0b2933;
+  font-size: 12.5px;
+  font-weight: 800;
+  line-height: 1.5;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.otr-mmenu__txt small {
+  display: block;
+  overflow: hidden;
+  margin-top: 1px;
+  color: #7b888a;
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1.6;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.otr-mmenu__chev {
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  color: #a2adae;
+  transform: scaleX(-1);
+}
+
+.otr-mmenu__chev svg {
+  width: 100%;
+  height: 100%;
+}
+
+.otr-mmenu__badge {
+  flex: 0 0 auto;
+  padding: 3px 6px;
+  border-radius: 99px;
+  background: #f5a623;
+  color: #3e2a06;
+  font-size: 8.5px;
+  font-weight: 800;
+}
+
+.otr-mmenu__nothing {
+  padding: 25px 14px;
+  border: 1px dashed #d8cbb7;
+  border-radius: 14px;
+  background: #fff;
+  text-align: center;
+  color: #7b888a;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.otr-mmenu__nothing b {
+  display: block;
+  margin-bottom: 3px;
+  color: #0b2933;
+  font-size: 13px;
+}
+
+.otr-mmenu__contact {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 18px;
+}
+
+.otr-mmenu__contact a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 9px 4px;
+  border: 1px solid #e2d8c8;
+  border-radius: 12px;
+  background: #fff;
+  color: #0b2933;
+  text-decoration: none;
+  text-align: center;
+}
+
+.otr-mmenu__contact a:hover {
+  border-color: #d3b67f;
+  background: #fffaf0;
+}
+
+.otr-mmenu__contact svg {
+  width: 17px;
+  height: 17px;
+  color: #144f62;
+}
+
+.otr-mmenu__contact b {
+  font-size: 10.5px;
+  font-weight: 800;
+}
+
+.otr-mmenu__contact small {
+  font-size: 8.5px;
+  color: #859193;
+}
+
+.otr-mmenu__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 15px;
+  padding: 10px 3px 0;
+  border-top: 1px solid #e4dacb;
+  color: #8b9697;
+  font-size: 9.5px;
+}
+
+.otr-mmenu__bottom a {
+  color: #9c1c29;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.otr-mmenu__bottom a:hover {
+  text-decoration: underline;
+}
+
+body.otr-mmenu-lock {
+  overflow: hidden !important;
+}
+
+/* دکمهٔ منو برای صفحات استاتیک (راهنماها و خدمات پس از ورود) */
+.otr-mmenu-trigger {
+  display: none;
+  width: 40px;
+  height: 40px;
+  margin-inline-start: auto;
+  place-items: center;
+  border: 1px solid #d99311;
+  border-radius: 11px;
+  background: #f5a623;
+  color: #0b2933;
+  box-shadow: 0 3px 10px rgba(11, 41, 51, .12);
+  cursor: pointer;
+}
+
+.otr-mmenu-trigger:hover {
+  background: #ffb733;
+}
+
+.otr-mmenu-trigger svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* صفحه‌های استاتیک: ناوبری متنی در موبایل جای خود را به منوی تازه می‌دهد */
+@media (max-width: 1279px) {
+  .otr-mmenu-trigger {
+    display: grid;
+  }
+
+  body.otr-mmenu-static header nav.top {
+    display: none !important;
+  }
+
+  body.otr-mmenu-static header .wrap {
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+  }
+
+  /* منوی قدیمی ری‌اکت هنگام فعال بودن منوی تازه مخفی می‌شود */
+  body.otr-mmenu-ready header > div[class*="h-[calc(100dvh-72px)]"] {
+    display: none !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  .otr-mmenu {
+    display: none !important;
+  }
+
+  .otr-mmenu-trigger {
+    display: none !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .otr-mmenu__panel {
+    width: calc(100vw - 10px);
+  }
+
+  .otr-mmenu__scroll {
+    padding-inline: 10px;
+  }
+
+  .otr-mmenu__contact {
+    gap: 4px;
+  }
+
+  .otr-mmenu__contact small {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .otr-mmenu__backdrop {
+    animation: none;
+  }
+
+  .otr-mmenu__panel,
+  .otr-mmenu__link {
+    transition: none;
+  }
+}
+
+@keyframes otr-mmenu-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ============================================================
+   نسخهٔ ۲ — ظاهر تازه، کاشی‌های دسترسی سریع و آیتم‌های بیشتر
+   ============================================================ */
+.otr-mmenu__backdrop {
+  background: linear-gradient(90deg, rgba(3, 17, 23, .78) 0%, rgba(3, 17, 23, .52) 65%, rgba(3, 17, 23, .62) 100%);
+  backdrop-filter: blur(7px) saturate(125%);
+  -webkit-backdrop-filter: blur(7px) saturate(125%);
+}
+
+.otr-mmenu__panel {
+  width: min(420px, calc(100vw - 10px));
+  border-start-start-radius: 26px;
+  border-end-start-radius: 26px;
+  background: linear-gradient(180deg, #fcf9f3 0%, #f5f0e7 100%);
+  box-shadow: -30px 0 90px rgba(3, 17, 23, .38);
+}
+
+.otr-mmenu__head {
+  position: relative;
+  padding: calc(15px + env(safe-area-inset-top)) 15px 15px;
+  background:
+    radial-gradient(160px 120px at 88% -20%, rgba(245, 166, 35, .28), transparent 70%),
+    linear-gradient(135deg, #0a2630 0%, #103f4c 58%, #0c303b 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, .09);
+}
+
+.otr-mmenu__head::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 18px;
+  bottom: 0;
+  width: 54px;
+  height: 2px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #f5a623, rgba(245, 166, 35, 0));
+}
+
+.otr-mmenu__brand img,
+.otr-mmenu__brand .otr-mmenu__logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  box-shadow: 0 0 0 1px rgba(245, 166, 35, .55), 0 6px 16px rgba(0, 0, 0, .2);
+}
+
+.otr-mmenu__brand b {
+  font-size: 16px;
+  letter-spacing: -.2px;
+}
+
+.otr-mmenu__brand small {
+  margin-top: 2px;
+  color: #9fc0c7;
+  font-size: 9.8px;
+}
+
+.otr-mmenu__close {
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .09);
+  border-color: rgba(255, 255, 255, .22);
+}
+
+.otr-mmenu__scroll {
+  padding: 14px 14px calc(26px + env(safe-area-inset-bottom));
+}
+
+.otr-mmenu__search {
+  top: -14px;
+  padding: 4px 0 12px;
+  background: linear-gradient(180deg, #fcf9f3 72%, rgba(252, 249, 243, 0));
+}
+
+.otr-mmenu__search-box {
+  min-height: 46px;
+  padding: 0 13px;
+  border-color: #e2d8c8;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(11, 41, 51, .06);
+}
+
+.otr-mmenu__search-box input {
+  font-size: 12.8px;
+}
+
+.otr-mmenu__hero {
+  padding: 17px 16px 15px;
+  border-radius: 21px;
+  background:
+    radial-gradient(150px 110px at 12% 0%, rgba(245, 166, 35, .2), transparent 70%),
+    linear-gradient(140deg, #092630 0%, #124552 62%, #0a2d38 100%);
+  box-shadow: 0 16px 34px -14px rgba(9, 38, 48, .55), inset 0 1px 0 rgba(255, 255, 255, .08);
+  border: 1px solid rgba(245, 166, 35, .18);
+}
+
+.otr-mmenu__hero::after {
+  display: none;
+}
+
+.otr-mmenu__hero-glow {
+  position: absolute;
+  inset-inline-end: -28px;
+  top: -42px;
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(245, 166, 35, .28), transparent 68%);
+}
+
+.otr-mmenu__hero-kicker {
+  color: #f7b64b;
+  font-size: 10.8px;
+  letter-spacing: .2px;
+}
+
+.otr-mmenu__hero b {
+  margin-top: 4px;
+  font-size: 16px;
+  letter-spacing: -.2px;
+}
+
+.otr-mmenu__hero small {
+  margin-top: 4px;
+  color: #b9d4d9;
+  font-size: 10.8px;
+}
+
+.otr-mmenu__hero-stats {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 9px;
+}
+
+.otr-mmenu__hero-stats i {
+  padding: 3px 8px;
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 99px;
+  background: rgba(255, 255, 255, .07);
+  color: #d8e8eb;
+  font-size: 9.2px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.otr-mmenu__hero-btn {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #ffcf72, #f5a623);
+  color: #2c1c02;
+  font-size: 12px;
+  box-shadow: 0 6px 16px -6px rgba(245, 166, 35, .7);
+}
+
+.otr-mmenu__quick {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 11px;
+}
+
+.otr-mmenu__quick-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #e7ded0;
+  border-radius: 15px;
+  background: #fff;
+  color: #0b2933;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(11, 41, 51, .035);
+  transition: border-color .16s, transform .16s, background .16s;
+}
+
+.otr-mmenu__quick-item:hover,
+.otr-mmenu__quick-item:focus-visible {
+  border-color: #cdbb9b;
+  background: #fffdf8;
+}
+
+.otr-mmenu__quick-item:active {
+  transform: scale(.985);
+}
+
+.otr-mmenu__quick-ic {
+  width: 35px;
+  height: 35px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #eef7fa;
+  color: #144f62;
+}
+
+.otr-mmenu__quick-ic svg {
+  width: 18px;
+  height: 18px;
+}
+
+.otr-mmenu__quick-item.is-gold .otr-mmenu__quick-ic {
+  background: #fdf0d6;
+  color: #8a5a08;
+}
+
+.otr-mmenu__quick-item.is-red .otr-mmenu__quick-ic {
+  background: #fdeaea;
+  color: #a11d2a;
+}
+
+.otr-mmenu__quick-item.is-teal .otr-mmenu__quick-ic {
+  background: #e6f4f5;
+  color: #0f5c6b;
+}
+
+.otr-mmenu__quick-item.is-blue .otr-mmenu__quick-ic {
+  background: #eaf1fb;
+  color: #2b538c;
+}
+
+.otr-mmenu__quick-txt {
+  min-width: 0;
+}
+
+.otr-mmenu__quick-txt b {
+  display: block;
+  overflow: hidden;
+  color: #0b2933;
+  font-size: 11.8px;
+  font-weight: 800;
+  line-height: 1.5;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.otr-mmenu__quick-txt small {
+  display: block;
+  overflow: hidden;
+  color: #82908f;
+  font-size: 9.3px;
+  line-height: 1.5;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.otr-mmenu__group {
+  margin-top: 21px;
+}
+
+.otr-mmenu__group-head {
+  margin-bottom: 8px;
+  padding: 0 4px;
+}
+
+.otr-mmenu__group-head h2 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #5b6f73;
+  font-size: 11.4px;
+}
+
+.otr-mmenu__group-head h2::before {
+  content: "";
+  width: 3px;
+  height: 12px;
+  border-radius: 99px;
+  background: linear-gradient(180deg, #e7b551, #b8892b);
+}
+
+.otr-mmenu__group-head span {
+  min-width: 22px;
+  padding: 1px 7px;
+  border-radius: 99px;
+  background: #ece4d6;
+  color: #7c705c;
+  font-size: 9px;
+  text-align: center;
+}
+
+.otr-mmenu__links {
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid #e6ddcf;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 8px 22px -14px rgba(11, 41, 51, .22);
+}
+
+.otr-mmenu__link {
+  min-height: 57px;
+  padding: 9px 12px;
+  border: 0;
+  border-bottom: 1px solid #f1ebe0;
+  border-radius: 0;
+  background: #fff;
+}
+
+.otr-mmenu__link:last-child {
+  border-bottom: 0;
+}
+
+.otr-mmenu__link:hover,
+.otr-mmenu__link:focus-visible {
+  border-color: #f1ebe0;
+  background: #fdf8ee;
+}
+
+.otr-mmenu__link.is-current {
+  background: linear-gradient(90deg, #fff8e7, #fffdf8);
+  box-shadow: inset 3px 0 0 #d9a63e;
+}
+
+.otr-mmenu__link.is-accent {
+  background: linear-gradient(90deg, #fff7e6, #fffdf9 70%);
+}
+
+.otr-mmenu__ic {
+  width: 37px;
+  height: 37px;
+  border-radius: 11px;
+  background: linear-gradient(145deg, #f0f8fa, #e4f0f4);
+  color: #13566a;
+}
+
+.otr-mmenu__ic svg {
+  width: 18px;
+  height: 18px;
+}
+
+.otr-mmenu__link.is-accent .otr-mmenu__ic {
+  background: linear-gradient(145deg, #fdf1d7, #f8e3b6);
+  color: #8a5a08;
+}
+
+.otr-mmenu__txt b {
+  font-size: 13px;
+}
+
+.otr-mmenu__txt small {
+  margin-top: 2px;
+  color: #7f8c8c;
+  font-size: 10.6px;
+}
+
+.otr-mmenu__chev {
+  width: 15px;
+  height: 15px;
+  color: #b2bcbb;
+}
+
+.otr-mmenu__badge {
+  padding: 3px 7px;
+  border-radius: 7px;
+  background: #f6e7c8;
+  color: #7a5210;
+  font-size: 8.6px;
+  letter-spacing: .1px;
+}
+
+.otr-mmenu__contact {
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.otr-mmenu__contact a {
+  gap: 5px;
+  padding: 12px 5px;
+  border-color: #e4dacb;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fff, #fdfaf4);
+}
+
+.otr-mmenu__contact svg {
+  width: 18px;
+  height: 18px;
+}
+
+.otr-mmenu__contact b {
+  font-size: 11px;
+}
+
+.otr-mmenu__contact small {
+  font-size: 8.8px;
+}
+
+.otr-mmenu__bottom {
+  margin-top: 18px;
+  padding-top: 12px;
+  border-color: #e2d7c7;
+  font-size: 9.8px;
+}
+
+.otr-mmenu-trigger {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #d99311;
+  border-radius: 13px;
+  background: linear-gradient(180deg, #ffc65a, #f5a623);
+  box-shadow: 0 5px 14px -4px rgba(245, 166, 35, .55);
+}
+
+.otr-mmenu-trigger svg {
+  width: 21px;
+  height: 21px;
+}
+
+@media (max-width: 370px) {
+  .otr-mmenu__quick-txt small {
+    display: none;
+  }
+
+  .otr-mmenu__hero b {
+    font-size: 15px;
+  }
+
+  .otr-mmenu__quick-item {
+    padding: 9px 8px;
+  }
+}
+
+/* ==========================================================================
+   ۲۰۲۶-۱۲-۲۲ — ارتقای منوی موبایل به آکاردئون
+   سرگروه‌ها (منوی اصلی) تیره و برجسته؛ زیرمنوها روشن با ردیف‌های ساده و متمایز
+   ========================================================================== */
+.otr-mmenu .otr-mmenu__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.otr-mmenu .otr-mmenu__group {
+  margin-top: 0;
+  overflow: hidden;
+  border: 1px solid #dbe7ea;
+  border-radius: 16px;
+  background: #f6fafb;
+  box-shadow: 0 10px 24px -20px rgba(11, 41, 51, .45);
+}
+
+.otr-mmenu .otr-mmenu__group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0;
+  padding: 11px 12px;
+  background: linear-gradient(135deg, #0b2933 0%, #155062 100%);
+  color: #fff;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.otr-mmenu .otr-mmenu__group-head::-webkit-details-marker {
+  display: none;
+}
+
+.otr-mmenu .otr-mmenu__group-head::marker {
+  content: "";
+}
+
+.otr-mmenu .otr-mmenu__group-head h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.otr-mmenu .otr-mmenu__group-head h2::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex: 0 0 6px;
+  border-radius: 50%;
+  background: #f5a623;
+  box-shadow: 0 0 0 3px rgba(245, 166, 35, .2);
+}
+
+.otr-mmenu .otr-mmenu__group-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  text-align: initial;
+}
+
+.otr-mmenu .otr-mmenu__group-count {
+  min-width: 24px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  border: 1px solid rgba(255, 255, 255, .16);
+  background: rgba(255, 255, 255, .14);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.otr-mmenu .otr-mmenu__group-chev {
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, .15);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .13);
+  color: #f2fafb;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.otr-mmenu .otr-mmenu__group-chev svg {
+  width: 11px;
+  height: 11px;
+  transform: rotate(90deg);
+  transition: transform .2s ease;
+}
+
+.otr-mmenu details.otr-mmenu__group[open] .otr-mmenu__group-chev {
+  border-color: #f5a623;
+  background: #f5a623;
+  color: #0b2933;
+}
+
+.otr-mmenu details.otr-mmenu__group[open] .otr-mmenu__group-chev svg {
+  transform: rotate(-90deg);
+}
+
+.otr-mmenu .otr-mmenu__group .otr-mmenu__links {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 5px 7px 7px;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, #eef6f8 0%, #fbfdfd 100%);
+  box-shadow: none;
+}
+
+.otr-mmenu .otr-mmenu__group .otr-mmenu__link {
+  min-height: 49px;
+  padding: 6px 6px;
+  border: 0;
+  border-bottom: 1px dashed #d6e4e8;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.otr-mmenu .otr-mmenu__group .otr-mmenu__link:last-child {
+  border-bottom: 0;
+}
+
+.otr-mmenu .otr-mmenu__group .otr-mmenu__link:hover,
+.otr-mmenu .otr-mmenu__group .otr-mmenu__link:focus-visible {
+  border-color: #d6e4e8;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.otr-mmenu .otr-mmenu__group .otr-mmenu__link.is-current {
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: inset -3px 0 0 #e0a63a;
+}
+
+.otr-mmenu .otr-mmenu__group .otr-mmenu__link.is-accent {
+  border-radius: 10px;
+  background: linear-gradient(90deg, #fff8e8, #fff);
+}
+
+.otr-mmenu .otr-mmenu__group .otr-mmenu__ic {
+  width: 33px;
+  height: 33px;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #e9f4f7, #dcecf1);
+  color: #13566a;
+}
+
+.otr-mmenu .otr-mmenu__group .otr-mmenu__txt small {
+  white-space: normal;
+}
+
+.otr-mmenu .otr-mmenu__group[data-otr-mm] {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 1px solid #dbe7ea;
+}
